@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="294" viewBox="0 0 640 294" role="img">
+  <title>Mẫu 4.1 — Trình tự kẹp và khoan</title>
+  <rect width="100%" height="100%" fill="#FFFFFF" />
+  <rect stroke-width="1.8" x="119" y="28" width="112" height="44" rx="0" fill="#F8FAFC" stroke="#1E3A5F" />
+  <rect stroke-width="1.4" x="124" y="33" width="102" height="34" rx="0" fill="#F8FAFC" stroke="#1E3A5F" />
+  <text font-family="'Consolas', monospace" font-size="19" font-weight="700" text-anchor="middle" x="175" y="56.27" fill="#1E3A5F">Step 0</text>
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="17" font-weight="400" text-anchor="start" x="258" y="55.61" fill="#64748B">Chờ</text>
+  <path stroke-width="1.8" stroke-linejoin="round" d="M175 72 L175 124" stroke="#0F172A" fill="none" />
+  <path stroke-width="3.4" stroke-linejoin="round" d="M160 98 L190 98" stroke="#0F172A" fill="none" />
+  <text font-family="'Consolas', monospace" font-size="17" font-weight="400" text-anchor="start" x="203" y="103.61" fill="#1E3A5F">T1 = Start AND Part</text>
+  <rect stroke-width="1.8" x="119" y="124" width="112" height="44" rx="0" fill="#F8FAFC" stroke="#1E3A5F" />
+  <text font-family="'Consolas', monospace" font-size="19" font-weight="700" text-anchor="middle" x="175" y="152.27" fill="#1E3A5F">Step 1</text>
+  <path stroke-width="1.8" stroke-linejoin="round" d="M231 146 L257 146" stroke="#0F172A" fill="none" />
+  <rect stroke-width="1.8" x="257" y="127" width="228" height="38" rx="0" fill="#FFFFFF" stroke="#1E3A5F" />
+  <text font-family="'Consolas', monospace" font-size="17" font-weight="400" text-anchor="middle" x="371" y="151.61" fill="#0F172A">Action 1: Clamp</text>
+  <path stroke-width="1.8" stroke-linejoin="round" d="M175 168 L175 220" stroke="#0F172A" fill="none" />
+  <path stroke-width="3.4" stroke-linejoin="round" d="M160 194 L190 194" stroke="#0F172A" fill="none" />
+  <text font-family="'Consolas', monospace" font-size="17" font-weight="400" text-anchor="start" x="203" y="199.61" fill="#1E3A5F">T2 = Clamped</text>
+  <rect stroke-width="1.8" x="119" y="220" width="112" height="44" rx="0" fill="#F8FAFC" stroke="#1E3A5F" />
+  <text font-family="'Consolas', monospace" font-size="19" font-weight="700" text-anchor="middle" x="175" y="248.27" fill="#1E3A5F">Step 2</text>
+  <path stroke-width="1.8" stroke-linejoin="round" d="M231 242 L257 242" stroke="#0F172A" fill="none" />
+  <rect stroke-width="1.8" x="257" y="223" width="228" height="38" rx="0" fill="#FFFFFF" stroke="#1E3A5F" />
+  <text font-family="'Consolas', monospace" font-size="17" font-weight="400" text-anchor="middle" x="371" y="247.61" fill="#0F172A">Action 2: Drill</text>
+</svg>

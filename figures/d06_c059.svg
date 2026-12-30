@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="394" viewBox="0 0 700 394" role="img">
+  <title>Câu 59 — Cực và điểm không trên mặt phẳng s</title>
+  <rect width="100%" height="100%" fill="#FFFFFF" />
+  <defs><marker id="arrow0" markerWidth="10" markerHeight="10" refX="10" refY="5" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 10 10"><path d="M0 0 L10 5 L0 10 Z" fill="#1E3A5F" /></marker></defs>
+  <path stroke-width="1" stroke-linejoin="round" d="M72 43 L72 343" stroke="#64748B" fill="none" stroke-opacity="0.24" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="400" text-anchor="middle" x="72" y="364.62" fill="#1E3A5F">−8</text>
+  <path stroke-width="1" stroke-linejoin="round" d="M102 43 L102 343" stroke="#64748B" fill="none" stroke-opacity="0.24" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="400" text-anchor="middle" x="102" y="364.62" fill="#1E3A5F">−7</text>
+  <path stroke-width="1" stroke-linejoin="round" d="M132 43 L132 343" stroke="#64748B" fill="none" stroke-opacity="0.24" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="400" text-anchor="middle" x="132" y="364.62" fill="#1E3A5F">−6</text>
+  <path stroke-width="1" stroke-linejoin="round" d="M162 43 L162 343" stroke="#64748B" fill="none" stroke-opacity="0.24" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="400" text-anchor="middle" x="162" y="364.62" fill="#1E3A5F">−5</text>
+  <path stroke-width="1" stroke-linejoin="round" d="M192 43 L192 343" stroke="#64748B" fill="none" stroke-opacity="0.24" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="400" text-anchor="middle" x="192" y="364.62" fill="#1E3A5F">−4</text>
+  <path stroke-width="1" stroke-linejoin="round" d="M222 43 L222 343" stroke="#64748B" fill="none" stroke-opacity="0.24" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="400" text-anchor="middle" x="222" y="364.62" fill="#1E3A5F">−3</text>
+  <path stroke-width="1" stroke-linejoin="round" d="M252 43 L252 343" stroke="#64748B" fill="none" stroke-opacity="0.24" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="400" text-anchor="middle" x="252" y="364.62" fill="#1E3A5F">−2</text>
+  <path stroke-width="1" stroke-linejoin="round" d="M282 43 L282 343" stroke="#64748B" fill="none" stroke-opacity="0.24" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="400" text-anchor="middle" x="282" y="364.62" fill="#1E3A5F">−1</text>
+  <path stroke-width="1" stroke-linejoin="round" d="M312 43 L312 343" stroke="#64748B" fill="none" stroke-opacity="0.24" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="400" text-anchor="middle" x="312" y="364.62" fill="#1E3A5F">0</text>
+  <path stroke-width="1" stroke-linejoin="round" d="M342 43 L342 343" stroke="#64748B" fill="none" stroke-opacity="0.24" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="400" text-anchor="middle" x="342" y="364.62" fill="#1E3A5F">1</text>
+  <path stroke-width="1" stroke-linejoin="round" d="M372 43 L372 343" stroke="#64748B" fill="none" stroke-opacity="0.24" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="400" text-anchor="middle" x="372" y="364.62" fill="#1E3A5F">2</text>
+  <path stroke-width="1" stroke-linejoin="round" d="M402 43 L402 343" stroke="#64748B" fill="none" stroke-opacity="0.24" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="400" text-anchor="middle" x="402" y="364.62" fill="#1E3A5F">3</text>
+  <path stroke-width="1" stroke-linejoin="round" d="M432 43 L432 343" stroke="#64748B" fill="none" stroke-opacity="0.24" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="400" text-anchor="middle" x="432" y="364.62" fill="#1E3A5F">4</text>
+  <path stroke-width="1" stroke-linejoin="round" d="M72 343 L432 343" stroke="#64748B" fill="none" stroke-opacity="0.24" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="400" text-anchor="end" x="56" y="347.62" fill="#1E3A5F">−5</text>
+  <path stroke-width="1" stroke-linejoin="round" d="M72 313 L432 313" stroke="#64748B" fill="none" stroke-opacity="0.24" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="400" text-anchor="end" x="56" y="317.62" fill="#1E3A5F">−4</text>
+  <path stroke-width="1" stroke-linejoin="round" d="M72 283 L432 283" stroke="#64748B" fill="none" stroke-opacity="0.24" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="400" text-anchor="end" x="56" y="287.62" fill="#1E3A5F">−3</text>
+  <path stroke-width="1" stroke-linejoin="round" d="M72 253 L432 253" stroke="#64748B" fill="none" stroke-opacity="0.24" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="400" text-anchor="end" x="56" y="257.62" fill="#1E3A5F">−2</text>
+  <path stroke-width="1" stroke-linejoin="round" d="M72 223 L432 223" stroke="#64748B" fill="none" stroke-opacity="0.24" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="400" text-anchor="end" x="56" y="227.62" fill="#1E3A5F">−1</text>
+  <path stroke-width="1" stroke-linejoin="round" d="M72 193 L432 193" stroke="#64748B" fill="none" stroke-opacity="0.24" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="400" text-anchor="end" x="56" y="197.62" fill="#1E3A5F">0</text>
+  <path stroke-width="1" stroke-linejoin="round" d="M72 163 L432 163" stroke="#64748B" fill="none" stroke-opacity="0.24" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="400" text-anchor="end" x="56" y="167.62" fill="#1E3A5F">1</text>
+  <path stroke-width="1" stroke-linejoin="round" d="M72 133 L432 133" stroke="#64748B" fill="none" stroke-opacity="0.24" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="400" text-anchor="end" x="56" y="137.62" fill="#1E3A5F">2</text>
+  <path stroke-width="1" stroke-linejoin="round" d="M72 103 L432 103" stroke="#64748B" fill="none" stroke-opacity="0.24" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="400" text-anchor="end" x="56" y="107.62" fill="#1E3A5F">3</text>
+  <path stroke-width="1" stroke-linejoin="round" d="M72 73 L432 73" stroke="#64748B" fill="none" stroke-opacity="0.24" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="400" text-anchor="end" x="56" y="77.62" fill="#1E3A5F">4</text>
+  <path stroke-width="1" stroke-linejoin="round" d="M72 43 L432 43" stroke="#64748B" fill="none" stroke-opacity="0.24" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="400" text-anchor="end" x="56" y="47.62" fill="#1E3A5F">5</text>
+  <path stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow0)" d="M72 193 L444 193" stroke="#1E3A5F" fill="none" />
+  <path stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow0)" d="M312 343 L312 31" stroke="#1E3A5F" fill="none" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle" x="446" y="180.95" fill="#1E3A5F">Re(s)</text>
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="700" text-anchor="start" x="325" y="34.95" fill="#1E3A5F">Im(s)</text>
+  <circle stroke-width="2.6" cx="192" cy="193" r="7" stroke="#2563EB" fill="#FFFFFF" />
+  <circle stroke-width="0" cx="252" cy="313" r="7" stroke="#1E3A5F" fill="#FFFFFF" />
+  <path stroke-width="5.5" stroke-linejoin="round" d="M246 319 L258 307" stroke="#FFFFFF" fill="none" />
+  <path stroke-width="5.5" stroke-linejoin="round" d="M246 307 L258 319" stroke="#FFFFFF" fill="none" />
+  <path stroke-width="2.8" stroke-linejoin="round" d="M246 319 L258 307" stroke="#2563EB" fill="none" />
+  <path stroke-width="2.8" stroke-linejoin="round" d="M246 307 L258 319" stroke="#2563EB" fill="none" />
+  <circle stroke-width="0" cx="252" cy="73" r="7" stroke="#1E3A5F" fill="#FFFFFF" />
+  <path stroke-width="5.5" stroke-linejoin="round" d="M246 79 L258 67" stroke="#FFFFFF" fill="none" />
+  <path stroke-width="5.5" stroke-linejoin="round" d="M246 67 L258 79" stroke="#FFFFFF" fill="none" />
+  <path stroke-width="2.8" stroke-linejoin="round" d="M246 79 L258 67" stroke="#2563EB" fill="none" />
+  <path stroke-width="2.8" stroke-linejoin="round" d="M246 67 L258 79" stroke="#2563EB" fill="none" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start" x="493" y="105.93" fill="#1E3A5F">G(0) = 5</text>
+  <path stroke-width="1.2" stroke-linejoin="round" d="M493 128 L657 128" stroke="#64748B" fill="none" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="18" font-weight="700" text-anchor="start" x="493" y="172.94" fill="#1E3A5F">○  Điểm không</text>
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start" x="515" y="203.94" fill="#2563EB">s = −4</text>
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="18" font-weight="700" text-anchor="start" x="493" y="256.94" fill="#1E3A5F">×  Cặp cực</text>
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start" x="515" y="287.94" fill="#2563EB">s = −2 ± j4</text>
+</svg>

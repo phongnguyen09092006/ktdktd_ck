@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="445" viewBox="0 0 740 445" role="img">
+  <title>Câu 117 — Bồn nước, bơm cấp và tải xả liên tục</title>
+  <rect width="100%" height="100%" fill="#FFFFFF" />
+  <defs><marker id="arrow0" markerWidth="10" markerHeight="10" refX="10" refY="5" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 10 10"><path d="M0 0 L10 5 L0 10 Z" fill="#2563EB" /></marker></defs>
+  <path d="M146 165 L474 165 L474 340 L146 340 Z" fill="#2563EB" opacity="0.12" />
+  <path stroke-width="2.2" stroke-linejoin="round" d="M146 165 L474 165" stroke="#2563EB" fill="none" />
+  <path stroke-width="3" stroke-linejoin="round" d="M146 111 L146 340 L301 340 L301 366" stroke="#1E3A5F" fill="none" />
+  <path stroke-width="3" stroke-linejoin="round" d="M474 111 L474 340 L319 340 L319 366" stroke="#1E3A5F" fill="none" />
+  <path stroke-width="1.8" stroke-linejoin="round" d="M44 64 L115 64" stroke="#0F172A" fill="none" />
+  <circle stroke-width="2.2" cx="140" cy="64" r="25" stroke="#1E3A5F" fill="#FFFFFF" />
+  <path stroke-width="2" stroke-linejoin="round" d="M128 48 L158 64 L128 80 L128 48" stroke="#1E3A5F" fill="none" />
+  <path stroke-width="2.7" stroke-linejoin="round" marker-end="url(#arrow0)" d="M165 64 L246 64 L246 128" stroke="#2563EB" fill="none" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="17" font-weight="700" text-anchor="end" x="140" y="114.61" fill="#1E3A5F">Bơm</text>
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="18" font-weight="700" text-anchor="start" x="278" y="54.94" fill="#1E3A5F">Q<tspan dy="4" font-size="13">in</tspan><tspan dy="-4"> = 0.01 m</tspan><tspan dy="-6" font-size="13">3</tspan><tspan dy="6">/s</tspan></text>
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="16" font-weight="400" text-anchor="start" x="278" y="85.28" fill="#1E3A5F">Khi u = 1</text>
+  <path stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="7 4" d="M146 140 L510 140" stroke="#1E3A5F" fill="none" />
+  <path stroke-width="3" stroke-linejoin="round" d="M466 140 L482 140" stroke="#1E3A5F" fill="none" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="17" font-weight="700" text-anchor="start" x="523" y="145.61" fill="#1E3A5F">y<tspan dy="4" font-size="13">H</tspan><tspan dy="-4"> = 1.6 m</tspan></text>
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="16" font-weight="400" text-anchor="start" x="628" y="145.28" fill="#1E3A5F">Tắt bơm</text>
+  <path stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="7 4" d="M146 190 L510 190" stroke="#1E3A5F" fill="none" />
+  <path stroke-width="3" stroke-linejoin="round" d="M466 190 L482 190" stroke="#1E3A5F" fill="none" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="17" font-weight="700" text-anchor="start" x="523" y="195.61" fill="#1E3A5F">y<tspan dy="4" font-size="13">L</tspan><tspan dy="-4"> = 1.2 m</tspan></text>
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="16" font-weight="400" text-anchor="start" x="628" y="195.28" fill="#1E3A5F">Bật bơm</text>
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="20" font-weight="700" text-anchor="middle" x="310" y="273.6" fill="#1E3A5F">A = 0.5 m<tspan dy="-7" font-size="15">2</tspan></text>
+  <path stroke-width="2.7" stroke-linejoin="round" marker-end="url(#arrow0)" d="M310 351 L310 411" stroke="#2563EB" fill="none" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="18" font-weight="700" text-anchor="start" x="348" y="379.94" fill="#1E3A5F">Q<tspan dy="4" font-size="13">out</tspan><tspan dy="-4"> = 0.002 m</tspan><tspan dy="-6" font-size="13">3</tspan><tspan dy="6">/s</tspan></text>
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="16" font-weight="400" text-anchor="start" x="348" y="410.28" fill="#1E3A5F">Xả liên tục</text>
+</svg>

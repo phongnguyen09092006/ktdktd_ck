@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="372" viewBox="0 0 720 372" role="img">
+  <title>Câu 95 — Cầu Wheatstone cân bằng</title>
+  <rect width="100%" height="100%" fill="#FFFFFF" />
+  <path stroke-width="2.4" stroke-linejoin="round" d="M346 55 L374 55" stroke="#0F172A" fill="none" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="17" font-weight="700" text-anchor="middle" x="360" y="38.61" fill="#1E3A5F">V<tspan dy="4" font-size="13">s</tspan></text>
+  <path stroke-width="1.8" stroke-linejoin="round" d="M360 55 L360 74" stroke="#0F172A" fill="none" />
+  <path stroke-width="1.8" stroke-linejoin="round" d="M209 74 L511 74" stroke="#0F172A" fill="none" />
+  <circle stroke-width="0" cx="360" cy="74" r="4" stroke="#0F172A" fill="#0F172A" />
+  <path stroke-width="1.8" stroke-linejoin="round" d="M209 310 L511 310" stroke="#0F172A" fill="none" />
+  <circle stroke-width="0" cx="360" cy="310" r="4" stroke="#0F172A" fill="#0F172A" />
+  <path stroke-width="1.8" stroke-linejoin="round" d="M360 310 L360 333" stroke="#0F172A" fill="none" />
+  <path stroke-width="2" stroke-linejoin="round" d="M345 333 L375 333" stroke="#0F172A" fill="none" />
+  <path stroke-width="2" stroke-linejoin="round" d="M350 339 L370 339" stroke="#0F172A" fill="none" />
+  <path stroke-width="2" stroke-linejoin="round" d="M355 345 L365 345" stroke="#0F172A" fill="none" />
+  <path stroke-width="1.8" stroke-linejoin="round" d="M209 74 L209 114" stroke="#0F172A" fill="none" />
+  <rect stroke-width="1.8" x="201" y="114" width="16" height="38" rx="0" fill="#FFFFFF" stroke="#1E3A5F" />
+  <path stroke-width="1.8" stroke-linejoin="round" d="M209 152 L209 192" stroke="#0F172A" fill="none" />
+  <path stroke-width="1.8" stroke-linejoin="round" d="M209 192 L209 232" stroke="#0F172A" fill="none" />
+  <rect stroke-width="1.8" x="201" y="232" width="16" height="38" rx="0" fill="#FFFFFF" stroke="#1E3A5F" />
+  <path stroke-width="1.8" stroke-linejoin="round" d="M209 270 L209 310" stroke="#0F172A" fill="none" />
+  <path stroke-width="1.8" stroke-linejoin="round" d="M511 74 L511 114" stroke="#0F172A" fill="none" />
+  <rect stroke-width="1.8" x="503" y="114" width="16" height="38" rx="0" fill="#FFFFFF" stroke="#1E3A5F" />
+  <path stroke-width="1.8" stroke-linejoin="round" d="M511 152 L511 192" stroke="#0F172A" fill="none" />
+  <path stroke-width="1.8" stroke-linejoin="round" d="M511 192 L511 232" stroke="#0F172A" fill="none" />
+  <rect stroke-width="1.8" x="503" y="232" width="16" height="38" rx="0" fill="#FFFFFF" stroke="#1E3A5F" />
+  <path stroke-width="1.8" stroke-linejoin="round" d="M511 270 L511 310" stroke="#0F172A" fill="none" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="17" font-weight="400" text-anchor="end" x="190" y="138.61" fill="#1E3A5F">R<tspan dy="4" font-size="13">1</tspan><tspan dy="-4"> = 120 Ω</tspan></text>
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="17" font-weight="400" text-anchor="end" x="190" y="256.61" fill="#1E3A5F">R<tspan dy="4" font-size="13">2</tspan><tspan dy="-4"> = 180 Ω</tspan></text>
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="17" font-weight="400" text-anchor="start" x="530" y="138.61" fill="#1E3A5F">R<tspan dy="4" font-size="13">3</tspan><tspan dy="-4"> = 200 Ω</tspan></text>
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="18" font-weight="700" text-anchor="start" x="530" y="256.94" fill="#2563EB">R<tspan dy="4" font-size="13">4</tspan><tspan dy="-4"> = ?</tspan></text>
+  <path stroke-width="1.8" stroke-linejoin="round" d="M209 192 L336 192" stroke="#0F172A" fill="none" />
+  <path stroke-width="1.8" stroke-linejoin="round" d="M384 192 L511 192" stroke="#0F172A" fill="none" />
+  <circle stroke-width="2.1" cx="360" cy="192" r="24" stroke="#1E3A5F" fill="#FFFFFF" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="20" font-weight="700" text-anchor="middle" x="360" y="198.6" fill="#1E3A5F">V</text>
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle" x="360" y="149.94" fill="#2563EB">V<tspan dy="4" font-size="13">b</tspan><tspan dy="-4"> = 0 V</tspan></text>
+  <circle stroke-width="0" cx="209" cy="192" r="4" stroke="#0F172A" fill="#0F172A" />
+  <circle stroke-width="0" cx="511" cy="192" r="4" stroke="#0F172A" fill="#0F172A" />
+</svg>

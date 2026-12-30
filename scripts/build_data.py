@@ -3,9 +3,60 @@
 import json
 import os
 import re
-import sys
+from pathlib import Path
+from typing import TypedDict
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+IMAGE = re.compile(r"!\[([^\]\n]+)\]\(([^)\n]+)\)")
+INDENTED_IMAGE = re.compile(r"\s+" + IMAGE.pattern)
+
+
+class Answer(TypedDict):
+    answer: str
+    difficulty: str
+    source: str
+
+
+class Question(Answer):
+    question: str
+    options: dict[str, str]
+
+
+class TheoryQuestion(Question):
+    id: int
+    part: int
+    explanation: str
+
+
+class Sample(Question):
+    id: str
+    solution: str
+
+
+class PracticeAnswer(Answer):
+    topicId: int
+    explanation: str
+
+
+class PracticeQuestion(PracticeAnswer):
+    id: int
+    question: str
+    options: dict[str, str]
+
+
+class Topic(TypedDict):
+    id: int
+    title: str
+    method: list[str]
+    samples: list[Sample]
+    questions: list[PracticeQuestion]
+
+
+class FormulaBlock(TypedDict):
+    subtitle: str | None
+    notes: list[str]
+    headers: list[str]
+    rows: list[list[str]]
 
 
 def read_md(filename: str) -> str:
@@ -13,7 +64,7 @@ def read_md(filename: str) -> str:
         return f.read()
 
 
-def parse_options_and_stem(block: str):
+def parse_options_and_stem(block: str) -> tuple[str, dict[str, str], str]:
     """Split a question/sample block into (stem, options_dict, remainder_after_D)."""
     m_a = re.search(r"(?m)^A\.\s+", block)
     if not m_a:
@@ -32,7 +83,7 @@ def parse_options_and_stem(block: str):
     return stem, opts, remainder
 
 
-def parse_theory(md: str):
+def parse_theory(md: str) -> list[TheoryQuestion]:
     split_idx = md.find("# PHẦN ĐÁP ÁN")
     assert split_idx != -1, "Missing '# PHẦN ĐÁP ÁN' in 01_Ly_Thuyet_MCQ.md"
     body = md[:split_idx]
@@ -40,9 +91,9 @@ def parse_theory(md: str):
 
     # Quick answer table cross-check
     tbl = {}
-    for m in re.finditer(r"(?m)^\|\s*\*\*(\d+)–(\d+)\*\*\s*\|(.+)\|$", ans_section):
-        start = int(m.group(1))
-        for i, cell in enumerate(m.group(3).split("|")):
+    for row in re.finditer(r"(?m)^\|\s*\*\*(\d+)–(\d+)\*\*\s*\|(.+)\|$", ans_section):
+        start = int(row.group(1))
+        for i, cell in enumerate(row.group(3).split("|")):
             tbl[start + i] = cell.strip()
 
     # Detailed explanations
@@ -65,7 +116,7 @@ def parse_theory(md: str):
             }
 
     # Questions
-    items = []
+    items: list[TheoryQuestion] = []
     q_blocks = re.split(r"(?m)(?=^\*\*Câu \d+\.\*\*)", body)
     for b in q_blocks:
         mh = re.match(r"^\*\*Câu (\d+)\.\*\*\s*", b)
@@ -101,7 +152,7 @@ def parse_theory(md: str):
     return items
 
 
-def parse_practice(md: str):
+def parse_practice(md: str) -> list[Topic]:
     split_idx = md.find("# PHẦN ĐÁP ÁN")
     assert split_idx != -1, "Missing '# PHẦN ĐÁP ÁN' in 02_Bai_Tap_MCQ.md"
     body = md[:split_idx]
@@ -135,8 +186,9 @@ def parse_practice(md: str):
     pat_exp = re.compile(
         r"^- \*\*Câu (\d+) \(Dạng (\d+)\) — Đáp án: ([ABCD])\*\* \*\(Độ khó: ([^)]+)\)\* — (.+?) — \*\*\[Nguồn: ([^\]]+)\]\*\*$"
     )
-    q_meta = {}
-    for line in exp_section.splitlines():
+    q_meta: dict[int, PracticeAnswer] = {}
+    exp_lines = exp_section.splitlines()
+    for idx, line in enumerate(exp_lines):
         if line.startswith("- **Câu "):
             m = pat_exp.match(line.strip())
             if not m:
@@ -149,8 +201,10 @@ def parse_practice(md: str):
                 "explanation": m.group(5).strip(),
                 "source": m.group(6).strip(),
             }
+            if idx + 1 < len(exp_lines) and INDENTED_IMAGE.fullmatch(exp_lines[idx + 1]):
+                q_meta[qid]["explanation"] += "\n\n" + exp_lines[idx + 1].strip()
 
-    topics = []
+    topics: list[Topic] = []
     sections = re.split(r"(?m)(?=^## Dạng \d+:)", body)
     total_samples = 0
     total_questions = 0
@@ -178,7 +232,7 @@ def parse_practice(md: str):
             r"### Bài giải mẫu\s+(.*?)\s+### Bài tập tự luyện", sec, re.S
         )
         assert m_samp, f"Missing samples section in Dạng {tid}"
-        samples = []
+        samples: list[Sample] = []
         for sb in re.split(r"(?m)(?=^\*\*Mẫu \d+\.\d+\.\*\*)", m_samp.group(1)):
             ms = re.match(r"^\*\*Mẫu (\d+\.\d+)\.\*\*\s*(?:\*\(([^)]+)\)\*\s*)?", sb)
             if not ms:
@@ -216,7 +270,7 @@ def parse_practice(md: str):
 
         # Practice questions
         prac_part = sec[sec.find("### Bài tập tự luyện") :]
-        questions = []
+        questions: list[PracticeQuestion] = []
         for qb in re.split(r"(?m)(?=^\*\*Câu \d+\.\*\*)", prac_part):
             mq = re.match(r"^\*\*Câu (\d+)\.\*\*\s*", qb)
             if not mq:
@@ -259,7 +313,46 @@ def parse_practice(md: str):
     return topics
 
 
-def split_table_row(line: str):
+def validate_figures(topics: list[Topic]) -> None:
+    """Check image ownership and keep solution figures out of question stems."""
+    referenced: set[str] = set()
+
+    def register(text: str, expected: str) -> None:
+        for alt, src in IMAGE.findall(text):
+            if not alt.strip() or src != f"figures/{expected}.svg":
+                raise ValueError(f"Unexpected image for {expected}: {src!r} ({alt!r})")
+            if src in referenced:
+                raise ValueError(f"Duplicate image: {src}")
+            referenced.add(src)
+
+    for topic in topics:
+        prefix = f"d{topic['id']:02d}_"
+        for sample in topic["samples"]:
+            name = prefix + "m" + sample["id"].replace(".", "_")
+            register(sample["question"], name)
+            register(sample["solution"], name + "_sol")
+        for question in topic["questions"]:
+            name = f"{prefix}c{question['id']:03d}"
+            register(question["question"], name)
+            register(question["explanation"], name + "_sol")
+
+    available = {
+        path.relative_to(ROOT).as_posix()
+        for path in Path(ROOT, "figures").rglob("*.svg")
+        if path.is_file()
+    }
+    missing, orphans = referenced - available, available - referenced
+    if missing or orphans:
+        raise ValueError(f"Missing SVGs: {sorted(missing)}. Orphan SVGs: {sorted(orphans)}")
+    solutions = sum(src.endswith("_sol.svg") for src in referenced)
+    if len(referenced) != 62 or solutions != 12:
+        raise ValueError(
+            f"Expected 62 SVGs including 12 solutions, got {len(referenced)} and {solutions}"
+        )
+    print(f"Validated {len(referenced)} SVGs (50 questions, {solutions} solutions)")
+
+
+def split_table_row(line: str) -> list[str]:
     s = line.strip()
     if s.startswith("|"):
         s = s[1:]
@@ -268,11 +361,13 @@ def split_table_row(line: str):
     return [c.strip() for c in re.split(r"(?<!\\)\|", s)]
 
 
-def parse_formulas_and_flashcards(md: str):
+def parse_formulas_and_flashcards(
+    md: str,
+) -> tuple[list[dict[str, object]], list[dict[str, object]]]:
     # Remove top-level H1 & header quote
     h2_parts = re.split(r"(?m)(?=^## )", md)
-    sections = []
-    flashcards = []
+    sections: list[dict[str, object]] = []
+    flashcards: list[dict[str, object]] = []
     fc_id = 1
 
     for part in h2_parts:
@@ -302,7 +397,7 @@ def parse_formulas_and_flashcards(md: str):
             short = "MATLAB"
 
         blocks = []
-        current = {"subtitle": None, "notes": [], "headers": [], "rows": []}
+        current: FormulaBlock = {"subtitle": None, "notes": [], "headers": [], "rows": []}
         i = 1
         while i < len(lines):
             ln = lines[i]
@@ -418,14 +513,17 @@ def parse_formulas_and_flashcards(md: str):
     return sections, flashcards
 
 
-def main():
+def main() -> None:
     theory = parse_theory(read_md("01_Ly_Thuyet_MCQ.md"))
     topics = parse_practice(read_md("02_Bai_Tap_MCQ.md"))
+    validate_figures(topics)
     formulas, flashcards = parse_formulas_and_flashcards(
         read_md("03_Tong_Hop_Cong_Thuc.md")
     )
 
     errata_count = sum(1 for fc in flashcards if fc["hasErrata"])
+    sample_count = sum(len(t["samples"]) for t in topics)
+    practice_count = sum(len(t["questions"]) for t in topics)
     data = {
         "meta": {
             "course": "ME2009",
@@ -440,7 +538,7 @@ def main():
                 {
                     "label": "Bài tập MCQ (24 mẫu + 120 câu)",
                     "file": "./02_Bai_Tap_MCQ.pdf",
-                    "pages": 45,
+                    "pages": 77,
                 },
                 {
                     "label": "Tổng hợp Công thức (L1–L14)",
@@ -451,8 +549,8 @@ def main():
             "counts": {
                 "theory": len(theory),
                 "topics": len(topics),
-                "samples": sum(len(t["samples"]) for t in topics),
-                "practice": sum(len(t["questions"]) for t in topics),
+                "samples": sample_count,
+                "practice": practice_count,
                 "formulas": len(formulas),
                 "flashcards": len(flashcards),
                 "errata": errata_count,
@@ -472,8 +570,7 @@ def main():
     print(
         f"Generated {out_path} ({size_kb:.1f} KB): "
         f"theory={len(theory)}, topics={len(topics)}, "
-        f"samples={data['meta']['counts']['samples']}, "
-        f"practice={data['meta']['counts']['practice']}, "
+        f"samples={sample_count}, practice={practice_count}, "
         f"formulas={len(formulas)}, flashcards={len(flashcards)} (errata={errata_count})"
     )
 

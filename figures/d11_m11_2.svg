@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="750" height="431" viewBox="0 0 750 431" role="img">
+  <title>Mẫu 11.2 — Tầng công suất PWM cho động cơ DC</title>
+  <rect width="100%" height="100%" fill="#FFFFFF" />
+  <defs><marker id="arrow0" markerWidth="10" markerHeight="10" refX="10" refY="5" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 10 10"><path d="M0 0 L10 5 L0 10 Z" fill="#2563EB" /></marker><marker id="arrow1" markerWidth="10" markerHeight="10" refX="10" refY="5" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 10 10"><path d="M0 0 L10 5 L0 10 Z" fill="#0F172A" /></marker></defs>
+  <path stroke-width="2.4" stroke-linejoin="round" d="M352 55 L380 55" stroke="#0F172A" fill="none" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="17" font-weight="700" text-anchor="middle" x="366" y="38.61" fill="#1E3A5F">+V<tspan dy="4" font-size="13">s</tspan><tspan dy="-4"> = 24 V</tspan></text>
+  <path stroke-width="1.8" stroke-linejoin="round" d="M366 55 L366 93" stroke="#0F172A" fill="none" />
+  <circle stroke-width="2.2" cx="366" cy="117" r="24" stroke="#1E3A5F" fill="#F8FAFC" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="20" font-weight="700" text-anchor="middle" x="366" y="123.6" fill="#1E3A5F">M</text>
+  <path stroke-width="1.8" stroke-linejoin="round" d="M366 141 L366 159" stroke="#0F172A" fill="none" />
+  <path stroke-width="2.3" stroke-linejoin="round" d="M366 159 C387 159 387 173 366 173 C387 173 387 187 366 187 C387 187 387 201 366 201 C387 201 387 215 366 215" stroke="#1E3A5F" fill="none" />
+  <path stroke-width="1.8" stroke-linejoin="round" d="M366 215 L366 272" stroke="#0F172A" fill="none" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="17" font-weight="400" text-anchor="end" x="303" y="121.61" fill="#1E3A5F">Động cơ DC</text>
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="17" font-weight="400" text-anchor="end" x="303" y="191.61" fill="#1E3A5F">L = 1.2 mH</text>
+  <path stroke-width="2.1" stroke-linejoin="round" marker-end="url(#arrow0)" d="M422 111 L422 197" stroke="#2563EB" fill="none" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="17" font-weight="400" text-anchor="start" x="436" y="158.61" fill="#2563EB">I = 5 A</text>
+  <path stroke-width="1.8" stroke-linejoin="round" d="M366 74 L548 74 L548 129.5" stroke="#0F172A" fill="none" />
+  <path stroke-width="1.8" stroke-linejoin="round" d="M548 129.5 L548 142.5" stroke="#0F172A" fill="none" />
+  <path stroke-width="1.8" stroke-linejoin="round" d="M548 166.5 L548 179.5" stroke="#0F172A" fill="none" />
+  <path stroke-width="2" stroke-linejoin="round" d="M534 166.5 L562 166.5 L548 142.5 L534 166.5" stroke="#1E3A5F" fill="#F8FAFC" />
+  <path stroke-width="2.8" stroke-linejoin="round" d="M532 142.5 L564 142.5" stroke="#0F172A" fill="none" />
+  <path stroke-width="1.8" stroke-linejoin="round" d="M548 179.5 L548 235 L366 235" stroke="#0F172A" fill="none" />
+  <circle stroke-width="0" cx="366" cy="74" r="4" stroke="#0F172A" fill="#0F172A" />
+  <circle stroke-width="0" cx="366" cy="235" r="4" stroke="#0F172A" fill="#0F172A" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle" x="570" y="135.45" fill="#1E3A5F">K</text>
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle" x="570" y="183.45" fill="#1E3A5F">A</text>
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="17" font-weight="700" text-anchor="start" x="592" y="145.61" fill="#1E3A5F">Flyback</text>
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="17" font-weight="400" text-anchor="start" x="592" y="175.61" fill="#1E3A5F">V<tspan dy="4" font-size="13">F</tspan><tspan dy="-4"> = 0.8 V</tspan></text>
+  <path stroke-width="1.8" stroke-linejoin="round" d="M300 316 L327 316" stroke="#0F172A" fill="none" />
+  <path stroke-width="2.6" stroke-linejoin="round" d="M327 293 L327 339" stroke="#0F172A" fill="none" />
+  <path stroke-width="3.1" stroke-linejoin="round" d="M337 289 L337 303" stroke="#0F172A" fill="none" />
+  <path stroke-width="3.1" stroke-linejoin="round" d="M337 309 L337 323" stroke="#0F172A" fill="none" />
+  <path stroke-width="3.1" stroke-linejoin="round" d="M337 329 L337 343" stroke="#0F172A" fill="none" />
+  <path stroke-width="1.8" stroke-linejoin="round" d="M337 296 L366 296 L366 272" stroke="#0F172A" fill="none" />
+  <path stroke-width="1.8" stroke-linejoin="round" d="M337 336 L366 336 L366 360" stroke="#0F172A" fill="none" />
+  <path stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow1)" d="M366 336 L366 316 L337 316" stroke="#0F172A" fill="none" />
+  <circle stroke-width="0" cx="366" cy="336" r="4" stroke="#0F172A" fill="#0F172A" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle" x="311" y="304.95" fill="#1E3A5F">G</text>
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle" x="382" y="286.95" fill="#1E3A5F">D</text>
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle" x="382" y="354.95" fill="#1E3A5F">S</text>
+  <path stroke-width="1.8" stroke-linejoin="round" d="M366 360 L366 390" stroke="#0F172A" fill="none" />
+  <path stroke-width="2" stroke-linejoin="round" d="M351 390 L381 390" stroke="#0F172A" fill="none" />
+  <path stroke-width="2" stroke-linejoin="round" d="M356 396 L376 396" stroke="#0F172A" fill="none" />
+  <path stroke-width="2" stroke-linejoin="round" d="M361 402 L371 402" stroke="#0F172A" fill="none" />
+  <rect stroke-width="1.8" x="35" y="261" width="191" height="110" rx="4" fill="#F8FAFC" stroke="#1E3A5F" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle" x="130" y="291.94" fill="#1E3A5F">PWM</text>
+  <path stroke-width="2.2" stroke-linejoin="round" d="M67 324 L77 324 L77 305 L97 305 L97 324 L127 324 L127 305 L147 305 L147 324 L177 324 L177 305 L194 305" stroke="#2563EB" fill="none" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle" x="130" y="354.28" fill="#1E3A5F">f = 20 kHz,  D = 0.4</text>
+  <path stroke-width="1.8" stroke-linejoin="round" d="M226 316 L300 316" stroke="#0F172A" fill="none" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="18" font-weight="700" text-anchor="start" x="427" y="301.94" fill="#1E3A5F">N-MOSFET</text>
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start" x="427" y="339.94" fill="#1E3A5F">R<tspan dy="4" font-size="13">DS(on)</tspan><tspan dy="-4"> = 0.04 Ω</tspan></text>
+</svg>

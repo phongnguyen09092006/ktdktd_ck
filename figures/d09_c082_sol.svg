@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="406" viewBox="0 0 760 406" role="img">
+  <title>Câu 82 — Biên độ Bode và độ dốc từng đoạn</title>
+  <rect width="100%" height="100%" fill="#FFFFFF" />
+  <path stroke-width="0.8" stroke-linejoin="round" d="M130.843 103 L130.843 330" stroke="#64748B" fill="none" stroke-opacity="0.12" />
+  <path stroke-width="0.8" stroke-linejoin="round" d="M159.821 103 L159.821 330" stroke="#64748B" fill="none" stroke-opacity="0.12" />
+  <path stroke-width="0.8" stroke-linejoin="round" d="M200.664 103 L200.664 330" stroke="#64748B" fill="none" stroke-opacity="0.12" />
+  <path stroke-width="0.8" stroke-linejoin="round" d="M216.191 103 L216.191 330" stroke="#64748B" fill="none" stroke-opacity="0.12" />
+  <path stroke-width="0.8" stroke-linejoin="round" d="M229.642 103 L229.642 330" stroke="#64748B" fill="none" stroke-opacity="0.12" />
+  <path stroke-width="0.8" stroke-linejoin="round" d="M241.506 103 L241.506 330" stroke="#64748B" fill="none" stroke-opacity="0.12" />
+  <path stroke-width="0.8" stroke-linejoin="round" d="M362.783 103 L362.783 330" stroke="#64748B" fill="none" stroke-opacity="0.12" />
+  <path stroke-width="0.8" stroke-linejoin="round" d="M391.761 103 L391.761 330" stroke="#64748B" fill="none" stroke-opacity="0.12" />
+  <path stroke-width="0.8" stroke-linejoin="round" d="M432.604 103 L432.604 330" stroke="#64748B" fill="none" stroke-opacity="0.12" />
+  <path stroke-width="0.8" stroke-linejoin="round" d="M448.132 103 L448.132 330" stroke="#64748B" fill="none" stroke-opacity="0.12" />
+  <path stroke-width="0.8" stroke-linejoin="round" d="M461.582 103 L461.582 330" stroke="#64748B" fill="none" stroke-opacity="0.12" />
+  <path stroke-width="0.8" stroke-linejoin="round" d="M473.447 103 L473.447 330" stroke="#64748B" fill="none" stroke-opacity="0.12" />
+  <path stroke-width="0.8" stroke-linejoin="round" d="M594.723 103 L594.723 330" stroke="#64748B" fill="none" stroke-opacity="0.12" />
+  <path stroke-width="0.8" stroke-linejoin="round" d="M623.702 103 L623.702 330" stroke="#64748B" fill="none" stroke-opacity="0.12" />
+  <path stroke-width="0.8" stroke-linejoin="round" d="M664.544 103 L664.544 330" stroke="#64748B" fill="none" stroke-opacity="0.12" />
+  <path stroke-width="0.8" stroke-linejoin="round" d="M680.072 103 L680.072 330" stroke="#64748B" fill="none" stroke-opacity="0.12" />
+  <path stroke-width="0.8" stroke-linejoin="round" d="M693.523 103 L693.523 330" stroke="#64748B" fill="none" stroke-opacity="0.12" />
+  <path stroke-width="0.8" stroke-linejoin="round" d="M705.387 103 L705.387 330" stroke="#64748B" fill="none" stroke-opacity="0.12" />
+  <path stroke-width="1" stroke-linejoin="round" d="M90 103 L90 330" stroke="#64748B" fill="none" stroke-opacity="0.24" />
+  <path stroke-width="1.4" stroke-linejoin="round" d="M90 330 L90 335" stroke="#64748B" fill="none" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="400" text-anchor="middle" x="90" y="352.95" fill="#1E3A5F">0.2</text>
+  <path stroke-width="1" stroke-linejoin="round" d="M182.298 103 L182.298 330" stroke="#64748B" fill="none" stroke-opacity="0.24" />
+  <path stroke-width="1.4" stroke-linejoin="round" d="M182.298 330 L182.298 335" stroke="#64748B" fill="none" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="400" text-anchor="middle" x="182.298" y="352.95" fill="#1E3A5F">0.5</text>
+  <path stroke-width="1" stroke-linejoin="round" d="M252.119 103 L252.119 330" stroke="#64748B" fill="none" stroke-opacity="0.24" />
+  <path stroke-width="1.4" stroke-linejoin="round" d="M252.119 330 L252.119 335" stroke="#64748B" fill="none" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="400" text-anchor="middle" x="252.119" y="352.95" fill="#1E3A5F">1</text>
+  <path stroke-width="1" stroke-linejoin="round" d="M321.94 103 L321.94 330" stroke="#64748B" fill="none" stroke-opacity="0.24" />
+  <path stroke-width="1.4" stroke-linejoin="round" d="M321.94 330 L321.94 335" stroke="#64748B" fill="none" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="400" text-anchor="middle" x="321.94" y="352.95" fill="#1E3A5F">2</text>
+  <path stroke-width="1" stroke-linejoin="round" d="M414.239 103 L414.239 330" stroke="#64748B" fill="none" stroke-opacity="0.24" />
+  <path stroke-width="1.4" stroke-linejoin="round" d="M414.239 330 L414.239 335" stroke="#64748B" fill="none" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="400" text-anchor="middle" x="414.239" y="352.95" fill="#1E3A5F">5</text>
+  <path stroke-width="1" stroke-linejoin="round" d="M484.06 103 L484.06 330" stroke="#64748B" fill="none" stroke-opacity="0.24" />
+  <path stroke-width="1.4" stroke-linejoin="round" d="M484.06 330 L484.06 335" stroke="#64748B" fill="none" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="400" text-anchor="middle" x="484.06" y="352.95" fill="#1E3A5F">10</text>
+  <path stroke-width="1" stroke-linejoin="round" d="M553.881 103 L553.881 330" stroke="#64748B" fill="none" stroke-opacity="0.24" />
+  <path stroke-width="1.4" stroke-linejoin="round" d="M553.881 330 L553.881 335" stroke="#64748B" fill="none" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="400" text-anchor="middle" x="553.881" y="352.95" fill="#1E3A5F">20</text>
+  <path stroke-width="1" stroke-linejoin="round" d="M646.179 103 L646.179 330" stroke="#64748B" fill="none" stroke-opacity="0.24" />
+  <path stroke-width="1.4" stroke-linejoin="round" d="M646.179 330 L646.179 335" stroke="#64748B" fill="none" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="400" text-anchor="middle" x="646.179" y="352.95" fill="#1E3A5F">50</text>
+  <path stroke-width="1" stroke-linejoin="round" d="M716 103 L716 330" stroke="#64748B" fill="none" stroke-opacity="0.24" />
+  <path stroke-width="1.4" stroke-linejoin="round" d="M716 330 L716 335" stroke="#64748B" fill="none" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="400" text-anchor="middle" x="716" y="352.95" fill="#1E3A5F">100</text>
+  <path stroke-width="1" stroke-linejoin="round" d="M90 307.745 L716 307.745" stroke="#64748B" fill="none" stroke-opacity="0.24" />
+  <path stroke-width="1.4" stroke-linejoin="round" d="M85 307.745 L90 307.745" stroke="#64748B" fill="none" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="400" text-anchor="end" x="79" y="312.695" fill="#1E3A5F">−60</text>
+  <path stroke-width="1" stroke-linejoin="round" d="M90 263.235 L716 263.235" stroke="#64748B" fill="none" stroke-opacity="0.24" />
+  <path stroke-width="1.4" stroke-linejoin="round" d="M85 263.235 L90 263.235" stroke="#64748B" fill="none" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="400" text-anchor="end" x="79" y="268.185" fill="#1E3A5F">−50</text>
+  <path stroke-width="1" stroke-linejoin="round" d="M90 218.725 L716 218.725" stroke="#64748B" fill="none" stroke-opacity="0.24" />
+  <path stroke-width="1.4" stroke-linejoin="round" d="M85 218.725 L90 218.725" stroke="#64748B" fill="none" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="400" text-anchor="end" x="79" y="223.675" fill="#1E3A5F">−40</text>
+  <path stroke-width="1" stroke-linejoin="round" d="M90 174.216 L716 174.216" stroke="#64748B" fill="none" stroke-opacity="0.24" />
+  <path stroke-width="1.4" stroke-linejoin="round" d="M85 174.216 L90 174.216" stroke="#64748B" fill="none" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="400" text-anchor="end" x="79" y="179.166" fill="#1E3A5F">−30</text>
+  <path stroke-width="1" stroke-linejoin="round" d="M90 129.706 L716 129.706" stroke="#64748B" fill="none" stroke-opacity="0.24" />
+  <path stroke-width="1.4" stroke-linejoin="round" d="M85 129.706 L90 129.706" stroke="#64748B" fill="none" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="400" text-anchor="end" x="79" y="134.656" fill="#1E3A5F">−20</text>
+  <path stroke-width="1.8" stroke-linejoin="round" d="M90 103 L90 330 L716 330" stroke="#1E3A5F" fill="none" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="16" font-weight="400" text-anchor="end" x="716" y="379.28" fill="#1E3A5F">ω (rad/s)</text>
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="17" font-weight="700" text-anchor="start" x="90" y="39.61" fill="#1E3A5F">Biên độ (dB)</text>
+  <path stroke-width="2.8" stroke-linejoin="round" d="M296 34 L330 34" stroke="#2563EB" fill="none" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="16" font-weight="400" text-anchor="start" x="339" y="39.28" fill="#1E3A5F">Tiệm cận</text>
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="16" font-weight="400" text-anchor="start" x="485" y="39.28" fill="#1E3A5F">Δ  Thay đổi độ dốc</text>
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="400" text-anchor="end" x="80" y="69.62" fill="#1E3A5F">Độ dốc</text>
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="400" text-anchor="end" x="80" y="91.62" fill="#1E3A5F">dB/dec</text>
+  <path d="M90 60 L252.119 60 L252.119 92 L90 92 Z" fill="#2563EB" opacity="0.13" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="17" font-weight="700" text-anchor="middle" x="171.06" y="81.61" fill="#1E3A5F">−20</text>
+  <path stroke-width="1.1" stroke-linejoin="round" d="M252.119 60 L252.119 92" stroke="#64748B" fill="none" />
+  <path d="M252.119 60 L414.239 60 L414.239 92 L252.119 92 Z" fill="#2563EB" opacity="0.06" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="17" font-weight="700" text-anchor="middle" x="333.179" y="81.61" fill="#1E3A5F">+20</text>
+  <path stroke-width="1.1" stroke-linejoin="round" d="M414.239 60 L414.239 92" stroke="#64748B" fill="none" />
+  <path d="M414.239 60 L484.06 60 L484.06 92 L414.239 92 Z" fill="#2563EB" opacity="0.13" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="17" font-weight="700" text-anchor="middle" x="449.149" y="81.61" fill="#1E3A5F">0</text>
+  <path stroke-width="1.1" stroke-linejoin="round" d="M484.06 60 L484.06 92" stroke="#64748B" fill="none" />
+  <path d="M484.06 60 L716 60 L716 92 L484.06 92 Z" fill="#2563EB" opacity="0.06" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="17" font-weight="700" text-anchor="middle" x="600.03" y="81.61" fill="#1E3A5F">−40</text>
+  <path stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="7 4" d="M252.119 330 L252.119 191.928" stroke="#64748B" fill="none" />
+  <path stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="7 4" d="M414.239 330 L414.239 129.706" stroke="#64748B" fill="none" />
+  <path stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="7 4" d="M484.06 330 L484.06 129.706" stroke="#64748B" fill="none" />
+  <path stroke-width="3" stroke-linejoin="round" d="M90 129.706 L252.119 191.928 L414.239 129.706 L484.06 129.706 L716 307.745" stroke="#2563EB" fill="none" />
+  <circle stroke-width="2" cx="252.119" cy="191.928" r="4.8" stroke="#1E3A5F" fill="#FFFFFF" />
+  <circle stroke-width="2" cx="414.239" cy="129.706" r="4.8" stroke="#1E3A5F" fill="#FFFFFF" />
+  <circle stroke-width="2" cx="484.06" cy="129.706" r="4.8" stroke="#1E3A5F" fill="#FFFFFF" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle" x="252.119" y="170.878" fill="#1E3A5F">Δ +40</text>
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle" x="394.239" y="119.656" fill="#1E3A5F">Δ −20</text>
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle" x="508.06" y="119.656" fill="#1E3A5F">Δ −40</text>
+  <path stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="7 4" d="M553.881 330 L553.881 183.301" stroke="#2563EB" fill="none" />
+  <circle stroke-width="2" cx="553.881" cy="183.301" r="4.8" stroke="#FFFFFF" fill="#2563EB" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="16" font-weight="700" text-anchor="start" x="564.881" y="175.581" fill="#1E3A5F">ω = 20 rad/s</text>
+</svg>

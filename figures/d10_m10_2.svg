@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="252" viewBox="0 0 740 252" role="img">
+  <title>Mẫu 10.2 — Lọc RC trước bộ lấy mẫu</title>
+  <rect width="100%" height="100%" fill="#FFFFFF" />
+  <rect stroke-width="1.8" x="30" y="42" width="195" height="123" rx="4" fill="#F8FAFC" stroke="#1E3A5F" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="17" font-weight="700" text-anchor="middle" x="127" y="71.61" fill="#1E3A5F">Tín hiệu cảm biến</text>
+  <path stroke-width="2.3" stroke-linejoin="round" d="M66 102 L67 100.432 L68 98.8813 L69 97.3647 L70 95.899 L71 94.5 L72 93.1832 L73 91.963 L74 90.8528 L75 89.8647 L76 89.0096 L77 88.2968 L78 87.7342 L79 87.3278 L80 87.0822 L81 87 L82 87.0822 L83 87.3278 L84 87.7342 L85 88.2968 L86 89.0096 L87 89.8647 L88 90.8528 L89 91.963 L90 93.1832 L91 94.5 L92 95.899 L93 97.3647 L94 98.8813 L95 100.432 L96 102 L97 103.568 L98 105.119 L99 106.635 L100 108.101 L101 109.5 L102 110.817 L103 112.037 L104 113.147 L105 114.135 L106 114.99 L107 115.703 L108 116.266 L109 116.672 L110 116.918 L111 117 L112 116.918 L113 116.672 L114 116.266 L115 115.703 L116 114.99 L117 114.135 L118 113.147 L119 112.037 L120 110.817 L121 109.5 L122 108.101 L123 106.635 L124 105.119 L125 103.568 L126 102 L127 100.432 L128 98.8813 L129 97.3647 L130 95.899 L131 94.5 L132 93.1832 L133 91.963 L134 90.8528 L135 89.8647 L136 89.0096 L137 88.2968 L138 87.7342 L139 87.3278 L140 87.0822 L141 87 L142 87.0822 L143 87.3278 L144 87.7342 L145 88.2968 L146 89.0096 L147 89.8647 L148 90.8528 L149 91.963 L150 93.1832 L151 94.5 L152 95.899 L153 97.3647 L154 98.8813 L155 100.432 L156 102 L157 103.568 L158 105.119 L159 106.635 L160 108.101 L161 109.5 L162 110.817 L163 112.037 L164 113.147 L165 114.135 L166 114.99 L167 115.703 L168 116.266 L169 116.672 L170 116.918 L171 117 L172 116.918 L173 116.672 L174 116.266 L175 115.703 L176 114.99 L177 114.135 L178 113.147 L179 112.037 L180 110.817 L181 109.5 L182 108.101 L183 106.635 L184 105.119 L185 103.568 L186 102" stroke="#2563EB" fill="none" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle" x="127" y="145.28" fill="#0F172A">Nhiễu  f = 850 Hz</text>
+  <path stroke-width="1.8" stroke-linejoin="round" d="M225 102 L291 102" stroke="#0F172A" fill="none" />
+  <rect stroke-width="1.8" x="291" y="94" width="58" height="16" rx="0" fill="#FFFFFF" stroke="#1E3A5F" />
+  <path stroke-width="1.8" stroke-linejoin="round" d="M349 102 L415 102" stroke="#0F172A" fill="none" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" x="320" y="75.94" fill="#1E3A5F">R = 1 kΩ</text>
+  <path stroke-width="1.8" stroke-linejoin="round" d="M415 102 L415 149.5" stroke="#0F172A" fill="none" />
+  <path stroke-width="1.8" stroke-linejoin="round" d="M415 159.5 L415 207" stroke="#0F172A" fill="none" />
+  <path stroke-width="2.6" stroke-linejoin="round" d="M393 149.5 L437 149.5" stroke="#0F172A" fill="none" />
+  <path stroke-width="2.6" stroke-linejoin="round" d="M393 159.5 L437 159.5" stroke="#0F172A" fill="none" />
+  <path stroke-width="2" stroke-linejoin="round" d="M400 207 L430 207" stroke="#0F172A" fill="none" />
+  <path stroke-width="2" stroke-linejoin="round" d="M405 213 L425 213" stroke="#0F172A" fill="none" />
+  <path stroke-width="2" stroke-linejoin="round" d="M410 219 L420 219" stroke="#0F172A" fill="none" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start" x="449" y="160.94" fill="#1E3A5F">C = 1 μF</text>
+  <path stroke-width="1.8" stroke-linejoin="round" d="M415 102 L552 102" stroke="#0F172A" fill="none" />
+  <rect stroke-width="1.8" x="552" y="59" width="160" height="86" rx="4" fill="#F8FAFC" stroke="#1E3A5F" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="19" font-weight="700" text-anchor="middle" x="632" y="92.27" fill="#1E3A5F">ADC</text>
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="17" font-weight="400" text-anchor="middle" x="632" y="123.61" fill="#1E3A5F">f<tspan dy="4" font-size="13">s</tspan><tspan dy="-4"> = 1000 Hz</tspan></text>
+  <circle stroke-width="0" cx="415" cy="102" r="4" stroke="#0F172A" fill="#0F172A" />
+</svg>

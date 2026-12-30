@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="329" viewBox="0 0 720 329" role="img">
+  <title>Câu 118 — Mạch Schmitt trigger đảo</title>
+  <rect width="100%" height="100%" fill="#FFFFFF" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle" x="269" y="44.94" fill="#1E3A5F">±V<tspan dy="4" font-size="13">sat</tspan><tspan dy="-4"> = ±12 V</tspan></text>
+  <path stroke-width="2.2" stroke-linejoin="round" d="M234 74 L330 124 L234 174 L234 74" stroke="#1E3A5F" fill="#F8FAFC" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="20" font-weight="700" text-anchor="middle" x="251" y="108.6" fill="#0F172A">−</text>
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="20" font-weight="700" text-anchor="middle" x="251" y="152.6" fill="#0F172A">+</text>
+  <path stroke-width="1.8" stroke-linejoin="round" d="M68 102 L234 102" stroke="#0F172A" fill="none" />
+  <circle stroke-width="2" cx="68" cy="102" r="4" stroke="#0F172A" fill="#FFFFFF" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="17" font-weight="400" text-anchor="middle" x="92" y="84.61" fill="#2563EB">V<tspan dy="4" font-size="13">in</tspan></text>
+  <path stroke-width="1.8" stroke-linejoin="round" d="M330 124 L449 124" stroke="#0F172A" fill="none" />
+  <circle stroke-width="2" cx="449" cy="124" r="4" stroke="#0F172A" fill="#FFFFFF" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="17" font-weight="400" text-anchor="middle" x="411" y="104.61" fill="#2563EB">V<tspan dy="4" font-size="13">out</tspan></text>
+  <path stroke-width="1.8" stroke-linejoin="round" d="M234 146 L198 146 L198 242" stroke="#0F172A" fill="none" />
+  <path stroke-width="1.8" stroke-linejoin="round" d="M68 242 L112 242" stroke="#0F172A" fill="none" />
+  <rect stroke-width="1.8" x="112" y="234" width="42" height="16" rx="0" fill="#FFFFFF" stroke="#1E3A5F" />
+  <path stroke-width="1.8" stroke-linejoin="round" d="M154 242 L198 242" stroke="#0F172A" fill="none" />
+  <circle stroke-width="2" cx="68" cy="242" r="4" stroke="#0F172A" fill="#FFFFFF" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="17" font-weight="400" text-anchor="middle" x="126" y="216.61" fill="#1E3A5F">R<tspan dy="4" font-size="13">1</tspan><tspan dy="-4"> = 10 kΩ</tspan></text>
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="17" font-weight="400" text-anchor="middle" x="91" y="286.61" fill="#2563EB">V<tspan dy="4" font-size="13">ref</tspan><tspan dy="-4"> = 3 V</tspan></text>
+  <circle stroke-width="0" cx="198" cy="242" r="4" stroke="#0F172A" fill="#0F172A" />
+  <path stroke-width="1.8" stroke-linejoin="round" d="M198 242 L272 242" stroke="#0F172A" fill="none" />
+  <rect stroke-width="1.8" x="272" y="234" width="42" height="16" rx="0" fill="#FFFFFF" stroke="#1E3A5F" />
+  <path stroke-width="1.8" stroke-linejoin="round" d="M314 242 L388 242" stroke="#0F172A" fill="none" />
+  <path stroke-width="1.8" stroke-linejoin="round" d="M388 242 L388 124" stroke="#0F172A" fill="none" />
+  <circle stroke-width="0" cx="388" cy="124" r="4" stroke="#0F172A" fill="#0F172A" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="17" font-weight="400" text-anchor="middle" x="293" y="216.61" fill="#1E3A5F">R<tspan dy="4" font-size="13">2</tspan><tspan dy="-4"> = 50 kΩ</tspan></text>
+  <rect stroke-width="1.8" x="496" y="85" width="190" height="158" rx="4" fill="#F8FAFC" stroke="#1E3A5F" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="17" font-weight="700" text-anchor="middle" x="591" y="124.61" fill="#1E3A5F">Ngưỡng chuyển</text>
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" x="591" y="168.94" fill="#1E3A5F">V<tspan dy="4" font-size="13">H</tspan><tspan dy="-4"> = ?</tspan></text>
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" x="591" y="209.94" fill="#1E3A5F">V<tspan dy="4" font-size="13">L</tspan><tspan dy="-4"> = ?</tspan></text>
+</svg>

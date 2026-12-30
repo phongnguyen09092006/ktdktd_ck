@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="372" viewBox="0 0 780 372" role="img">
+  <title>Mẫu 10.1 — Cầu đo biến dạng và INA</title>
+  <rect width="100%" height="100%" fill="#FFFFFF" />
+  <defs><marker id="arrow0" markerWidth="10" markerHeight="10" refX="10" refY="5" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 10 10"><path d="M0 0 L10 5 L0 10 Z" fill="#2563EB" /></marker></defs>
+  <path stroke-width="2.4" stroke-linejoin="round" d="M227.5 55 L255.5 55" stroke="#0F172A" fill="none" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="17" font-weight="700" text-anchor="middle" x="241.5" y="38.61" fill="#1E3A5F">V<tspan dy="4" font-size="13">s</tspan><tspan dy="-4"> = 5 V</tspan></text>
+  <path stroke-width="1.8" stroke-linejoin="round" d="M241.5 55 L241.5 74" stroke="#0F172A" fill="none" />
+  <path stroke-width="1.8" stroke-linejoin="round" d="M159 74 L324 74" stroke="#0F172A" fill="none" />
+  <circle stroke-width="0" cx="241.5" cy="74" r="4" stroke="#0F172A" fill="#0F172A" />
+  <path stroke-width="1.8" stroke-linejoin="round" d="M159 310 L324 310" stroke="#0F172A" fill="none" />
+  <circle stroke-width="0" cx="241.5" cy="310" r="4" stroke="#0F172A" fill="#0F172A" />
+  <path stroke-width="1.8" stroke-linejoin="round" d="M241.5 310 L241.5 333" stroke="#0F172A" fill="none" />
+  <path stroke-width="2" stroke-linejoin="round" d="M226.5 333 L256.5 333" stroke="#0F172A" fill="none" />
+  <path stroke-width="2" stroke-linejoin="round" d="M231.5 339 L251.5 339" stroke="#0F172A" fill="none" />
+  <path stroke-width="2" stroke-linejoin="round" d="M236.5 345 L246.5 345" stroke="#0F172A" fill="none" />
+  <path stroke-width="1.8" stroke-linejoin="round" d="M159 74 L159 114" stroke="#0F172A" fill="none" />
+  <rect stroke-width="1.8" x="151" y="114" width="16" height="38" rx="0" fill="#FFFFFF" stroke="#1E3A5F" />
+  <path stroke-width="1.8" stroke-linejoin="round" d="M159 152 L159 192" stroke="#0F172A" fill="none" />
+  <path stroke-width="1.8" stroke-linejoin="round" d="M159 192 L159 232" stroke="#0F172A" fill="none" />
+  <rect stroke-width="1.8" x="151" y="232" width="16" height="38" rx="0" fill="#FFFFFF" stroke="#1E3A5F" />
+  <path stroke-width="1.8" stroke-linejoin="round" d="M159 270 L159 310" stroke="#0F172A" fill="none" />
+  <path stroke-width="1.8" stroke-linejoin="round" d="M324 74 L324 114" stroke="#0F172A" fill="none" />
+  <rect stroke-width="1.8" x="316" y="114" width="16" height="38" rx="0" fill="#FFFFFF" stroke="#1E3A5F" />
+  <path stroke-width="1.8" stroke-linejoin="round" d="M324 152 L324 192" stroke="#0F172A" fill="none" />
+  <path stroke-width="1.8" stroke-linejoin="round" d="M324 192 L324 232" stroke="#0F172A" fill="none" />
+  <rect stroke-width="1.8" x="316" y="232" width="16" height="38" rx="0" fill="#FFFFFF" stroke="#1E3A5F" />
+  <path stroke-width="1.8" stroke-linejoin="round" d="M324 270 L324 310" stroke="#0F172A" fill="none" />
+  <path stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)" d="M300 275 L348 227" stroke="#2563EB" fill="none" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="17" font-weight="400" text-anchor="end" x="140" y="138.61" fill="#1E3A5F">R<tspan dy="4" font-size="13">1</tspan><tspan dy="-4"> = 120 Ω</tspan></text>
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="17" font-weight="400" text-anchor="end" x="140" y="256.61" fill="#1E3A5F">R<tspan dy="4" font-size="13">2</tspan><tspan dy="-4"> = 120 Ω</tspan></text>
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="17" font-weight="400" text-anchor="start" x="343" y="138.61" fill="#1E3A5F">R<tspan dy="4" font-size="13">3</tspan><tspan dy="-4"> = 120 Ω</tspan></text>
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="17" font-weight="400" text-anchor="start" x="358" y="256.61" fill="#1E3A5F">R<tspan dy="4" font-size="13">4</tspan><tspan dy="-4"> = R + ΔR</tspan></text>
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="16" font-weight="400" text-anchor="start" x="358" y="283.28" fill="#2563EB">ΔR = 0.96 Ω</text>
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="16" font-weight="400" text-anchor="start" x="42" y="338.28" fill="#1E3A5F">R = 120 Ω</text>
+  <path stroke-width="1.8" stroke-linejoin="round" d="M159 192 L247 192 L247 172 L315 172" stroke="#0F172A" fill="none" />
+  <path stroke-width="7" stroke-linejoin="round" d="M315 172 C315 159 333 159 333 172" stroke="#FFFFFF" fill="none" />
+  <path stroke-width="1.8" stroke-linejoin="round" d="M315 172 C315 159 333 159 333 172" stroke="#0F172A" fill="none" />
+  <path stroke-width="1.8" stroke-linejoin="round" d="M333 172 L497 172" stroke="#0F172A" fill="none" />
+  <path stroke-width="1.8" stroke-linejoin="round" d="M324 192 L415 192 L415 216 L497 216" stroke="#0F172A" fill="none" />
+  <rect stroke-width="1.8" x="497" y="142" width="156" height="104" rx="4" fill="#F8FAFC" stroke="#1E3A5F" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="20" font-weight="700" text-anchor="middle" x="514" y="178.6" fill="#0F172A">−</text>
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="20" font-weight="700" text-anchor="middle" x="514" y="222.6" fill="#0F172A">+</text>
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="20" font-weight="700" text-anchor="middle" x="582" y="184.6" fill="#1E3A5F">INA</text>
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="17" font-weight="400" text-anchor="middle" x="582" y="216.61" fill="#1E3A5F">3 op-amp</text>
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="17" font-weight="400" text-anchor="middle" x="575" y="286.61" fill="#1E3A5F">R<tspan dy="4" font-size="13">INA</tspan><tspan dy="-4"> = 10 kΩ</tspan></text>
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="17" font-weight="400" text-anchor="middle" x="575" y="317.61" fill="#1E3A5F">R<tspan dy="4" font-size="13">g</tspan><tspan dy="-4"> = 1 kΩ</tspan></text>
+  <path stroke-width="1.8" stroke-linejoin="round" d="M653 194 L742 194" stroke="#0F172A" fill="none" />
+  <circle stroke-width="2" cx="742" cy="194" r="4" stroke="#0F172A" fill="#FFFFFF" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="17" font-weight="400" text-anchor="middle" x="703" y="178.61" fill="#2563EB">V<tspan dy="4" font-size="13">out</tspan><tspan dy="-4"> = ?</tspan></text>
+  <circle stroke-width="0" cx="159" cy="192" r="4" stroke="#0F172A" fill="#0F172A" />
+  <circle stroke-width="0" cx="324" cy="192" r="4" stroke="#0F172A" fill="#0F172A" />
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="416" viewBox="0 0 740 416" role="img">
+  <title>Câu 37 — Điền ký hiệu rẽ nhánh và hội tụ</title>
+  <rect width="100%" height="100%" fill="#FFFFFF" />
+  <rect stroke-width="1.8" x="329" y="26" width="82" height="44" rx="0" fill="#F8FAFC" stroke="#1E3A5F" />
+  <text font-family="'Consolas', monospace" font-size="19" font-weight="700" text-anchor="middle" x="370" y="54.27" fill="#1E3A5F">S1</text>
+  <rect stroke-width="1.8" x="329" y="346" width="82" height="44" rx="0" fill="#F8FAFC" stroke="#1E3A5F" />
+  <text font-family="'Consolas', monospace" font-size="19" font-weight="700" text-anchor="middle" x="370" y="374.27" fill="#1E3A5F">S4</text>
+  <path stroke-width="1.8" stroke-linejoin="round" d="M370 70 L370 88" stroke="#0F172A" fill="none" />
+  <path stroke-width="1.8" stroke-linejoin="round" d="M370 328 L370 346" stroke="#0F172A" fill="none" />
+  <rect stroke-width="1.8" stroke-dasharray="7 4" x="78" y="88" width="584" height="36" rx="3" fill="#FFFFFF" stroke="#2563EB" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="20" font-weight="700" text-anchor="middle" x="370" y="112.6" fill="#2563EB">?</text>
+  <rect stroke-width="1.8" stroke-dasharray="7 4" x="78" y="292" width="584" height="36" rx="3" fill="#FFFFFF" stroke="#2563EB" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="20" font-weight="700" text-anchor="middle" x="370" y="316.6" fill="#2563EB">?</text>
+  <path stroke-width="1.8" stroke-linejoin="round" d="M155 124 L155 186" stroke="#0F172A" fill="none" />
+  <rect stroke-width="1.8" x="117" y="186" width="76" height="44" rx="0" fill="#F8FAFC" stroke="#1E3A5F" />
+  <text font-family="'Consolas', monospace" font-size="19" font-weight="700" text-anchor="middle" x="155" y="214.27" fill="#1E3A5F">S2</text>
+  <path stroke-width="1.8" stroke-linejoin="round" d="M193 208 L219 208" stroke="#0F172A" fill="none" />
+  <rect stroke-width="1.8" x="219" y="189" width="158" height="38" rx="0" fill="#FFFFFF" stroke="#1E3A5F" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="17" font-weight="400" text-anchor="middle" x="298" y="213.61" fill="#0F172A">Đẩy kim loại</text>
+  <path stroke-width="1.8" stroke-linejoin="round" d="M155 230 L155 292" stroke="#0F172A" fill="none" />
+  <path stroke-width="3.4" stroke-linejoin="round" d="M140 155 L170 155" stroke="#0F172A" fill="none" />
+  <text font-family="'Consolas', monospace" font-size="17" font-weight="400" text-anchor="start" x="183" y="160.61" fill="#1E3A5F">Metal = 1</text>
+  <path stroke-width="3.4" stroke-linejoin="round" d="M140 261 L170 261" stroke="#0F172A" fill="none" />
+  <text font-family="'Consolas', monospace" font-size="17" font-weight="400" text-anchor="start" x="183" y="266.61" fill="#1E3A5F">Done_left</text>
+  <path stroke-width="1.8" stroke-linejoin="round" d="M472 124 L472 186" stroke="#0F172A" fill="none" />
+  <rect stroke-width="1.8" x="434" y="186" width="76" height="44" rx="0" fill="#F8FAFC" stroke="#1E3A5F" />
+  <text font-family="'Consolas', monospace" font-size="19" font-weight="700" text-anchor="middle" x="472" y="214.27" fill="#1E3A5F">S3</text>
+  <path stroke-width="1.8" stroke-linejoin="round" d="M510 208 L536 208" stroke="#0F172A" fill="none" />
+  <rect stroke-width="1.8" x="536" y="189" width="158" height="38" rx="0" fill="#FFFFFF" stroke="#1E3A5F" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="17" font-weight="400" text-anchor="middle" x="615" y="213.61" fill="#0F172A">Đẩy nhựa</text>
+  <path stroke-width="1.8" stroke-linejoin="round" d="M472 230 L472 292" stroke="#0F172A" fill="none" />
+  <path stroke-width="3.4" stroke-linejoin="round" d="M457 155 L487 155" stroke="#0F172A" fill="none" />
+  <text font-family="'Consolas', monospace" font-size="17" font-weight="400" text-anchor="start" x="500" y="160.61" fill="#1E3A5F">NOT(Metal) = 1</text>
+  <path stroke-width="3.4" stroke-linejoin="round" d="M457 261 L487 261" stroke="#0F172A" fill="none" />
+  <text font-family="'Consolas', monospace" font-size="17" font-weight="400" text-anchor="start" x="500" y="266.61" fill="#1E3A5F">Done_right</text>
+</svg>

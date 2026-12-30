@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="252" viewBox="0 0 740 252" role="img">
+  <title>Câu 107 — DAC dùng PWM và mạch RC</title>
+  <rect width="100%" height="100%" fill="#FFFFFF" />
+  <rect stroke-width="1.8" x="30" y="42" width="195" height="123" rx="4" fill="#F8FAFC" stroke="#1E3A5F" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="17" font-weight="700" text-anchor="middle" x="127" y="71.61" fill="#1E3A5F">PWM   0–5 V</text>
+  <path stroke-width="2.3" stroke-linejoin="round" d="M65 115 L75 115 L75 90 L101 90 L101 115 L127 115 L127 90 L153 90 L153 115 L179 115 L179 90 L190 90" stroke="#2563EB" fill="none" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle" x="127" y="145.28" fill="#0F172A">f = 10 kHz,  D = 0.5</text>
+  <path stroke-width="1.8" stroke-linejoin="round" d="M225 102 L291 102" stroke="#0F172A" fill="none" />
+  <rect stroke-width="1.8" x="291" y="94" width="58" height="16" rx="0" fill="#FFFFFF" stroke="#1E3A5F" />
+  <path stroke-width="1.8" stroke-linejoin="round" d="M349 102 L415 102" stroke="#0F172A" fill="none" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" x="320" y="75.94" fill="#1E3A5F">R = 10 kΩ</text>
+  <path stroke-width="1.8" stroke-linejoin="round" d="M415 102 L415 149.5" stroke="#0F172A" fill="none" />
+  <path stroke-width="1.8" stroke-linejoin="round" d="M415 159.5 L415 207" stroke="#0F172A" fill="none" />
+  <path stroke-width="2.6" stroke-linejoin="round" d="M393 149.5 L437 149.5" stroke="#0F172A" fill="none" />
+  <path stroke-width="2.6" stroke-linejoin="round" d="M393 159.5 L437 159.5" stroke="#0F172A" fill="none" />
+  <path stroke-width="2" stroke-linejoin="round" d="M400 207 L430 207" stroke="#0F172A" fill="none" />
+  <path stroke-width="2" stroke-linejoin="round" d="M405 213 L425 213" stroke="#0F172A" fill="none" />
+  <path stroke-width="2" stroke-linejoin="round" d="M410 219 L420 219" stroke="#0F172A" fill="none" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start" x="449" y="160.94" fill="#1E3A5F">C = 0.1 μF</text>
+  <path stroke-width="1.8" stroke-linejoin="round" d="M415 102 L665 102" stroke="#0F172A" fill="none" />
+  <circle stroke-width="2" cx="665" cy="102" r="4" stroke="#0F172A" fill="#FFFFFF" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="17" font-weight="400" text-anchor="middle" x="625" y="84.61" fill="#2563EB">V<tspan dy="4" font-size="13">out</tspan><tspan dy="-4"> = ?</tspan></text>
+  <circle stroke-width="0" cx="415" cy="102" r="4" stroke="#0F172A" fill="#0F172A" />
+</svg>

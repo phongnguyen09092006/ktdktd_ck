@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="368" viewBox="0 0 760 368" role="img">
+  <title>Câu 86 — Biên độ tuyến tính và đỉnh cộng hưởng</title>
+  <rect width="100%" height="100%" fill="#FFFFFF" />
+  <path stroke-width="0.8" stroke-linejoin="round" d="M389.946 62 L389.946 292" stroke="#64748B" fill="none" stroke-opacity="0.12" />
+  <path stroke-width="0.8" stroke-linejoin="round" d="M439.389 62 L439.389 292" stroke="#64748B" fill="none" stroke-opacity="0.12" />
+  <path stroke-width="0.8" stroke-linejoin="round" d="M459.632 62 L459.632 292" stroke="#64748B" fill="none" stroke-opacity="0.12" />
+  <path stroke-width="1" stroke-linejoin="round" d="M82 62 L82 292" stroke="#64748B" fill="none" stroke-opacity="0.24" />
+  <path stroke-width="1.4" stroke-linejoin="round" d="M82 292 L82 297" stroke="#64748B" fill="none" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="400" text-anchor="middle" x="82" y="314.95" fill="#1E3A5F">1</text>
+  <path stroke-width="1" stroke-linejoin="round" d="M201.13 62 L201.13 292" stroke="#64748B" fill="none" stroke-opacity="0.24" />
+  <path stroke-width="1.4" stroke-linejoin="round" d="M201.13 292 L201.13 297" stroke="#64748B" fill="none" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="400" text-anchor="middle" x="201.13" y="314.95" fill="#1E3A5F">2</text>
+  <path stroke-width="1" stroke-linejoin="round" d="M270.816 62 L270.816 292" stroke="#64748B" fill="none" stroke-opacity="0.24" />
+  <path stroke-width="1.4" stroke-linejoin="round" d="M270.816 292 L270.816 297" stroke="#64748B" fill="none" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="400" text-anchor="middle" x="270.816" y="314.95" fill="#1E3A5F">3</text>
+  <path stroke-width="1" stroke-linejoin="round" d="M320.26 62 L320.26 292" stroke="#64748B" fill="none" stroke-opacity="0.24" />
+  <path stroke-width="1.4" stroke-linejoin="round" d="M320.26 292 L320.26 297" stroke="#64748B" fill="none" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="400" text-anchor="middle" x="320.26" y="314.95" fill="#1E3A5F">4</text>
+  <path stroke-width="1" stroke-linejoin="round" d="M358.611 62 L358.611 292" stroke="#64748B" fill="none" stroke-opacity="0.24" />
+  <path stroke-width="1.4" stroke-linejoin="round" d="M358.611 292 L358.611 297" stroke="#64748B" fill="none" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="400" text-anchor="middle" x="358.611" y="314.95" fill="#1E3A5F">5</text>
+  <path stroke-width="1" stroke-linejoin="round" d="M416.44 62 L416.44 292" stroke="#64748B" fill="none" stroke-opacity="0.24" />
+  <path stroke-width="1.4" stroke-linejoin="round" d="M416.44 292 L416.44 297" stroke="#64748B" fill="none" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="400" text-anchor="middle" x="416.44" y="314.95" fill="#1E3A5F">7</text>
+  <path stroke-width="1" stroke-linejoin="round" d="M477.74 62 L477.74 292" stroke="#64748B" fill="none" stroke-opacity="0.24" />
+  <path stroke-width="1.4" stroke-linejoin="round" d="M477.74 292 L477.74 297" stroke="#64748B" fill="none" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="400" text-anchor="middle" x="477.74" y="314.95" fill="#1E3A5F">10</text>
+  <path stroke-width="1" stroke-linejoin="round" d="M547.427 62 L547.427 292" stroke="#64748B" fill="none" stroke-opacity="0.24" />
+  <path stroke-width="1.4" stroke-linejoin="round" d="M547.427 292 L547.427 297" stroke="#64748B" fill="none" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="400" text-anchor="middle" x="547.427" y="314.95" fill="#1E3A5F">15</text>
+  <path stroke-width="1" stroke-linejoin="round" d="M596.87 62 L596.87 292" stroke="#64748B" fill="none" stroke-opacity="0.24" />
+  <path stroke-width="1.4" stroke-linejoin="round" d="M596.87 292 L596.87 297" stroke="#64748B" fill="none" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="400" text-anchor="middle" x="596.87" y="314.95" fill="#1E3A5F">20</text>
+  <path stroke-width="1" stroke-linejoin="round" d="M666.557 62 L666.557 292" stroke="#64748B" fill="none" stroke-opacity="0.24" />
+  <path stroke-width="1.4" stroke-linejoin="round" d="M666.557 292 L666.557 297" stroke="#64748B" fill="none" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="400" text-anchor="middle" x="666.557" y="314.95" fill="#1E3A5F">30</text>
+  <path stroke-width="1" stroke-linejoin="round" d="M716 62 L716 292" stroke="#64748B" fill="none" stroke-opacity="0.24" />
+  <path stroke-width="1.4" stroke-linejoin="round" d="M716 292 L716 297" stroke="#64748B" fill="none" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="400" text-anchor="middle" x="716" y="314.95" fill="#1E3A5F">40</text>
+  <path stroke-width="1" stroke-linejoin="round" d="M82 292 L716 292" stroke="#64748B" fill="none" stroke-opacity="0.24" />
+  <path stroke-width="1.4" stroke-linejoin="round" d="M77 292 L82 292" stroke="#64748B" fill="none" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="400" text-anchor="end" x="71" y="296.95" fill="#1E3A5F">0</text>
+  <path stroke-width="1" stroke-linejoin="round" d="M82 263.25 L716 263.25" stroke="#64748B" fill="none" stroke-opacity="0.24" />
+  <path stroke-width="1.4" stroke-linejoin="round" d="M77 263.25 L82 263.25" stroke="#64748B" fill="none" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="400" text-anchor="end" x="71" y="268.2" fill="#1E3A5F">0.2</text>
+  <path stroke-width="1" stroke-linejoin="round" d="M82 234.5 L716 234.5" stroke="#64748B" fill="none" stroke-opacity="0.24" />
+  <path stroke-width="1.4" stroke-linejoin="round" d="M77 234.5 L82 234.5" stroke="#64748B" fill="none" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="400" text-anchor="end" x="71" y="239.45" fill="#1E3A5F">0.4</text>
+  <path stroke-width="1" stroke-linejoin="round" d="M82 205.75 L716 205.75" stroke="#64748B" fill="none" stroke-opacity="0.24" />
+  <path stroke-width="1.4" stroke-linejoin="round" d="M77 205.75 L82 205.75" stroke="#64748B" fill="none" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="400" text-anchor="end" x="71" y="210.7" fill="#1E3A5F">0.6</text>
+  <path stroke-width="1" stroke-linejoin="round" d="M82 177 L716 177" stroke="#64748B" fill="none" stroke-opacity="0.24" />
+  <path stroke-width="1.4" stroke-linejoin="round" d="M77 177 L82 177" stroke="#64748B" fill="none" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="400" text-anchor="end" x="71" y="181.95" fill="#1E3A5F">0.8</text>
+  <path stroke-width="1" stroke-linejoin="round" d="M82 148.25 L716 148.25" stroke="#64748B" fill="none" stroke-opacity="0.24" />
+  <path stroke-width="1.4" stroke-linejoin="round" d="M77 148.25 L82 148.25" stroke="#64748B" fill="none" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="400" text-anchor="end" x="71" y="153.2" fill="#1E3A5F">1</text>
+  <path stroke-width="1" stroke-linejoin="round" d="M82 119.5 L716 119.5" stroke="#64748B" fill="none" stroke-opacity="0.24" />
+  <path stroke-width="1.4" stroke-linejoin="round" d="M77 119.5 L82 119.5" stroke="#64748B" fill="none" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="400" text-anchor="end" x="71" y="124.45" fill="#1E3A5F">1.2</text>
+  <path stroke-width="1" stroke-linejoin="round" d="M82 90.75 L716 90.75" stroke="#64748B" fill="none" stroke-opacity="0.24" />
+  <path stroke-width="1.4" stroke-linejoin="round" d="M77 90.75 L82 90.75" stroke="#64748B" fill="none" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="400" text-anchor="end" x="71" y="95.7" fill="#1E3A5F">1.4</text>
+  <path stroke-width="1" stroke-linejoin="round" d="M82 62 L716 62" stroke="#64748B" fill="none" stroke-opacity="0.24" />
+  <path stroke-width="1.4" stroke-linejoin="round" d="M77 62 L82 62" stroke="#64748B" fill="none" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="400" text-anchor="end" x="71" y="66.95" fill="#1E3A5F">1.6</text>
+  <path stroke-width="1.8" stroke-linejoin="round" d="M82 62 L82 292 L716 292" stroke="#1E3A5F" fill="none" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="17" font-weight="700" text-anchor="start" x="82" y="42.61" fill="#1E3A5F">|G(jω)|</text>
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="16" font-weight="400" text-anchor="end" x="716" y="341.28" fill="#1E3A5F">ω (rad/s)</text>
+  <path stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="7 4" d="M82 95.9449 L444.599 95.9449" stroke="#64748B" fill="none" />
+  <path stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="7 4" d="M444.599 292 L444.599 95.9449" stroke="#2563EB" fill="none" />
+  <path stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="7 4" d="M477.74 292 L477.74 112.312" stroke="#64748B" fill="none" />
+  <path stroke-width="2.8" stroke-linejoin="round" d="M82 147.27 L83.9813 147.247 L85.9625 147.223 L87.9437 147.199 L89.925 147.175 L91.9062 147.15 L93.8875 147.124 L95.8688 147.098 L97.85 147.071 L99.8313 147.043 L101.812 147.015 L103.794 146.986 L105.775 146.956 L107.756 146.926 L109.738 146.895 L111.719 146.863 L113.7 146.831 L115.681 146.797 L117.663 146.763 L119.644 146.729 L121.625 146.693 L123.606 146.657 L125.587 146.619 L127.569 146.581 L129.55 146.542 L131.531 146.502 L133.513 146.461 L135.494 146.419 L137.475 146.376 L139.456 146.332 L141.438 146.287 L143.419 146.241 L145.4 146.194 L147.381 146.146 L149.363 146.096 L151.344 146.046 L153.325 145.994 L155.306 145.941 L157.288 145.887 L159.269 145.831 L161.25 145.775 L163.231 145.717 L165.213 145.657 L167.194 145.596 L169.175 145.534 L171.156 145.47 L173.138 145.405 L175.119 145.338 L177.1 145.269 L179.081 145.199 L181.062 145.128 L183.044 145.054 L185.025 144.979 L187.006 144.902 L188.988 144.823 L190.969 144.742 L192.95 144.66 L194.931 144.575 L196.913 144.489 L198.894 144.4 L200.875 144.31 L202.856 144.217 L204.838 144.122 L206.819 144.024 L208.8 143.925 L210.781 143.823 L212.762 143.718 L214.744 143.611 L216.725 143.502 L218.706 143.39 L220.688 143.275 L222.669 143.158 L224.65 143.037 L226.631 142.914 L228.613 142.788 L230.594 142.659 L232.575 142.527 L234.556 142.392 L236.538 142.253 L238.519 142.111 L240.5 141.966 L242.481 141.817 L244.462 141.665 L246.444 141.509 L248.425 141.349 L250.406 141.186 L252.387 141.018 L254.369 140.847 L256.35 140.672 L258.331 140.492 L260.312 140.308 L262.294 140.119 L264.275 139.926 L266.256 139.729 L268.238 139.526 L270.219 139.319 L272.2 139.107 L274.181 138.89 L276.163 138.668 L278.144 138.44 L280.125 138.207 L282.106 137.968 L284.088 137.723 L286.069 137.473 L288.05 137.217 L290.031 136.954 L292.012 136.685 L293.994 136.41 L295.975 136.128 L297.956 135.84 L299.938 135.545 L301.919 135.242 L303.9 134.933 L305.881 134.616 L307.863 134.291 L309.844 133.959 L311.825 133.619 L313.806 133.271 L315.788 132.915 L317.769 132.551 L319.75 132.178 L321.731 131.796 L323.712 131.405 L325.694 131.005 L327.675 130.596 L329.656 130.178 L331.637 129.75 L333.619 129.312 L335.6 128.864 L337.581 128.406 L339.562 127.938 L341.544 127.459 L343.525 126.97 L345.506 126.47 L347.488 125.959 L349.469 125.437 L351.45 124.904 L353.431 124.36 L355.413 123.804 L357.394 123.237 L359.375 122.658 L361.356 122.067 L363.338 121.465 L365.319 120.852 L367.3 120.226 L369.281 119.59 L371.262 118.942 L373.244 118.282 L375.225 117.612 L377.206 116.93 L379.188 116.238 L381.169 115.536 L383.15 114.823 L385.131 114.102 L387.113 113.371 L389.094 112.633 L391.075 111.886 L393.056 111.134 L395.038 110.375 L397.019 109.612 L399 108.846 L400.981 108.077 L402.962 107.308 L404.944 106.54 L406.925 105.775 L408.906 105.015 L410.888 104.262 L412.869 103.519 L414.85 102.789 L416.831 102.073 L418.812 101.377 L420.794 100.702 L422.775 100.053 L424.756 99.434 L426.738 98.8487 L428.719 98.302 L430.7 97.7986 L432.681 97.3437 L434.663 96.9425 L436.644 96.6007 L438.625 96.324 L440.606 96.1184 L442.588 95.99 L444.569 95.9449 L444.599 95.9449 L446.55 95.9893 L448.531 96.1294 L450.513 96.3714 L452.494 96.7209 L454.475 97.1837 L456.456 97.7649 L458.438 98.4694 L460.419 99.3014 L462.4 100.264 L464.381 101.361 L466.363 102.595 L468.344 103.965 L470.325 105.473 L472.306 107.117 L474.288 108.897 L476.269 110.809 L477.74 112.312 L478.25 112.849 L480.231 115.014 L482.213 117.297 L484.194 119.692 L486.175 122.192 L488.156 124.789 L490.138 127.475 L492.119 130.241 L494.1 133.079 L496.081 135.977 L498.063 138.929 L500.044 141.923 L502.025 144.952 L504.006 148.006 L505.988 151.077 L507.969 154.156 L509.95 157.236 L511.931 160.309 L513.913 163.368 L515.894 166.409 L517.875 169.423 L519.856 172.407 L521.838 175.357 L523.819 178.266 L525.8 181.133 L527.781 183.954 L529.763 186.726 L531.744 189.447 L533.725 192.116 L535.706 194.73 L537.688 197.288 L539.669 199.791 L541.65 202.236 L543.631 204.625 L545.613 206.956 L547.594 209.23 L549.575 211.447 L551.556 213.608 L553.538 215.713 L555.519 217.762 L557.5 219.758 L559.481 221.7 L561.462 223.589 L563.444 225.427 L565.425 227.215 L567.406 228.953 L569.388 230.643 L571.369 232.285 L573.35 233.882 L575.331 235.434 L577.312 236.942 L579.294 238.407 L581.275 239.831 L583.256 241.215 L585.238 242.56 L587.219 243.866 L589.2 245.136 L591.181 246.369 L593.163 247.568 L595.144 248.732 L597.125 249.864 L599.106 250.964 L601.088 252.033 L603.069 253.072 L605.05 254.082 L607.031 255.063 L609.013 256.017 L610.994 256.944 L612.975 257.846 L614.956 258.722 L616.938 259.574 L618.919 260.403 L620.9 261.209 L622.881 261.992 L624.863 262.754 L626.844 263.495 L628.825 264.216 L630.806 264.918 L632.788 265.6 L634.769 266.264 L636.75 266.91 L638.731 267.538 L640.713 268.15 L642.694 268.745 L644.675 269.324 L646.656 269.888 L648.638 270.437 L650.619 270.971 L652.6 271.491 L654.581 271.998 L656.563 272.491 L658.544 272.971 L660.525 273.439 L662.506 273.894 L664.488 274.338 L666.469 274.77 L668.45 275.191 L670.431 275.601 L672.413 276 L674.394 276.39 L676.375 276.769 L678.356 277.138 L680.338 277.498 L682.319 277.849 L684.3 278.191 L686.281 278.524 L688.263 278.849 L690.244 279.166 L692.225 279.474 L694.206 279.775 L696.188 280.068 L698.169 280.354 L700.15 280.633 L702.131 280.905 L704.113 281.17 L706.094 281.428 L708.075 281.68 L710.056 281.926 L712.038 282.166 L714.019 282.4 L716 282.628" stroke="#2563EB" fill="none" />
+  <circle stroke-width="2" cx="444.599" cy="95.9449" r="4.8" stroke="#FFFFFF" fill="#2563EB" />
+  <circle stroke-width="2" cx="477.74" cy="112.312" r="4.8" stroke="#1E3A5F" fill="#FFFFFF" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="17" font-weight="700" text-anchor="end" x="429.599" y="84.5549" fill="#1E3A5F">M<tspan dy="4" font-size="13">r</tspan><tspan dy="-4"> ≈ 1.364  (2.70 dB)</tspan></text>
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="17" font-weight="400" text-anchor="end" x="429.599" y="270.61" fill="#2563EB">ω<tspan dy="4" font-size="13">r</tspan><tspan dy="-4"> ≈ 8.25 rad/s</tspan></text>
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="17" font-weight="400" text-anchor="start" x="495.74" y="100.922" fill="#1E3A5F">ω<tspan dy="4" font-size="13">n</tspan><tspan dy="-4"> = 10 rad/s</tspan></text>
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="17" font-weight="700" text-anchor="start" x="501.74" y="127.922" fill="#1E3A5F">|G| = 1.25</text>
+</svg>

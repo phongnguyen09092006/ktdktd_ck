@@ -661,6 +661,81 @@ code {
 }
 .q-stem p { margin: 0 0 8px 0; }
 
+.q-figure {
+  margin: 14px auto;
+  max-width: 720px;
+}
+.q-figure-btn {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  background: #FFFFFF;
+  cursor: zoom-in;
+}
+.q-figure-btn:hover { border-color: var(--accent); }
+.q-figure-btn:focus-visible,
+.figure-lightbox-close:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
+.q-figure img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+}
+.q-figure figcaption {
+  margin-top: 8px;
+  text-align: center;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+html:has(.figure-lightbox[open]) { overflow: hidden; }
+.figure-lightbox {
+  width: 92vw;
+  max-width: 92vw;
+  max-height: 88vh;
+  padding: 0;
+  border: 0;
+  border-radius: var(--radius-lg);
+  background: #FFFFFF;
+  box-shadow: var(--shadow-md);
+}
+.figure-lightbox::backdrop {
+  background: rgba(2, 6, 23, 0.78);
+  cursor: zoom-out;
+}
+.figure-lightbox-panel { padding: 10px; }
+.figure-lightbox-close {
+  display: block;
+  width: 44px;
+  height: 44px;
+  margin-left: auto;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: #F1F5F9;
+  color: #0F172A;
+  font-size: 28px;
+  line-height: 1;
+  cursor: pointer;
+}
+.figure-lightbox-close:hover { background: #E2E8F0; }
+.figure-lightbox img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: calc(88vh - 64px);
+  object-fit: contain;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .q-figure-btn { transition: border-color 140ms ease; }
+  .figure-lightbox-close { transition: background-color 140ms ease; }
+}
+
 .options-list {
   display: flex;
   flex-direction: column;
@@ -737,6 +812,8 @@ code {
 }
 .explanation-box.is-correct { border-left-color: var(--success); }
 .explanation-box.is-wrong { border-left-color: var(--danger); }
+.explanation-box p { margin: 0; }
+.explanation-box p + p { margin-top: 8px; }
 .explanation-head {
   display: flex;
   align-items: center;

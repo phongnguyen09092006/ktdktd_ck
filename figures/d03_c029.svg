@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="370" viewBox="0 0 780 370" role="img">
+  <title>Câu 29 — Vòng PID rời rạc và đối tượng Euler</title>
+  <rect width="100%" height="100%" fill="#FFFFFF" />
+  <defs><marker id="arrow0" markerWidth="10" markerHeight="10" refX="10" refY="5" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 10 10"><path d="M0 0 L10 5 L0 10 Z" fill="#0F172A" /></marker><marker id="arrow1" markerWidth="10" markerHeight="10" refX="10" refY="5" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 10 10"><path d="M0 0 L10 5 L0 10 Z" fill="#2563EB" /></marker></defs>
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="17" font-weight="400" text-anchor="middle" x="35" y="131.61" fill="#2563EB">r</text>
+  <path stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow0)" d="M26 146 L73 146" stroke="#0F172A" fill="none" />
+  <circle stroke-width="1.8" cx="91" cy="146" r="18" stroke="#1E3A5F" fill="#FFFFFF" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="17" font-weight="700" text-anchor="middle" x="91" y="151.61" fill="#1E3A5F">Σ</text>
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="20" font-weight="700" text-anchor="middle" x="60" y="138.6" fill="#0F172A">+</text>
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="20" font-weight="700" text-anchor="middle" x="105" y="183.6" fill="#0F172A">−</text>
+  <path stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow0)" d="M109 146 L170 146" stroke="#0F172A" fill="none" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="17" font-weight="400" text-anchor="middle" x="128" y="129.61" fill="#2563EB">e(k)</text>
+  <path stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow0)" d="M151 146 L151 51 L248 51" stroke="#0F172A" fill="none" />
+  <circle stroke-width="0" cx="151" cy="146" r="4" stroke="#0F172A" fill="#0F172A" />
+  <rect stroke-width="1.8" x="248" y="29" width="130" height="44" rx="3" fill="#F8FAFC" stroke="#1E3A5F" />
+  <path stroke-width="1.4" stroke-linejoin="round" d="M276 29 L276 73" stroke="#1E3A5F" fill="none" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="17" font-weight="700" text-anchor="middle" x="262" y="56.61" fill="#1E3A5F">P</text>
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="17" font-weight="400" text-anchor="middle" x="327" y="56.61" fill="#1E3A5F">K<tspan dy="4" font-size="13">p</tspan><tspan dy="-4"> e(k)</tspan></text>
+  <path stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow0)" d="M378 51 L506 51 L506 128" stroke="#0F172A" fill="none" />
+  <rect stroke-width="1.8" x="170" y="124" width="194" height="44" rx="3" fill="#F8FAFC" stroke="#1E3A5F" />
+  <path stroke-width="1.4" stroke-linejoin="round" d="M198 124 L198 168" stroke="#1E3A5F" fill="none" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="17" font-weight="700" text-anchor="middle" x="184" y="151.61" fill="#1E3A5F">I</text>
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="400" text-anchor="middle" x="281" y="150.95" fill="#1E3A5F">integ = integ<tspan dy="4" font-size="13">prev</tspan><tspan dy="-4"> + e·dt</tspan></text>
+  <path stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow0)" d="M364 146 L382 146" stroke="#0F172A" fill="none" />
+  <rect stroke-width="1.8" x="382" y="124" width="82" height="44" rx="3" fill="#F8FAFC" stroke="#1E3A5F" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="17" font-weight="400" text-anchor="middle" x="423" y="151.61" fill="#1E3A5F">K<tspan dy="4" font-size="13">i</tspan><tspan dy="-4">·integ</tspan></text>
+  <path stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow0)" d="M464 146 L488 146" stroke="#0F172A" fill="none" />
+  <circle stroke-width="1.8" cx="506" cy="146" r="18" stroke="#1E3A5F" fill="#FFFFFF" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="17" font-weight="700" text-anchor="middle" x="506" y="151.61" fill="#1E3A5F">Σ<tspan dy="4" font-size="13">u</tspan></text>
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="20" font-weight="700" text-anchor="middle" x="475" y="138.6" fill="#0F172A">+</text>
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="20" font-weight="700" text-anchor="middle" x="520" y="121.6" fill="#0F172A">+</text>
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="20" font-weight="700" text-anchor="middle" x="520" y="183.6" fill="#0F172A">−</text>
+  <path stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow0)" d="M524 146 L574 146" stroke="#0F172A" fill="none" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="17" font-weight="400" text-anchor="middle" x="550" y="129.61" fill="#2563EB">u(k)</text>
+  <rect stroke-width="1.8" x="574" y="96" width="180" height="100" rx="3" fill="#F8FAFC" stroke="#1E3A5F" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="17" font-weight="700" text-anchor="middle" x="664" y="121.61" fill="#1E3A5F">Euler</text>
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="17" font-weight="400" text-anchor="middle" x="664" y="150.61" fill="#1E3A5F">y(k+1) = y(k)</text>
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="17" font-weight="400" text-anchor="middle" x="664" y="178.61" fill="#1E3A5F">+ dt·(u − y(k))/τ</text>
+  <path stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow0)" d="M664 196 L664 246" stroke="#0F172A" fill="none" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="17" font-weight="400" text-anchor="start" x="678" y="224.61" fill="#2563EB">y(k+1)</text>
+  <rect stroke-width="1.8" x="623" y="246" width="82" height="44" rx="3" fill="#F8FAFC" stroke="#1E3A5F" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" x="664" y="273.94" fill="#1E3A5F">z<tspan dy="-6" font-size="13">−1</tspan></text>
+  <path stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow1)" stroke-dasharray="7 4" d="M664 290 L664 337 L91 337 L91 164" stroke="#2563EB" fill="none" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="17" font-weight="400" text-anchor="middle" x="592" y="321.61" fill="#2563EB">y(k)</text>
+  <circle stroke-width="0" cx="506" cy="337" r="4" stroke="#0F172A" fill="#0F172A" />
+  <path stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow1)" stroke-dasharray="7 4" d="M506 337 L506 270" stroke="#2563EB" fill="none" />
+  <rect stroke-width="1.8" x="384" y="226" width="216" height="44" rx="3" fill="#F8FAFC" stroke="#1E3A5F" />
+  <path stroke-width="1.4" stroke-linejoin="round" d="M412 226 L412 270" stroke="#1E3A5F" fill="none" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="17" font-weight="700" text-anchor="middle" x="398" y="253.61" fill="#1E3A5F">D</text>
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="17" font-weight="400" text-anchor="middle" x="506" y="253.61" fill="#1E3A5F">K<tspan dy="4" font-size="13">d</tspan><tspan dy="-4"> (y(k) − y</tspan><tspan dy="4" font-size="13">prev</tspan><tspan dy="-4">) / dt</tspan></text>
+  <path stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow0)" d="M506 226 L506 164" stroke="#0F172A" fill="none" />
+</svg>

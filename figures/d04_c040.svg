@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="536" viewBox="0 0 760 536" role="img">
+  <title>Câu 40 — Chu trình đèn xe và yêu cầu qua đường</title>
+  <rect width="100%" height="100%" fill="#FFFFFF" />
+  <defs><marker id="arrow0" markerWidth="10" markerHeight="10" refX="10" refY="5" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 10 10"><path d="M0 0 L10 5 L0 10 Z" fill="#0F172A" /></marker></defs>
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle" x="207" y="40.94" fill="#1E3A5F">Bắt đầu RED tại t = 0 s</text>
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle" x="543" y="40.94" fill="#1E3A5F">Nhấn nút tại t = 10 s</text>
+  <path stroke-width="1.1" stroke-linejoin="round" d="M88 57 L672 57" stroke="#64748B" fill="none" />
+  <path stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow0)" d="M286 492 L57 492 L57 81 L380 81 L380 103" stroke="#0F172A" fill="none" />
+  <path stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow0)" d="M380 103 L207 103 L207 160" stroke="#0F172A" fill="none" />
+  <path stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow0)" d="M380 103 L484 103 L484 160" stroke="#0F172A" fill="none" />
+  <circle stroke-width="0" cx="380" cy="103" r="4" stroke="#0F172A" fill="#0F172A" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="16" font-weight="400" text-anchor="start" x="227" y="134.28" fill="#64748B">Đầu pha RED</text>
+  <path stroke-width="3.4" stroke-linejoin="round" d="M469 122 L499 122" stroke="#0F172A" fill="none" />
+  <text font-family="'Consolas', monospace" font-size="17" font-weight="400" text-anchor="start" x="512" y="127.61" fill="#1E3A5F">Ped_req = 1</text>
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="16" font-weight="400" text-anchor="start" x="512" y="148.28" fill="#64748B">từ chu kỳ trước</text>
+  <rect stroke-width="1.8" x="118" y="160" width="178" height="40" rx="3" fill="#F8FAFC" stroke="#1E3A5F" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" x="207" y="185.94" fill="#1E3A5F">RED   25 s</text>
+  <rect stroke-width="1.8" x="394" y="160" width="180" height="40" rx="3" fill="#F8FAFC" stroke="#1E3A5F" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" x="484" y="185.94" fill="#1E3A5F">Walk   15 s</text>
+  <path stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow0)" d="M484 200 L484 222" stroke="#0F172A" fill="none" />
+  <rect stroke-width="1.8" x="394" y="222" width="180" height="40" rx="3" fill="#F8FAFC" stroke="#1E3A5F" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" x="484" y="247.94" fill="#1E3A5F">Flash   5 s</text>
+  <path stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow0)" d="M484 262 L484 284" stroke="#0F172A" fill="none" />
+  <rect stroke-width="1.8" x="394" y="284" width="180" height="40" rx="3" fill="#F8FAFC" stroke="#1E3A5F" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" x="484" y="309.94" fill="#1E3A5F">Don't Walk</text>
+  <path stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow0)" d="M207 200 L207 348" stroke="#0F172A" fill="none" />
+  <path stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow0)" d="M484 324 L484 348" stroke="#0F172A" fill="none" />
+  <rect stroke-width="1.8" stroke-dasharray="7 4" x="120" y="348" width="520" height="40" rx="3" fill="#FFFFFF" stroke="#2563EB" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle" x="380" y="373.94" fill="#2563EB">Điều kiện hội tụ AND  ?</text>
+  <path stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow0)" d="M380 388 L380 410" stroke="#0F172A" fill="none" />
+  <rect stroke-width="1.8" x="286" y="410" width="188" height="40" rx="3" fill="#F8FAFC" stroke="#1E3A5F" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" x="380" y="435.94" fill="#1E3A5F">GREEN   20 s</text>
+  <path stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow0)" d="M380 450 L380 472" stroke="#0F172A" fill="none" />
+  <rect stroke-width="1.8" x="286" y="472" width="188" height="40" rx="3" fill="#F8FAFC" stroke="#1E3A5F" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" x="380" y="497.94" fill="#1E3A5F">YELLOW   5 s</text>
+</svg>

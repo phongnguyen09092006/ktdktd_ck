@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="290" viewBox="0 0 740 290" role="img">
+  <title>Câu 91 — Vòng dòng cảm biến áp suất và điện trở shunt</title>
+  <rect width="100%" height="100%" fill="#FFFFFF" />
+  <defs><marker id="arrow0" markerWidth="10" markerHeight="10" refX="10" refY="5" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 10 10"><path d="M0 0 L10 5 L0 10 Z" fill="#2563EB" /></marker></defs>
+  <rect stroke-width="1.8" x="29" y="54" width="198" height="151" rx="4" fill="#F8FAFC" stroke="#1E3A5F" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle" x="128" y="86.94" fill="#1E3A5F">Cảm biến áp suất</text>
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="17" font-weight="400" text-anchor="middle" x="128" y="119.61" fill="#1E3A5F">0–10 bar</text>
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle" x="128" y="153.94" fill="#2563EB">p = 6.25 bar</text>
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="17" font-weight="400" text-anchor="middle" x="128" y="186.61" fill="#1E3A5F">4–20 mA</text>
+  <path stroke-width="1.8" stroke-linejoin="round" d="M227 81 L361 81 L578 81" stroke="#0F172A" fill="none" />
+  <path stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrow0)" d="M258 81 L328 81" stroke="#2563EB" fill="none" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="17" font-weight="400" text-anchor="middle" x="293" y="62.61" fill="#2563EB">I = ?</text>
+  <path stroke-width="1.8" stroke-linejoin="round" d="M361 81 L361 123.5" stroke="#0F172A" fill="none" />
+  <rect stroke-width="1.8" x="353" y="123.5" width="16" height="52" rx="0" fill="#FFFFFF" stroke="#1E3A5F" />
+  <path stroke-width="1.8" stroke-linejoin="round" d="M361 175.5 L361 218" stroke="#0F172A" fill="none" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="17" font-weight="400" text-anchor="end" x="339" y="154.61" fill="#1E3A5F">R = 250 Ω</text>
+  <path stroke-width="1.8" stroke-linejoin="round" d="M128 205 L128 218 L578 218" stroke="#0F172A" fill="none" />
+  <circle stroke-width="0" cx="361" cy="81" r="4" stroke="#0F172A" fill="#0F172A" />
+  <circle stroke-width="0" cx="361" cy="218" r="4" stroke="#0F172A" fill="#0F172A" />
+  <path stroke-width="1.8" stroke-linejoin="round" d="M361 218 L361 250" stroke="#0F172A" fill="none" />
+  <path stroke-width="2" stroke-linejoin="round" d="M346 250 L376 250" stroke="#0F172A" fill="none" />
+  <path stroke-width="2" stroke-linejoin="round" d="M351 256 L371 256" stroke="#0F172A" fill="none" />
+  <path stroke-width="2" stroke-linejoin="round" d="M356 262 L366 262" stroke="#0F172A" fill="none" />
+  <rect stroke-width="1.8" x="578" y="52" width="131" height="195" rx="4" fill="#F8FAFC" stroke="#1E3A5F" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="20" font-weight="700" text-anchor="middle" x="646" y="155.6" fill="#1E3A5F">ADC</text>
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="20" font-weight="700" text-anchor="middle" x="598" y="87.6" fill="#0F172A">+</text>
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="20" font-weight="700" text-anchor="middle" x="598" y="224.6" fill="#0F172A">−</text>
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="20" font-weight="700" text-anchor="middle" x="446" y="109.6" fill="#2563EB">+</text>
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="19" font-weight="700" text-anchor="middle" x="446" y="155.27" fill="#2563EB">V = ?</text>
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="20" font-weight="700" text-anchor="middle" x="446" y="201.6" fill="#2563EB">−</text>
+</svg>

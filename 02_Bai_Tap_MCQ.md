@@ -29,7 +29,9 @@
 
 ### Bài giải mẫu
 
-**Mẫu 1.1.** *(Khó)* Xét sơ đồ khối đa vòng sau: tín hiệu đặt $R(s)$ vào dấu $(+)$ của điểm cộng $S_1$, ngõ ra của $S_1$ đi qua khối $G_1(s)$ đến điểm rẽ nhánh $P_1$. Từ $P_1$ tách ra ba đường: (1) nhánh hồi tiếp dương $H_1(s)$ quay về dấu $(+)$ của $S_1$; (2) nhánh chính qua khối $G_2(s)$ đến điểm rẽ nhánh $P_2$; (3) nhánh tiến phụ qua khối $G_4(s)$ vào dấu $(+)$ của điểm cộng $S_2$. Từ $P_2$ tách ra hai đường: (1) nhánh hồi tiếp âm $H_2(s)$ quay về dấu $(-)$ của $S_1$; (2) nhánh qua khối $G_3(s)$ vào dấu $(+)$ của $S_2$. Ngõ ra của $S_2$ là $Y(s)$. Hàm truyền tương đương $\dfrac{Y(s)}{R(s)}$ là:
+**Mẫu 1.1.** *(Khó)* Xét sơ đồ khối đa vòng trong hình, với nhánh chính qua $G_1(s)$, $G_2(s)$, $G_3(s)$, nhánh phụ qua $G_4(s)$ và hai khâu hồi tiếp $H_1(s)$, $H_2(s)$. Hàm truyền tương đương $\dfrac{Y(s)}{R(s)}$ là gì?
+
+![Sơ đồ khối đa vòng với hai điểm rẽ nhánh](figures/d01_m1_1.svg)
 
 A. $\dfrac{G_1 G_2 G_3 + G_1 G_4}{1 - G_1 H_1 + G_1 G_2 H_2}$
 B. $\dfrac{G_1 G_2 G_3 + G_1 G_4}{1 + G_1 H_1 - G_1 G_2 H_2}$
@@ -37,13 +39,15 @@ C. $\dfrac{G_1 G_2 G_3 + G_1 G_4}{1 + G_1 H_1 + G_1 G_2 H_2}$
 D. $\dfrac{G_1 G_2 G_3 + G_4}{1 - G_1 H_1 + G_1 G_2 H_2}$
 
 > **Lời giải mẫu:** Bước 1: Gọi $X_1(s)$ là ngõ ra của điểm cộng $S_1$. Khi đó ngõ ra tại $P_1$ là $G_1 X_1$ và tại $P_2$ là $G_1 G_2 X_1$.
-> Bước 2: Tách hai nhánh tiến đi từ $P_1$ tới $S_2$ mắc song song: nhánh trên là $G_2 G_3$ và nhánh dưới là $G_4$, nên $Y = G_1(G_2 G_3 + G_4)X_1 = (G_1 G_2 G_3 + G_1 G_4)X_1$.
+> Bước 2: Tách hai nhánh tiến đi từ $P_1$ tới $S_2$ mắc song song: nhánh chính là $G_2 G_3$ và nhánh phụ là $G_4$, nên $Y = G_1(G_2 G_3 + G_4)X_1 = (G_1 G_2 G_3 + G_1 G_4)X_1$.
 > Bước 3: Tại điểm cộng $S_1$, gom hồi tiếp dương qua $G_1 H_1$ và hồi tiếp âm qua $G_1 G_2 H_2$: $X_1 = R + G_1 H_1 X_1 - G_1 G_2 H_2 X_1 \Rightarrow X_1(1 - G_1 H_1 + G_1 G_2 H_2) = R$.
 > Bước 4: Suy ra $\dfrac{Y(s)}{R(s)} = \dfrac{G_1 G_2 G_3 + G_1 G_4}{1 - G_1 H_1 + G_1 G_2 H_2}$.
 >
 > **Đáp án: A**
 
-**Mẫu 1.2.** *(Trung bình)* Cho sơ đồ khối có khối tiền xử lý $H_1(s)$ đặt trước điểm cộng: tín hiệu vào $R(s)$ đi qua $H_1(s)$ cho $X_1(s)$ rồi vào nhánh $+$ của điểm cộng tạo $E(s) = X_1(s) - X_2(s)$. Nhánh tiến gồm bộ điều khiển $C(s)$ (tạo $U(s) = C(s)E(s)$) mắc nối tiếp với đối tượng $G(s)$ (tạo ngõ ra $Y(s) = G(s)U(s)$). Nhánh hồi tiếp đưa $Y(s)$ qua cảm biến $H_2(s)$ tạo $X_2(s)$ rồi quay về nhánh $-$ của điểm cộng. Khi chuyển sang đồ thị dòng tín hiệu (SFG) với các nút $R, X_1, E, U, Y, X_2$ và nhánh hồi tiếp $X_2 \to E$ mang trọng số $-1$, hàm truyền kín $Y(s)/R(s)$ bằng biểu thức nào sau đây?
+**Mẫu 1.2.** *(Trung bình)* Sơ đồ trong hình có khâu tiền xử lý $H_1(s)$ và cảm biến $H_2(s)$. Ta có $E(s) = X_1(s) - X_2(s)$, $U(s) = C(s)E(s)$ và $Y(s) = G(s)U(s)$. Chuyển sơ đồ sang đồ thị dòng tín hiệu (SFG) gồm các nút $R, X_1, E, U, Y, X_2$, với trọng số nhánh $X_2 \to E$ bằng $-1$. Hàm truyền kín $Y(s)/R(s)$ là gì?
+
+![Sơ đồ khối có khâu tiền xử lý và cảm biến hồi tiếp](figures/d01_m1_2.svg)
 
 A. $\dfrac{H_1 C G}{1 - C G H_2}$
 B. $\dfrac{C G}{1 + C G H_2}$
@@ -52,74 +56,96 @@ D. $\dfrac{H_1 C G}{1 + C G H_2 + H_1 C G}$
 
 > **Lời giải mẫu:** Từ cấu trúc đã cho, ta chuyển sang SFG với 6 nút $R, X_1, E, U, Y, X_2$ và các nhánh: $R \xrightarrow{H_1} X_1 \xrightarrow{1} E \xrightarrow{C} U \xrightarrow{G} Y$, cùng nhánh hồi tiếp $Y \xrightarrow{H_2} X_2 \xrightarrow{-1} E$. Viết hệ phương trình nút tại SFG (tổng ngầm tại mỗi nút là phép cộng): $X_1 = H_1 R$, $E = X_1 - X_2$, $U = CE$, $Y = GU$, $X_2 = H_2 Y$. Thế lần lượt vào phương trình ngõ ra: $Y = CG(H_1 R - H_2 Y) \Rightarrow Y(1 + CGH_2) = H_1 CG R \Rightarrow \dfrac{Y(s)}{R(s)} = \dfrac{H_1 CG}{1 + CGH_2}$ (tương đương nối tiếp khối $H_1$ với vòng hồi tiếp âm $\dfrac{CG}{1 + CGH_2}$). Kiểm chứng bằng đại số tại $s = 1$ với $R = 1$, $H_1 = 2$, $C = 1$, $G = \dfrac{1}{s+1} = 0.5$, $H_2 = 0.5$: giải hệ $E + 0.5Y = 2$ và $Y = 0.5E$ cho $Y = 0.8$, khớp $\dfrac{2 \cdot 1 \cdot 0.5}{1 + 1 \cdot 0.5 \cdot 0.5} = 0.8$.
 >
+> ![Đồ thị dòng tín hiệu tương ứng với sơ đồ khối](figures/d01_m1_2_sol.svg)
+>
 > **Đáp án: C**
 
 ### Bài tập tự luyện
 
-**Câu 1.** Một hệ thống có vòng kín bên trong gồm nhánh tiến $G_1(s) = \dfrac{6}{s+2}$ và hồi tiếp âm đơn vị $H_1(s) = 1$. Ngõ ra vòng trong mắc nối tiếp với khối $G_2(s) = \dfrac{2}{s+3}$. Toàn bộ nhánh tiến hợp thành được đóng vòng hồi tiếp âm bên ngoài với $H_2(s) = 0.5$. Hàm truyền kín $T(s) = \dfrac{Y(s)}{R(s)}$ là:
+**Câu 1.** Cho hệ hai vòng hồi tiếp âm như hình, với $G_1(s) = \dfrac{6}{s+2}$, $H_1(s) = 1$, $G_2(s) = \dfrac{2}{s+3}$ và $H_2(s) = 0.5$. Tìm hàm truyền kín $T(s) = \dfrac{Y(s)}{R(s)}$.
+
+![Sơ đồ khối với vòng trong và vòng ngoài](figures/d01_c001.svg)
 
 A. $\dfrac{12}{s^2 + 5s + 12}$
 B. $\dfrac{12}{s^2 + 11s + 36}$
 C. $\dfrac{12}{s^2 + 11s + 30}$
 D. $\dfrac{12}{s^2 + 11s + 18}$
 
-**Câu 2.** Một hệ thống gồm hai nhánh mắc song song đưa vào điểm cộng tạo tín hiệu $G_1(s) - G_2(s)$, trong đó $G_1(s) = \dfrac{2}{s+1}$ (dấu $+$) và $G_2(s) = \dfrac{1}{s+3}$ (dấu $-$). Ngõ ra của cụm song song này được mắc nối tiếp với khối $G_3(s) = \dfrac{s+3}{s+2}$. Hàm truyền rút gọn tương đương của toàn hệ là:
+**Câu 2.** Trong hình, cụm song song có hàm truyền $G_1(s) - G_2(s)$. Cho $G_1(s) = \dfrac{2}{s+1}$, $G_2(s) = \dfrac{1}{s+3}$ và $G_3(s) = \dfrac{s+3}{s+2}$. Hàm truyền tương đương của toàn hệ sau khi rút gọn là gì?
+
+![Hai nhánh song song và khối nối tiếp](figures/d01_c002.svg)
 
 A. $\dfrac{s+5}{(s+1)(s+2)}$
 B. $\dfrac{s+5}{s+2}$
 C. $\dfrac{3s+7}{(s+1)(s+2)}$
 D. $\dfrac{s+5}{(s+1)(s+3)}$
 
-**Câu 3.** Tín hiệu $R(s)$ đi qua khối $G(s) = \dfrac{s+2}{s+5}$ rồi vào dấu $(+)$ của điểm cộng; nhánh còn lại $X(s)$ đi thẳng vào dấu $(-)$ của điểm cộng đó để tạo $Y(s) = G(s)R(s) - X(s)$. Nếu dời khối $G(s)$ xuôi chiều sang phía sau điểm cộng (giữ nguyên dấu $(-)$ của nhánh $X(s)$), cần chèn khối có hàm truyền nào vào nhánh $X(s)$ để $Y(s)$ không đổi?
+**Câu 3.** Cho $G(s) = \dfrac{s+2}{s+5}$ và $Y(s) = G(s)R(s) - X(s)$. Khi dời $G(s)$ ra sau điểm cộng như hình và giữ nguyên dấu trừ của $X(s)$, cần chèn khối nào vào nhánh $X(s)$ để $Y(s)$ không đổi?
+
+![Dời khối qua điểm cộng theo chiều truyền tín hiệu](figures/d01_c003.svg)
 
 A. $-\dfrac{s+2}{s+5}$
 B. $\dfrac{s+5}{s+2}$
 C. $-\dfrac{s+5}{s+2}$
 D. $\dfrac{s+2}{s+5}$
 
-**Câu 4.** Tín hiệu $U(s)$ đi qua khối $G(s) = \dfrac{4}{s+1}$ tạo ra $Y(s)$, ngay sau đó có điểm rẽ nhánh trích tín hiệu phụ $Z(s) = Y(s)$. Nếu dời khối $G(s)$ xuôi chiều sang phía sau điểm rẽ nhánh trên đường chính, cần chèn khối nào vào đường phụ để $Z(s)$ không đổi?
+**Câu 4.** Cho $G(s) = \dfrac{4}{s+1}$ và $Z(s) = Y(s)$. Khi dời $G(s)$ ra sau điểm rẽ như hình, cần chèn khối nào vào nhánh phụ để $Z(s)$ không đổi?
+
+![Dời khối qua điểm rẽ trên đường chính](figures/d01_c004.svg)
 
 A. $\dfrac{4}{s+1}$
 B. $\dfrac{16}{(s+1)^2}$
 C. $1$
 D. $\dfrac{s+1}{4}$
 
-**Câu 5.** Một vòng hồi tiếp âm có hàm truyền nhánh tiến $G(s) = \dfrac{4}{s+3}$ và nhánh hồi tiếp $H(s) = \dfrac{s+1}{2}$. Để chuyển hệ về cấu trúc hồi tiếp âm đơn vị tương đương gồm khối tiền xử lý $F(s)$ đặt trước điểm cộng và nhánh tiến $G_{eq}(s)$ bên trong vòng hồi tiếp $H_{eq}(s) = 1$, cặp $\big(F(s),\; G_{eq}(s)\big)$ đúng là:
+**Câu 5.** Cho hệ hồi tiếp âm với $G(s) = \dfrac{4}{s+3}$ và $H(s) = \dfrac{s+1}{2}$. Chọn cặp $\big(F(s),\; G_{eq}(s)\big)$ để hệ hồi tiếp âm đơn vị $H_{eq}(s) = 1$ trong hình tương đương với hệ ban đầu.
+
+![Hai cấu trúc hồi tiếp trước và sau khi biến đổi](figures/d01_c005.svg)
 
 A. $F(s) = \dfrac{s+1}{2},\; G_{eq}(s) = \dfrac{8}{(s+1)(s+3)}$
 B. $F(s) = \dfrac{2}{s+1},\; G_{eq}(s) = \dfrac{2(s+1)}{s+3}$
 C. $F(s) = 1,\; G_{eq}(s) = \dfrac{2(s+1)}{s+3}$
 D. $F(s) = \dfrac{2}{s+1},\; G_{eq}(s) = \dfrac{4}{s+3}$
 
-**Câu 6.** Một sơ đồ khối hồi tiếp âm có phương trình nút $E(s) = R(s) - H(s)Y(s)$ và $Y(s) = G(s)E(s)$, với $G(s) = \dfrac{10}{s+5}$ và $H(s) = 0.2$. Khi biểu diễn bằng đồ thị dòng tín hiệu (SFG) qua các nút $R, E, Y$ (tổng ngầm tại nút luôn là cộng), trọng số nhánh $w_{YE}$ từ $Y$ về $E$ và hàm truyền $\dfrac{Y(s)}{R(s)}$ lần lượt là:
+**Câu 6.** Cho $E(s) = R(s) - H(s)Y(s)$ và $Y(s) = G(s)E(s)$, với $G(s) = \dfrac{10}{s+5}$ và $H(s) = 0.2$. Trên đồ thị dòng tín hiệu (SFG) trong hình, mỗi nút cộng các tín hiệu đi vào. Tìm trọng số $w_{YE}$ từ $Y$ về $E$ và hàm truyền $\dfrac{Y(s)}{R(s)}$.
+
+![Sơ đồ khối và đồ thị dòng tín hiệu ba nút](figures/d01_c006.svg)
 
 A. $w_{YE} = +0.2,\; \dfrac{Y(s)}{R(s)} = \dfrac{10}{s+7}$
 B. $w_{YE} = -0.2,\; \dfrac{Y(s)}{R(s)} = \dfrac{10}{s+7}$
 C. $w_{YE} = -0.2,\; \dfrac{Y(s)}{R(s)} = \dfrac{10}{s+3}$
 D. $w_{YE} = +0.2,\; \dfrac{Y(s)}{R(s)} = \dfrac{10}{s+3}$
 
-**Câu 7.** Trong một sơ đồ khối, điểm cộng có hai đầu vào là $U_1(s)$ (dấu $+$) và $X(s)$ (dấu $-$), cho ra $U_1(s) - X(s)$ rồi đi vào khối $G(s) = \dfrac{s+4}{s+2}$ để tạo ngõ ra $Y(s)$. Nếu dời khối $G(s)$ **ngược chiều (lùi)** sang trước điểm cộng và giữ nguyên dấu $-$ của nhánh phụ $X(s)$, ta phải chèn thêm khối truyền đạt nào trên nhánh $X(s)$ để giữ nguyên quan hệ vào–ra?
+**Câu 7.** Ban đầu, $G(s) = \dfrac{s+4}{s+2}$ nhận tín hiệu $U_1(s) - X(s)$. Khi lùi $G(s)$ về trước điểm cộng như hình và giữ nguyên dấu trừ của $X(s)$, cần chèn khối nào vào nhánh $X(s)$ để $Y(s)$ không đổi?
+
+![Dời khối ngược chiều qua điểm cộng](figures/d01_c007.svg)
 
 A. $-\dfrac{s+4}{s+2}$
 B. $\dfrac{s+2}{s+4}$
 C. $\dfrac{s+4}{s+2}$
 D. $\dfrac{s+4}{(s+2)^2}$
 
-**Câu 8.** Xét sơ đồ khối hai vòng lồng nhau: $R(s)$ đi vào dấu $(+)$ của $S_1$, qua $G_1(s) = \dfrac{2}{s+1}$, vào dấu $(+)$ của $S_2$, qua $G_2(s) = \dfrac{5}{s+4}$ tới điểm rẽ nhánh ra $Y(s)$. Từ $Y(s)$ có hai nhánh hồi tiếp: nhánh vòng trong $H_2(s) = 0.2$ quay về dấu $(+)$ của $S_2$ (hồi tiếp dương) và nhánh vòng ngoài $H_1(s) = 1$ quay về dấu $(-)$ của $S_1$ (hồi tiếp âm). Hàm truyền kín $\dfrac{Y(s)}{R(s)}$ là:
+**Câu 8.** Xét hai vòng hồi tiếp trong hình với $G_1(s) = \dfrac{2}{s+1}$, $G_2(s) = \dfrac{5}{s+4}$, hồi tiếp dương $H_2(s) = 0.2$ và hồi tiếp âm $H_1(s) = 1$. Tìm hàm truyền kín $\dfrac{Y(s)}{R(s)}$.
+
+![Sơ đồ hai vòng hồi tiếp lấy tín hiệu từ ngõ ra](figures/d01_c008.svg)
 
 A. $\dfrac{10}{s^2 + 4s - 7}$
 B. $\dfrac{10}{s^2 + 6s + 15}$
 C. $\dfrac{10}{s^2 + 6s - 5}$
 D. $\dfrac{10}{s^2 + 4s + 13}$
 
-**Câu 9.** Xét một sơ đồ khối có điểm rẽ nhánh đặt ngay trước khối chính $G(s) = \dfrac{5}{s+4}$, trong đó nhánh rẽ phụ đi qua một khối sẵn có $G_4(s) = \dfrac{10}{s+4}$. Khi dời khối $G(s)$ trên nhánh chính **ngược chiều (lùi)** qua điểm rẽ nhánh (tức là đưa $G(s)$ về phía trước điểm rẽ nhánh) và rút gọn hai khối nối tiếp trên nhánh rẽ phụ, kết quả đúng là:
+**Câu 9.** Trong hình, nhánh chính có $G(s) = \dfrac{5}{s+4}$, nhánh phụ có $G_4(s) = \dfrac{10}{s+4}$. Khi lùi $G(s)$ về trước điểm rẽ, cần chèn khối nào nối tiếp với $G_4(s)$ và hàm truyền rút gọn của nhánh phụ là gì?
+
+![Dời khối ngược chiều qua điểm rẽ nhánh](figures/d01_c009.svg)
 
 A. Chèn $\dfrac{s+4}{5}$, nhánh rẽ tương đương hằng số $2$
 B. Chèn $\dfrac{s+4}{5}$, nhánh rẽ tương đương $\dfrac{2}{s+4}$
 C. Chèn $\dfrac{5}{s+4}$, nhánh rẽ tương đương $\dfrac{50}{(s+4)^2}$
 D. Chèn $\dfrac{s+4}{10}$, nhánh rẽ tương đương hằng số $1$
 
-**Câu 10.** Cho hệ thống hai vòng hồi tiếp âm lồng nhau (có nhánh chung $G_1$) mô tả bởi các quan hệ tín hiệu: sai số đầu vào $E(s) = R(s) - H_1 V(s) - H_2 Y(s)$, tín hiệu trung gian $V(s) = G_1(s) E(s)$ và ngõ ra $Y(s) = G_2(s) V(s)$. Biết $G_1(s) = \dfrac{1}{s+1}$, $G_2(s) = \dfrac{4}{s+2}$, $H_1 = 1$ và $H_2 = 0.5$. Hàm truyền kín $Y(s)/R(s)$ sau khi rút gọn là:
+**Câu 10.** Hai vòng hồi tiếp trong hình dùng chung $G_1$. Ta có $E(s) = R(s) - H_1 V(s) - H_2 Y(s)$, $V(s) = G_1(s) E(s)$ và $Y(s) = G_2(s) V(s)$. Biết $G_1(s) = \dfrac{1}{s+1}$, $G_2(s) = \dfrac{4}{s+2}$, $H_1 = 1$ và $H_2 = 0.5$. Rút gọn hàm truyền kín $Y(s)/R(s)$.
+
+![Hai nhánh hồi tiếp về cùng một điểm cộng](figures/d01_c010.svg)
 
 A. $\dfrac{4}{s^2 + 4s + 8}$
 B. $\dfrac{4}{s^2 + 4s + 4}$
@@ -149,6 +175,8 @@ D. $y(0.8) \approx 1.58,\; T_s \approx 3.2\text{ s}$
 > Bước 2: Tại $t = \tau = 0.8\text{ s}$, đáp ứng bậc 1 đạt $y(\tau) = y_{ss}(1 - e^{-1}) \approx 5.0 \times 0.6321 \approx 3.16$.
 > Bước 3: Thời gian xác lập xấp xỉ theo tiêu chuẩn $4\tau$ là $T_s \approx 4 \times 0.8 = 3.2\text{ s}$.
 >
+> ![Đáp ứng nấc bậc nhất và các mốc thời gian](figures/d02_m2_1_sol.svg)
+>
 > **Đáp án: B**
 
 **Mẫu 2.2.** *(Trung bình)* Một hệ bậc 2 chuẩn có $K = 1$, hệ số giảm chấn $\zeta = 0.4$ và tần số tự nhiên $\omega_n = 5\text{ rad/s}$. Khi chịu ngõ vào nấc đơn vị, bộ ba chỉ tiêu $(t_p,\; POT,\; t_s(2\%))$ gần đúng nhất là:
@@ -161,6 +189,8 @@ D. $t_p \approx 0.69\text{ s},\; POT \approx 25.4\%,\; t_s(2\%) \approx 2.00\tex
 > **Lời giải mẫu:** Bước 1: Do $0 < \zeta = 0.4 < 1$, hệ thiếu giảm chấn. Thời gian đạt đỉnh: $t_p = \dfrac{\pi}{\omega_n\sqrt{1-\zeta^2}} = \dfrac{\pi}{5\sqrt{1-0.16}} = \dfrac{\pi}{4.5826} \approx 0.69\text{ s}$.
 > Bước 2: Độ vọt lố: $POT = e^{-\frac{0.4\pi}{\sqrt{0.84}}}\times 100\% = e^{-1.3710}\times 100\% \approx 25.4\%$.
 > Bước 3: Thời gian xác lập theo tiêu chuẩn $\pm 2\%$: $t_s(2\%) \approx \dfrac{4}{\zeta\omega_n} = \dfrac{4}{0.4 \times 5} = 2.00\text{ s}$.
+>
+> ![Đáp ứng nấc bậc hai và dải xác lập 2%](figures/d02_m2_2_sol.svg)
 >
 > **Đáp án: D**
 
@@ -210,6 +240,8 @@ D. $0.72$
 
 **Câu 17.** Một hệ lò xo–giảm chấn có phương trình chuyển động $m\ddot{x} + c\dot{x} + kx = F(t)$ với $m = 2\text{ kg}$, $k = 50\text{ N/m}$ và $c = 8\text{ N}\cdot\text{s/m}$. Hãy xác định tần số dao động riêng $\omega_n$, hệ số tắt dần $\zeta$, phân loại chế độ giảm chấn và hệ số cản tới hạn $c_{cr}$ để đạt $\zeta = 1$.
 
+![Hệ khối lượng, lò xo và giảm chấn chịu lực ngoài](figures/d02_c017.svg)
+
 A. $\omega_n = 5\text{ rad/s}$, $\zeta = 0.4$, dưới tới hạn, $c_{cr} = 40\text{ N}\cdot\text{s/m}$
 B. $\omega_n = 5\text{ rad/s}$, $\zeta = 0.4$, dưới tới hạn, $c_{cr} = 20\text{ N}\cdot\text{s/m}$
 C. $\omega_n = 5\text{ rad/s}$, $\zeta = 0.8$, dưới tới hạn, $c_{cr} = 20\text{ N}\cdot\text{s/m}$
@@ -223,6 +255,8 @@ C. $\zeta = 0.5,\; \omega_n = 3.0\text{ rad/s}$
 D. $\zeta = 0.5,\; \omega_n = 2.0\text{ rad/s}$
 
 **Câu 19.** Thực nghiệm đáp ứng nấc đơn vị của một hệ bậc 2 dưới tới hạn thu được giá trị xác lập $y_{ss} = 2.0$, đỉnh đầu tiên $y_{\text{peak}} = 2.508$ xảy ra tại thời điểm $t_p = 0.686\text{ s}$. Dựa trên các công thức nhận dạng ngược và xấp xỉ $t_s(2\%) \approx \dfrac{4}{\zeta\omega_n}$, $t_r(10\text{–}90\%) \approx \dfrac{0.8 + 2.5\zeta}{\omega_n}$, bộ thông số nào sau đây đúng nhất?
+
+![Đáp ứng nấc đo được và đỉnh đầu tiên](figures/d02_c019.svg)
 
 A. $\zeta \approx 0.40$; $\omega_n \approx 5.0\text{ rad/s}$; $t_s \approx 2.0\text{ s}$; $t_r \approx 0.36\text{ s}$
 B. $\zeta \approx 0.40$; $\omega_n \approx 5.0\text{ rad/s}$; $t_s \approx 2.0\text{ s}$; $t_r \approx 1.80\text{ s}$
@@ -265,6 +299,8 @@ D. $3.968$
 > **Đáp án: D**
 
 **Mẫu 3.2.** *(Trung bình)* Từ đường cong đáp ứng chữ S vòng hở khi đặt tín hiệu nấc đơn vị ($\Delta u = 1$), người ta đo được giá trị xác lập $y_{ss} = 4.0$. Tiếp tuyến tại điểm uốn cắt đường $y = 0$ tại $t = L = 1.5\text{ s}$ và cắt đường $y = 4.0$ tại $t = L + T = 9.5\text{ s}$. Theo phương pháp Ziegler–Nichols vòng hở cho bộ điều khiển **PID**, độ dốc $R = \Delta y/T$ và các thông số $(K_p, T_i, T_d)$ cùng cặp quy đổi $(K_i, K_d)$ là:
+
+![Đáp ứng vòng hở và tiếp tuyến tại điểm uốn](figures/d03_m3_2.svg)
 
 A. $R = 0.5\text{ s}^{-1}$; $K_p = 1.33$; $T_i = 3.0\text{ s}$; $T_d = 0.75\text{ s}$ ($K_i \approx 0.444$; $K_d = 1.00$)
 B. $R = 0.5\text{ s}^{-1}$; $K_p = 1.60$; $T_i = 1.5\text{ s}$; $T_d = 0.75\text{ s}$ ($K_i \approx 1.067$; $K_d = 1.20$)
@@ -321,6 +357,8 @@ D. $e_{ss} = 20\%$ và $K_{p,\min} = 20$
 
 **Câu 27.** Từ đường cong đáp ứng nấc đơn vị vòng hở của một đối tượng công nghiệp, người ta xác định được độ trễ biểu kiến $L = 0.8\text{ s}$, hằng số thời gian biểu kiến $T = 4.0\text{ s}$ và độ thay đổi ngõ ra xác lập $\Delta y = 2.0$. Theo bảng Ziegler–Nichols vòng hở, giá trị độ dốc $R = \Delta y/T$ cùng hệ số khuếch đại $K_p$ cho bộ điều khiển **P** và bộ **PID** lần lượt là:
 
+![Đường cong đáp ứng nấc vòng hở](figures/d03_c027.svg)
+
 A. $R = 0.5\text{ s}^{-1}$; $K_{p,\text{P}} = 3.00$; $K_{p,\text{PID}} = 2.50$
 B. $R = 2.0\text{ s}^{-1}$; $K_{p,\text{P}} = 0.625$; $K_{p,\text{PID}} = 0.75$
 C. $R = 0.5\text{ s}^{-1}$; $K_{p,\text{P}} = 1.25$; $K_{p,\text{PID}} = 1.50$
@@ -336,6 +374,8 @@ D. $7.20$
 **Câu 29.** Một vòng điều khiển PID vị trí có khâu đạo hàm đặt trên tín hiệu đo (chống derivative kick) được rời rạc hóa theo Euler:
 `e = r - y(k); integ = integ_prev + e*dt; u = Kp*e + Ki*integ - Kd*(y(k) - y_prev)/dt; y(k+1) = y(k) + dt*(u - y(k))/tau`.
 Cho $r = 1$, $K_p = 4$, $K_i = 2$, $K_d = 0.2$, $\tau = 2\text{ s}$, $dt = 0.1\text{ s}$ và trạng thái ở bước hiện tại là `y_prev = 0.20`, `y(k) = 0.30`, `integ_prev = 0.50`. Giá trị `integ`, lệnh điều khiển `u(k)` và ngõ ra `y(k+1)` lần lượt là:
+
+![Sơ đồ khối bộ điều khiển PID rời rạc](figures/d03_c029.svg)
 
 A. $\text{integ} = 0.57$; $u(k) = 3.74$; $y(k+1) = 0.472$
 B. $\text{integ} = 0.57$; $u(k) = 4.14$; $y(k+1) = 0.492$
@@ -363,7 +403,9 @@ D. $\Delta u = 1.40$; $u(k) = 3.50$, nhờ kẹp gia số trước khi cộng $u
 
 ### Bài giải mẫu
 
-**Mẫu 4.1.** *(Dễ)* Một chuỗi tuần tự SFC được mô hình hóa theo logic bước đơn giản hóa gồm `Step 0` (chờ) → (`T1 = Start AND Part`) → `Step 1` (`Action 1 = Clamp`) → (`T2 = Clamped`) → `Step 2` (`Action 2 = Drill`). Biết các phương trình điều khiển là `Step i = Step i-1 AND Transition i` và `Action i = Step i`. Khi `Step 0 = 1`, `Start = 1`, `Part = 1`, `Clamped = 0`, giá trị của bộ `(Step 1, Action 1, Step 2, Action 2)` và biểu thức đúng của `Step 2` là gì?
+**Mẫu 4.1.** *(Dễ)* Cho biểu đồ SFC trong hình. Áp dụng logic đơn giản hóa `Step i = Step i-1 AND Transition i` và `Action i = Step i`. Với `Step 0 = 1`, `Start = 1`, `Part = 1` và `Clamped = 0`, bộ `(Step 1, Action 1, Step 2, Action 2)` có giá trị nào và biểu thức nào đúng cho `Step 2`?
+
+![Biểu đồ SFC của trạm kẹp và khoan](figures/d04_m4_1.svg)
 
 A. `(1, 1, 0, 0)` và `Step 2 = Step 1 AND Clamped`
 B. `(1, 0, 0, 0)` và `Step 2 = Step 1 AND Clamped`
@@ -381,7 +423,9 @@ D. `(0, 0, 0, 0)` và `Step 2 = Step 0 AND Clamped`
 >
 > **Đáp án: A**
 
-**Mẫu 4.2.** *(Trung bình)* Một trạm phân loại sản phẩm trên băng tải gồm 4 bước tuần tự theo vòng lặp: `S0 (Idle)` $\to$ (`T1 = Part_sensor`) $\to$ `S1 (Convey)` $\to$ (`T2 = At_pusher`) $\to$ `S2 (Push)` $\to$ (`T3 = Limit_ext`) $\to$ `S3 (Retract)` $\to$ (`T4 = Limit_ret`) $\to$ `S0`. Áp dụng logic chuyển bước đơn giản hóa (`Step i = Step i-1 AND Ti`, `Action i = Step i`), xét ảnh chụp trạng thái tại một chu kỳ quét: `S0 = 0`, `S1 = 1`, `S2 = 0`, `At_pusher = 1`, `Limit_ext = 0`, `Limit_ret = 1`. Giá trị bộ 4 biến `(S2, Push, S3, Retract)` sau khi đánh giá phương trình bước là:
+**Mẫu 4.2.** *(Trung bình)* Trạm phân loại hoạt động theo vòng lặp 4 bước trong hình với `Step i = Step i-1 AND Ti` và `Action i = Step i`. Tại một chu kỳ quét, `S0 = 0`, `S1 = 1`, `S2 = 0`, `At_pusher = 1`, `Limit_ext = 0` và `Limit_ret = 1`. Sau khi đánh giá phương trình bước, bộ `(S2, Push, S3, Retract)` có giá trị nào?
+
+![Chu trình SFC của trạm phân loại trên băng tải](figures/d04_m4_2.svg)
 
 A. `(S2, Push, S3, Retract) = (1, 1, 1, 0)` do bỏ qua tín hiệu `Limit_ext = 0` khi xét bước kế tiếp.
 B. `(S2, Push, S3, Retract) = (1, 1, 0, 0)` vì `S2` được kích hoạt còn `S3` vẫn bị chặn bởi `Limit_ext`.
@@ -404,7 +448,9 @@ B. $T_{\text{cycle}} = 40\text{ s}$; tại $t = 112\text{ s}$ đèn `GREEN` sán
 C. $T_{\text{cycle}} = 40\text{ s}$; tại $t = 112\text{ s}$ đèn `RED` sáng
 D. $T_{\text{cycle}} = 40\text{ s}$; tại $t = 112\text{ s}$ đèn `YELLOW` sáng
 
-**Câu 32.** Xét biểu đồ SFC điều khiển bồn chứa: `S0` (khung đôi, nghỉ) chuyển sang `S1` (`Y_inlet = ON`) khi `Start AND Level = LOW`; `S1` chuyển sang `S2` (`Y_outlet = ON`) khi `Level = HIGH`; `S2` quay về `S0` khi `Level = LOW`. Giả sử hệ đang ở bước `S0`, bồn đang đầy (`Level = HIGH`), người vận hành nhấn `Start = 1`. Trạng thái kế tiếp và giá trị hai van `(Y_inlet, Y_outlet)` là gì?
+**Câu 32.** Bồn trong hình đang ở bước `S0` và đã đầy (`Level = HIGH`). Khi người vận hành nhấn `Start = 1`, hệ chuyển sang trạng thái nào và hai van `(Y_inlet, Y_outlet)` có giá trị nào?
+
+![Biểu đồ SFC điều khiển hai van của bồn chứa](figures/d04_c032.svg)
 
 A. Chuyển sang `S2`; `(Y_inlet, Y_outlet) = (0, 1)`
 B. Giữ nguyên `S0`; `(Y_inlet, Y_outlet) = (0, 0)`
@@ -418,14 +464,18 @@ B. Đèn `ON`; mạch tổ hợp chỉ thiếu bộ định thời để duy tr�
 C. Đèn `OFF`; số lần nhấn lẻ làm mạch tự động reset về trạng thái nghỉ ban đầu mỗi chu kỳ.
 D. Đèn `OFF`; cùng một tín hiệu nút nhấn luôn cho duy nhất một ngõ ra cố định không đổi.
 
-**Câu 34.** Trong biểu đồ SFC của một trạm đóng gói, từ bước `S1` hệ phải kích hoạt **đồng thời** hai nhánh `S2` (dán nhãn) và `S3` (đóng dấu) khi thỏa điều kiện `T1`, sau đó bước `S4` chỉ được phép kích hoạt khi **cả `S2` lẫn `S3` đều đã sẵn sàng** và thỏa `T2`. Ký hiệu vạch chuyển tiếp tại điểm rẽ nhánh/hội tụ và phương trình logic kích hoạt `S4` là gì?
+**Câu 34.** Khi `T1` thỏa, trạm trong hình phải kích hoạt **đồng thời** `S2` và `S3`. Bước `S4` chỉ bắt đầu khi **cả hai nhánh đều sẵn sàng** và `T2` thỏa. Cần điền ký hiệu nào vào hai ô trống và viết phương trình kích hoạt `S4` ra sao?
+
+![Biểu đồ SFC của trạm đóng gói](figures/d04_c034.svg)
 
 A. Hai vạch ngang đôi; `S4 = (S2 OR S3) AND T2`
 B. Hai vạch ngang đôi; `S4 = S2 AND S3 AND T2`
 C. Một vạch ngang đơn; `S4 = (S2 OR S3) AND T2`
 D. Một vạch ngang đơn; `S4 = S2 AND S3 AND T2`
 
-**Câu 35.** Trong mạch rơ-le khóa liên động phần cứng giữa hai cuộn dây `K1` (quay thuận) và `K2` (quay nghịch): nhánh 1 mắc nối tiếp lệnh `FWD`, tiếp điểm thường đóng `NC K2` và cuộn `K1`; nhánh 2 mắc nối tiếp lệnh `REV`, tiếp điểm thường đóng `NC K1` và cuộn `K2`. Nếu `K1` đã được đóng điện trước (`FWD = 1, K1 = 1, K2 = 0`), sau đó nhấn thêm `REV = 1` trong khi vẫn giữ `FWD = 1`, trạng thái `(K1, K2)` và phương trình mạch là gì?
+**Câu 35.** Trong mạch khóa liên động bằng rơ-le ở hình dưới, `K1` đã đóng điện với `FWD = 1, K1 = 1, K2 = 0`. Nếu nhấn thêm `REV = 1` trong khi vẫn giữ `FWD = 1`, trạng thái `(K1, K2)` và phương trình mạch là gì?
+
+![Mạch Ladder khóa liên động quay thuận và quay nghịch](figures/d04_c035.svg)
 
 A. `(0, 0)` với $K_1 = \mathrm{FWD} \cdot \overline{K_2}$, $K_2 = \mathrm{REV} \cdot \overline{K_1}$
 B. `(1, 1)` với $K_1 = \mathrm{FWD} \cdot K_2$, $K_2 = \mathrm{REV} \cdot K_1$
@@ -439,7 +489,9 @@ B. `(1, 1, 0)`; `E_stop` chỉ là tín hiệu điều khiển, vẫn cần cầ
 C. `(0, 0, 0)`; `E_stop` thay thế hoàn toàn cầu dao cách ly nguồn động lực chính
 D. `(0, 0, 0)`; `E_stop` chỉ là tín hiệu điều khiển, vẫn cần cầu dao ngắt nguồn vật lý
 
-**Câu 37.** Một biểu đồ SFC sử dụng cấu trúc rẽ nhánh chọn lựa `OR` từ bước `S1`: nhánh trái chuyển sang `S2` (đẩy phôi kim loại) khi `Metal = 1`, nhánh phải chuyển sang `S3` (đẩy phôi nhựa) khi `NOT(Metal) = 1`. Hai nhánh này hội tụ `OR` về bước chung `S4` khi có tín hiệu `Done_left` (từ `S2`) hoặc `Done_right` (từ `S3`). Ký hiệu vạch phân nhánh/hội tụ đúng trên biểu đồ SFC và phương trình logic kích hoạt bước `S4` là:
+**Câu 37.** Trạm trong hình chọn một trong hai nhánh theo tín hiệu `Metal`. Khi nhánh được chọn báo `Done_left` hoặc `Done_right`, hệ chuyển về `S4`. Ký hiệu rẽ nhánh và hội tụ nào phù hợp với cấu trúc chọn lựa `OR`? Phương trình kích hoạt `S4` là gì?
+
+![Biểu đồ SFC của trạm phân loại phôi](figures/d04_c037.svg)
 
 A. Một vạch ngang đơn; `S4 = (S2 AND Done_left) AND (S3 AND Done_right)`.
 B. Hai vạch ngang đôi; `S4 = (S2 OR S3) AND (Done_left AND Done_right)`.
@@ -460,7 +512,9 @@ B. Đóng cả `V_in = 0, V_out = 0`; vì hai câu lệnh `IF` liên tiếp tự
 C. Mở cả `V_in = 1, V_out = 1`; do điều kiện `NOT` mất hiệu lực khi đổi lệnh ở chu kỳ quét sau.
 D. Kẹt `V_in = 1, V_out = 0`; cần bổ sung nhánh `ELSE` reset van và lắp thêm khóa chéo NC phần cứng.
 
-**Câu 40.** Một ngã tư có chu trình đèn giao thông lặp lại mỗi chu kỳ gồm `RED` $25\text{ s}$, `GREEN` $20\text{ s}$, `YELLOW` $5\text{ s}$ (bắt đầu pha `RED` chu kỳ 1 tại $t = 0\text{ s}$). Nhánh song song `AND` cho người đi bộ (`Walk` $15\text{ s}$ $\to$ `Flash` $5\text{ s}$ $\to$ `Don't Walk`) chỉ kích hoạt đồng thời tại thời điểm bắt đầu pha `RED` khi có cờ yêu cầu `Ped_req = 1` đã được nhấn trong chu kỳ trước đó. Nếu người đi bộ nhấn nút gọi tại $t = 10\text{ s}$ (khi đèn xe đang `RED` của chu kỳ 1), thời điểm bắt đầu `Walk`, thời điểm kết thúc `Flash` và điều kiện hội tụ `AND` là:
+**Câu 40.** Đèn xe lặp lại các pha `RED` $25\text{ s}$, `GREEN` $20\text{ s}$ và `YELLOW` $5\text{ s}$, bắt đầu `RED` tại $t = 0\text{ s}$. Nhánh đi bộ (`Walk` $15\text{ s}$, `Flash` $5\text{ s}$ rồi `Don't Walk`) chỉ khởi động đầu pha `RED` nếu chu kỳ trước có `Ped_req = 1`. Với lần nhấn nút tại $t = 10\text{ s}$ như hình, khi nào `Walk` bắt đầu, `Flash` kết thúc và điều kiện hội tụ `AND` là gì?
+
+![Chu trình đèn xe và tín hiệu cho người đi bộ](figures/d04_c040.svg)
 
 A. Bắt đầu `Walk` tại $t = 50\text{ s}$, kết thúc `Flash` tại $t = 65\text{ s}$; chỉ cần nhánh đi bộ hoàn tất.
 B. Bắt đầu `Walk` tại $t = 50\text{ s}$, kết thúc `Flash` tại $t = 70\text{ s}$; cả hai nhánh phải hoàn tất.
@@ -710,7 +764,9 @@ B. $G(s)=\dfrac{3s+15}{s^2+7s+12}$; cực $s=-3, -4$; zero $s=-5$; $G(0)=3.00$.
 C. $G(s)=\dfrac{3s+15}{s^2+7s+12}$; cực $s=-3, -4$; zero $s=-5$; $G(0)=1.25$.
 D. $G(s)=\dfrac{15s+3}{s^2+7s+12}$; cực $s=-3, -4$; zero $s=-0.2$; $G(0)=0.25$.
 
-**Câu 57.** Hai khối $G_1(s) = \dfrac{4}{s+1}$ và $G_2(s) = \dfrac{2}{s+3}$ được mắc song song để tạo thành nhánh thuận $G(s)$, sau đó đóng vòng hồi tiếp âm đơn vị ($H(s) = 1$). Hàm truyền vòng kín $T(s)$, tần số tự nhiên $\omega_n$, hệ số giảm chấn $\zeta$ và phân loại chế độ giảm chấn là:
+**Câu 57.** Nhánh thuận $G(s)$ trong hình gồm hai khối song song $G_1(s) = \dfrac{4}{s+1}$, $G_2(s) = \dfrac{2}{s+3}$. Hệ dùng hồi tiếp âm đơn vị $H(s) = 1$. Tìm hàm truyền vòng kín $T(s)$, tần số tự nhiên $\omega_n$, hệ số giảm chấn $\zeta$ và phân loại chế độ giảm chấn.
+
+![Sơ đồ khối hai nhánh song song trong vòng kín](figures/d06_c057.svg)
 
 A. $T(s)=\dfrac{8}{s^2+4s+11}$; $\omega_n \approx 3.32$; $\zeta \approx 0.60$; thiếu giảm chấn.
 B. $T(s)=\dfrac{6s+14}{s^2-2s-11}$; $\omega_n$ không thực; hệ vòng kín không ổn định.
@@ -724,7 +780,9 @@ B. $T(s) = \dfrac{4s + 6}{s^2 - 3s - 6}$; cực không phải số nguyên âm
 C. $T(s) = \dfrac{4s + 6}{s^2 + 3s}$; cực: $s = 0, -3$
 D. $T(s) = \dfrac{4s + 6}{s^2 + 5s + 6}$; cực: $s = -2, -3$
 
-**Câu 59.** Một hệ thống điều khiển tuyến tính bậc hai có đúng một điểm không tại $s = -4$, một cặp cực phức liên hợp tại $s = -2 \pm j4$ và độ lợi tĩnh $G(0) = 5$. Hàm truyền $G(s)$, hằng số thời gian $\tau$ và tần số dao động tắt dần $\omega_d$ của hệ là:
+**Câu 59.** Hệ tuyến tính bậc hai trong hình có một điểm không $s = -4$, cặp cực $s = -2 \pm j4$ và độ lợi tĩnh $G(0) = 5$. Tìm hàm truyền $G(s)$, hằng số thời gian $\tau$ và tần số dao động tắt dần $\omega_d$.
+
+![Giản đồ cực và điểm không trên mặt phẳng s](figures/d06_c059.svg)
 
 A. $G(s)=\dfrac{25(s+4)}{s^2+4s+20}$; $\tau=0.25\text{ s}$; $\omega_d=2\text{ rad/s}$.
 B. $G(s)=\dfrac{25(s-4)}{s^2+4s+20}$; $\tau=0.5\text{ s}$; $\omega_d=4\text{ rad/s}$.
@@ -810,7 +868,9 @@ B. 2 cực RHP (hệ không ổn định).
 C. 1 cực RHP (hệ không ổn định).
 D. 0 cực RHP (hệ ổn định).
 
-**Câu 63.** Cho bốn hệ thống tuyến tính bất biến có tập cực lần lượt là: (I) $\{-1,\; -2 \pm j3\}$; (II) $\{0,\; -2,\; -5\}$; (III) $\{0,\; 0,\; -3\}$; (IV) $\{\pm j4,\; -1\}$. Phân loại đúng trạng thái ổn định của từng hệ là:
+**Câu 63.** Bốn hệ tuyến tính bất biến trong hình có tập cực (I) $\{-1,\; -2 \pm j3\}$, (II) $\{0,\; -2,\; -5\}$, (III) $\{0,\; 0,\; -3\}$ và (IV) $\{\pm j4,\; -1\}$. Phân loại độ ổn định của từng hệ.
+
+![Vị trí các cực của bốn hệ trên cùng tỉ lệ](figures/d07_c063.svg)
 
 A. (I) Ổn định; (II) Không ổn định; (III) Không ổn định; (IV) Ổn định biên.
 B. (I) Ổn định; (II) Ổn định biên; (III) Không ổn định; (IV) Ổn định biên.
@@ -903,6 +963,8 @@ D. $K_p = 4.8,\; K_i = 8.0,\; K_d = 1.4$
 
 **Mẫu 8.2.** *(Trung bình)* Cho đối tượng $G_p(s) = \dfrac{2}{s(s + 2)}$ điều khiển hồi tiếp âm đơn vị bởi bộ PD $G_c(s) = K_p + K_d s$. Yêu cầu chất lượng gồm $POT \le 5\%$ ($\zeta \ge 0.69$), $t_r \le 0.45\text{ s}$ ($\omega_n \ge 4\text{ rad/s}$) và $t_s(2\%) \le 1.0\text{ s}$ ($\sigma \ge 4$). Nếu chọn cặp cực mong muốn có biên dự trữ $p_{1,2} = -5 \pm j5$, cặp thông số $(K_p, K_d)$ cần thiết là:
 
+![Các biên thiết kế và cặp cực mong muốn](figures/d08_m8_2.svg)
+
 A. $K_p = 4$ và $K_d = 25$.
 B. $K_p = 25$ và $K_d = 4$.
 C. $K_p = 50$ và $K_d = 8$.
@@ -958,6 +1020,8 @@ D. $K_p = 16,\; t_s(2\%) = 1.0\text{ s},\; POT \approx 16.3\%$
 
 **Câu 77.** Một hệ kín bậc 2 yêu cầu đồng thời $POT \le 16.3\%$ ($\zeta \ge 0.50$), $t_r \le 0.36\text{ s}$ ($\omega_n \ge 5.0\text{ rad/s}$) và $t_s(2\%) \le 1.0\text{ s}$ ($\sigma \ge 4.0$). Cặp cực nào sau đây là cặp duy nhất nằm trong miền thiết kế khả thi trên mặt phẳng $s$?
 
+![Các đường biên và hướng thỏa từng ràng buộc](figures/d08_c077.svg)
+
 A. $p_{1,2} = -4.2 \pm j1.5$.
 B. $p_{1,2} = -4.0 \pm j7.5$.
 C. $p_{1,2} = -4.5 \pm j3.0$.
@@ -978,6 +1042,8 @@ C. $K_p = 18.8,\; K_i = 60.0,\; K_d = 2.8$.
 D. $K_p = 18.8,\; K_i = 50.0,\; K_d = 2.8$.
 
 **Câu 80.** Thiết kế lại bộ PID cho đối tượng $G_p(s) = \dfrac{4}{(s + 2)(s + 4)}$ với cặp cực trội cố định $p_{1,2} = -2 \pm j2$ bằng cách dời cực phụ từ $p_3 = -4$ ($2\times$) sang $p_3 = -10$ ($5\times$). Bộ thông số PID mới và lệnh MATLAB khai báo đúng bộ điều khiển sau thiết kế lại là:
+
+![Vị trí cực trội và hướng dịch chuyển cực phụ](figures/d08_c080.svg)
 
 A. $(K_p, K_i, K_d) = (4,\; 8,\; 0.5)$; `Gc = tf([0.5 4 8], [1 0])`.
 B. $(K_p, K_i, K_d) = (10,\; 20,\; 2)$; `Gc = tf([2 10 20], [1 0])`.
@@ -1015,6 +1081,8 @@ D. $K = 5$, khoảng $13.98\text{ dB}$, độ dốc $-20\text{ dB/dec}$
 > - $4 < \omega < 20$: $-40 + 20 = -20\text{ dB/dec}$
 > - $\omega > 20$: $-20 - 20 = -40\text{ dB/dec}$.
 >
+> ![Biên độ Bode tiệm cận và chính xác](figures/d09_m9_1_sol.svg)
+>
 > **Đáp án: D**
 
 **Mẫu 9.2.** *(Khó)* Cho hệ hở $G(s) = \frac{5}{s(s/8 + 1)^2}$. Xác định chính xác cặp tần số cắt $(\omega_{gc},\; \omega_{pc})$ và độ dự trữ biên, pha $(\text{GM}_{\text{dB}},\; \text{PM})$ của hệ:
@@ -1035,6 +1103,8 @@ D. $\omega_{gc} = 4\text{ rad/s},\; \omega_{pc} = 8\text{ rad/s},\; \text{GM} \a
 > $\angle G(j4) = -90^\circ - 2\arctan(4/8) = -90^\circ - 53.13^\circ = -143.13^\circ$.
 > $\text{PM} = 180^\circ + (-143.13^\circ) \approx 36.87^\circ$.
 > Hệ ổn định và đạt chuẩn thực tế ($\text{GM} \ge 6\text{ dB}$ và $\text{PM} \ge 30^\circ\text{–}45^\circ$).
+>
+> ![Đồ thị Bode và các dự trữ ổn định](figures/d09_m9_2_sol.svg)
 >
 > **Đáp án: C**
 
@@ -1124,7 +1194,9 @@ D. $20.80\text{ dB},\; +52.13^\circ$, biên độ tăng thêm $6\text{ dB}$ và 
 
 ### Bài giải mẫu
 
-**Mẫu 10.1.** *(Trung bình)* Một cảm biến biến dạng mắc theo cấu hình cầu Wheatstone một phần tư (quarter-bridge) gồm các điện trở danh định $R = 120\,\Omega$, điện áp kích thích $V_s = 5\text{ V}$. Khi chịu lực, điện trở nhánh cảm biến thay đổi $\Delta R = 0.96\,\Omega$. Tín hiệu vi sai từ cầu được đưa vào mạch khuếch đại đo lường INA 3 op-amp có $R_{\text{INA}} = 10\text{ k}\Omega$ và $R_g = 1\text{ k}\Omega$. Tính điện áp ngõ ra $V_{out}$ của mạch INA.
+**Mẫu 10.1.** *(Trung bình)* Cầu Wheatstone một phần tư trong hình có $R = 120\,\Omega$ và $V_s = 5\text{ V}$. Khi chịu lực, điện trở cảm biến biến dạng tăng $\Delta R = 0.96\,\Omega$. Tính $V_{out}$ của INA 3 op-amp với $R_{\text{INA}} = 10\text{ k}\Omega$ và $R_g = 1\text{ k}\Omega$.
+
+![Cầu Wheatstone một phần tư nối với bộ khuếch đại đo lường](figures/d10_m10_1.svg)
 
 A. $420\text{ mV}$
 B. $840\text{ mV}$
@@ -1151,7 +1223,9 @@ D. $110\text{ mV}$
 >
 > **Đáp án: C**
 
-**Mẫu 10.2.** *(Trung bình)* Một tín hiệu cảm biến trước khi đưa vào bộ ADC lấy mẫu ở tần số $f_s = 1000\text{ Hz}$ được đi qua mạch lọc thông thấp RC có $R = 1\text{ k}\Omega$ và $C = 1\,\mu\text{F}$. Giả sử xuất hiện thành phần nhiễu hình sin tần số $f = 850\text{ Hz}$. Lần lượt xác định tần số cắt $f_c$, hệ số biên độ $|G(f)|$ của bộ lọc tại $850\text{ Hz}$ và tần số biểu kiến (aliasing) $f_a$ sau khi lấy mẫu.
+**Mẫu 10.2.** *(Trung bình)* Mạch lọc RC trong hình có $R = 1\text{ k}\Omega$, $C = 1\,\mu\text{F}$. ADC lấy mẫu ở $f_s = 1000\text{ Hz}$. Với nhiễu hình sin $f = 850\text{ Hz}$ ở ngõ vào, hãy tìm tần số cắt $f_c$, hệ số biên độ $|G(f)|$ tại $850\text{ Hz}$ và tần số biểu kiến $f_a$ sau lấy mẫu.
+
+![Mạch lọc thông thấp RC trước bộ ADC](figures/d10_m10_2.svg)
 
 A. $f_c = 159.2\text{ Hz};\ |G(f)| = 0.158;\ f_a = 150\text{ Hz}$
 B. $f_c = 159.2\text{ Hz};\ |G(f)| = 0.184;\ f_a = 350\text{ Hz}$
@@ -1184,7 +1258,9 @@ D. $f_c = 1000\text{ Hz};\ |G(f)| = 0.762;\ f_a = 150\text{ Hz}$
 
 ### Bài tập tự luyện
 
-**Câu 91.** Một cảm biến áp suất có dải đo $0\text{–}10\text{ bar}$ xuất tín hiệu chuẩn vòng dòng $4\text{–}20\text{ mA}$, được đưa qua điện trở đo chính xác $R = 250\,\Omega$ để chuyển thành điện áp cho ADC. Khi áp suất thực tế đạt $6.25\text{ bar}$, giá trị dòng điện $I$ và điện áp $V$ trên điện trở $R$ là bao nhiêu?
+**Câu 91.** Cảm biến áp suất dải $0\text{–}10\text{ bar}$ có ngõ ra $4\text{–}20\text{ mA}$. Mạch trong hình dùng điện trở đo chính xác $R = 250\,\Omega$ để cấp tín hiệu cho ADC. Ở $6.25\text{ bar}$, dòng $I$ và điện áp $V$ trên $R$ bằng bao nhiêu?
+
+![Vòng dòng cảm biến áp suất và điện trở đo](figures/d10_c091.svg)
 
 A. $I = 14.0\text{ mA};\ V = 3.500\text{ V}$
 B. $I = 12.5\text{ mA};\ V = 3.125\text{ V}$
@@ -1192,6 +1268,8 @@ C. $I = 14.0\text{ mA};\ V = 3.125\text{ V}$
 D. $I = 10.0\text{ mA};\ V = 2.500\text{ V}$
 
 **Câu 92.** Một encoder tương đối có thông số $\text{PPR} = 500$ xung/vòng được giải mã ở chế độ $\times 4$ (đếm cả cạnh lên và cạnh xuống trên hai kênh A, B). Trong chu kỳ lấy mẫu $T = 0.05\text{ s}$, bộ đếm ghi nhận $\Delta N = 250$ xung. Độ phân giải góc $\Delta\theta$ và vận tốc góc $\omega$ của trục động cơ lần lượt là:
+
+![Hai kênh xung của encoder tương đối](figures/d10_c092.svg)
 
 A. $\Delta\theta = 0.18^\circ;\ \omega = 0.79\text{ rad/s}$
 B. $\Delta\theta = 0.18^\circ;\ \omega = 2.50\text{ rad/s}$
@@ -1212,7 +1290,9 @@ B. $e_{tot} \approx 1.25\%\text{ FS};\ e_{wc} = 1.90\%\text{ FS}$
 C. $e_{tot} \approx 1.12\%\text{ FS};\ e_{wc} = 1.90\%\text{ FS}$
 D. $e_{tot} \approx 1.90\%\text{ FS};\ e_{wc} = 1.12\%\text{ FS}$
 
-**Câu 95.** Cho cầu Wheatstone có sơ đồ: nhánh trái gồm $R_1$ (phía trên) và $R_2$ (phía dưới); nhánh phải gồm $R_3$ (phía trên) và $R_4$ (phía dưới). Biết $R_1 = 120\,\Omega$, $R_2 = 180\,\Omega$, và $R_3 = 200\,\Omega$. Giá trị $R_4$ để cầu ở trạng thái cân bằng (điện áp ngõ ra giữa hai điểm giữa bằng $0$) là:
+**Câu 95.** Cho cầu Wheatstone trong hình với $R_1 = 120\,\Omega$, $R_2 = 180\,\Omega$ và $R_3 = 200\,\Omega$. Chọn $R_4$ bằng bao nhiêu để cầu cân bằng, tức điện áp giữa hai nút đo bằng $0$?
+
+![Cầu Wheatstone và phép đo điện áp vi sai](figures/d10_c095.svg)
 
 A. $R_4 = 140.0\,\Omega$
 B. $R_4 = 133.3\,\Omega$
@@ -1240,7 +1320,9 @@ B. $c = 343.42\text{ m/s}$, $d = 49.80\text{ cm}$, $\Delta d = -0.20\text{ cm}$
 C. $c = 313.12\text{ m/s}$, $d = 45.40\text{ cm}$, $\Delta d = -4.60\text{ cm}$
 D. $c = 349.48\text{ m/s}$, $d = 50.67\text{ cm}$, $\Delta d = +0.67\text{ cm}$
 
-**Câu 99.** Một mạch khuếch đại không đảo (non-inverting amplifier) dùng op-amp có tích độ lợi–băng thông $\text{GBW} = 1\text{ MHz}$, điện trở $R_i = 2\text{ k}\Omega$ và yêu cầu độ lợi điện áp vòng kín $G = 25$. Ngoài ra, xét riêng một cầu phân áp gồm $R_1 = R_2 = 10\text{ k}\Omega$ cấp bởi nguồn $V_s = 10\text{ V}$ được nối trực tiếp vào tải $R_L = 10\text{ k}\Omega$ (không có mạch đệm). Bộ giá trị $(R_f,\; f_{-3\text{dB}},\; V_{\text{tải}})$ lần lượt là bao nhiêu?
+**Câu 99.** Xét hai mạch độc lập trong hình. Mạch (a) dùng op-amp không đảo có $\text{GBW} = 1\text{ MHz}$, $R_i = 2\text{ k}\Omega$ và cần độ lợi vòng kín $G = 25$. Cầu phân áp (b) có $R_1 = R_2 = 10\text{ k}\Omega$, $V_s = 10\text{ V}$, nối trực tiếp với $R_L = 10\text{ k}\Omega$ không qua mạch đệm. Tìm $(R_f,\; f_{-3\text{dB}},\; V_{\text{tải}})$.
+
+![Mạch khuếch đại không đảo và cầu phân áp có tải](figures/d10_c099.svg)
 
 A. $R_f = 50.0\text{ k}\Omega$, $f_{-3\text{dB}} = 40.0\text{ kHz}$, $V_{\text{tải}} = 3.33\text{ V}$
 B. $R_f = 48.0\text{ k}\Omega$, $f_{-3\text{dB}} = 40.0\text{ kHz}$, $V_{\text{tải}} = 3.33\text{ V}$
@@ -1299,7 +1381,9 @@ D. $\omega_0 = 60\text{ rad/s};\ \omega = 15\text{ rad/s};\ \tau_m = 25\text{ ms
 >
 > **Đáp án: A**
 
-**Mẫu 11.2.** *(Trung bình)* Một động cơ DC có độ tự cảm $L = 1.2\text{ mH}$ được cấp nguồn $V_s = 24\text{ V}$ qua mạch điều chế PWM tần số $f = 20\text{ kHz}$, hệ số chu kỳ $D = 0.4$, dòng điện tải trung bình $I = 5\text{ A}$. Biết MOSFET có $R_{DS(on)} = 0.04\,\Omega$ và diode hồi tiếp (flyback) có sụt áp thuận $V_F = 0.8\text{ V}$. Xác định tổn hao dẫn trên MOSFET $P_M$, tổn hao trên diode $P_D$ và độ gợn dòng $\Delta I$.
+**Mẫu 11.2.** *(Trung bình)* Mạch PWM trong hình cấp nguồn $V_s = 24\text{ V}$ cho động cơ DC có $L = 1.2\text{ mH}$. Cho $f = 20\text{ kHz}$, $D = 0.4$, dòng tải trung bình $I = 5\text{ A}$, $R_{DS(on)} = 0.04\,\Omega$ và sụt áp thuận diode $V_F = 0.8\text{ V}$. Tính tổn hao dẫn trên MOSFET $P_M$, tổn hao trên diode $P_D$ và độ gợn dòng $\Delta I$.
+
+![Tầng công suất PWM điều khiển động cơ DC](figures/d11_m11_2.svg)
 
 A. $P_M = 1.00\text{ W};\ P_D = 4.00\text{ W};\ \Delta I = 0.24\text{ A}$
 B. $P_M = 0.40\text{ W};\ P_D = 2.40\text{ W};\ \Delta I = 0.24\text{ A}$
@@ -1344,6 +1428,8 @@ D. $\theta_s = 0.9^\circ;\ n = 75\text{ rpm}$
 
 **Câu 103.** Một động cơ RC servo tiêu chuẩn nhận tín hiệu PWM tần số $50\text{ Hz}$ (chu kỳ $20\text{ ms}$), trong đó độ rộng xung $1.0\text{ ms}$ ứng với $0^\circ$ và $2.0\text{ ms}$ ứng với $180^\circ$. Để quay trục servo đến góc $\theta = 135^\circ$, độ rộng xung $t$ và hệ số chu kỳ $D$ cần cấp là:
 
+![Các xung điều khiển RC servo, minh họa không theo tỉ lệ](figures/d11_c103.svg)
+
 A. $t = 1.35\text{ ms};\ D = 6.75\%$
 B. $t = 1.75\text{ ms};\ D = 17.5\%$
 C. $t = 1.50\text{ ms};\ D = 7.50\%$
@@ -1372,6 +1458,8 @@ D. $F = 30\text{ kN};\ v = 6.0\text{ m/s};\ P = 180\text{ kW}$
 
 **Câu 107.** Một mạch DAC dùng tín hiệu PWM biên độ $V_s = 5\text{ V}$, tần số $f = 10\text{ kHz}$, hệ số chu kỳ $D = 0.5$ đi qua khâu lọc RC gồm $R = 10\text{ k}\Omega$ và $C = 0.1\,\mu\text{F}$. Tính điện áp ngõ ra trung bình $V_{out}$, thời gian xác lập $t_s \approx 4RC$ và biên độ gợn áp xấp xỉ $\Delta V$.
 
+![Mạch DAC dùng tín hiệu PWM và bộ lọc RC](figures/d11_c107.svg)
+
 A. $V_{out} = 2.50\text{ V};\ t_s = 4.0\text{ ms};\ \Delta V = 250\text{ mV}$
 B. $V_{out} = 2.50\text{ V};\ t_s = 4.0\text{ ms};\ \Delta V = 125\text{ mV}$
 C. $V_{out} = 2.50\text{ V};\ t_s = 4.0\text{ ms};\ \Delta V = 500\text{ mV}$
@@ -1391,7 +1479,9 @@ B. $\theta_s = 1.800^\circ$, $N_p = 50\text{ xung}$, $n = 960\text{ rpm}$
 C. $\theta_s = 0.225^\circ$, $N_p = 400\text{ xung}$, $n = 2\text{ rpm}$
 D. $\theta_s = 0.225^\circ$, $N_p = 400\text{ xung}$, $n = 120\text{ rpm}$
 
-**Câu 110.** Thực hiện hai tính toán thiết kế mạch chấp hành và chuyển đổi tín hiệu sau: (a) Một transistor BJT điều khiển tải có dòng $I_C = 1.0\text{ A}$, hệ số khuếch đại dòng cưỡng bức $\beta_f = 50$, điện áp ngõ ra chân vi điều khiển $V_{pin} = 5.0\text{ V}$ và $V_{BE} = 0.7\text{ V}$ — tính điện trở cực B cực đại $R_{B,\max}$ để BJT dẫn bão hòa; (b) Một bộ DAC bậc thang R-2R 3-bit có $V_{ref} = 8.0\text{ V}$ nhận mã nhị phân `101` ($b_2 = 1, b_1 = 0, b_0 = 1$) — tính điện áp ngõ ra $V_{out}$.
+**Câu 110.** Xét hai mạch trong hình. Ở (a), cho $I_C = 1.0\text{ A}$, hệ số khuếch đại dòng cưỡng bức $\beta_f = 50$, $V_{pin} = 5.0\text{ V}$ và $V_{BE} = 0.7\text{ V}$. Tìm $R_{B,\max}$ để BJT bão hòa. Ở (b), tính $V_{out}$ của DAC R–2R 3-bit với $V_{ref} = 8.0\text{ V}$ và mã `101` ($b_2 = 1, b_1 = 0, b_0 = 1$).
+
+![Mạch BJT và bộ DAC thang R–2R ba bit](figures/d11_c110.svg)
 
 A. $R_{B,\max} = 250\,\Omega$, $V_{out} = 5.00\text{ V}$
 B. $R_{B,\max} = 215\,\Omega$, $V_{out} = 5.71\text{ V}$
@@ -1412,7 +1502,9 @@ D. $R_{B,\max} = 215\,\Omega$, $V_{out} = 3.00\text{ V}$
 
 ### Bài giải mẫu
 
-**Mẫu 12.1.** *(Trung bình)* Một lò nhiệt bậc 1 có nhiệt độ môi trường $T_a = 25^\circ\text{C}$, hằng số thời gian $\tau = 200\text{ s}$ và độ lợi nhiệt $K = R_{th}P = 125^\circ\text{C}$ ($T_\infty = T_a + K = 150^\circ\text{C}$). Bộ điều khiển nhị phân có trễ duy trì nhiệt độ đặt $r = 100^\circ\text{C}$ với nửa dải trễ $\delta = 5^\circ\text{C}$ ($y_L = 95^\circ\text{C}$, $y_H = 105^\circ\text{C}$). Tính thời gian bật $t_{on}$, thời gian tắt $t_{off}$, chu kỳ dao động $T$ và hệ số đóng cắt xác lập $D$.
+**Mẫu 12.1.** *(Trung bình)* Lò nhiệt bậc 1 trong hình có $T_a = 25^\circ\text{C}$, $\tau = 200\text{ s}$ và $K = R_{th}P = 125^\circ\text{C}$ ($T_\infty = T_a + K = 150^\circ\text{C}$). Bộ điều khiển nhị phân đặt $r = 100^\circ\text{C}$ với nửa dải trễ $\delta = 5^\circ\text{C}$ ($y_L = 95^\circ\text{C}$, $y_H = 105^\circ\text{C}$). Ở chế độ xác lập, tính thời gian bật $t_{on}$, thời gian tắt $t_{off}$, chu kỳ $T$ và hệ số đóng cắt $D$.
+
+![Vòng trễ lò nhiệt và chu kỳ đóng cắt](figures/d12_m12_1.svg)
 
 A. $t_{on} = 36.36\text{ s};\ t_{off} = 25.00\text{ s};\ T = 61.36\text{ s};\ D = 60\%$
 B. $t_{on} = 40.13\text{ s};\ t_{off} = 26.71\text{ s};\ T = 66.84\text{ s};\ D = 60\%$
@@ -1445,7 +1537,9 @@ D. $t_{on} = 26.71\text{ s};\ t_{off} = 40.13\text{ s};\ T = 66.84\text{ s};\ D 
 >
 > **Đáp án: B**
 
-**Mẫu 12.2.** *(Khó)* Thiết kế mạch ổn nhiệt (thermostat) dùng bộ Schmitt trigger đơn cực kết hợp tầng NPN lái relay: nhiệt độ đặt $r = 60^\circ\text{C}$, dải trễ $W = 4^\circ\text{C}$ ($y_L = 58^\circ\text{C}$, $y_H = 62^\circ\text{C}$), cảm biến nhiệt độ có độ nhạy $k_s = 10\text{ mV}/^\circ\text{C}$, op-amp chạy nguồn đơn $0\text{–}5\text{ V}$, chọn $R_1 = 10\text{ k}\Omega$. Cuộn dây relay cần dòng $I_C = 40\text{ mA}$, được lái bởi transistor NPN có $\beta = 100$ và $V_{BE} = 0.7\text{ V}$. Bộ thông số $(k,\; R_2,\; V_{ref},\; R_B)$ tính theo công thức chuẩn $R_B = (V_{out} - V_{BE}) / (I_C/\beta)$ là:
+**Mẫu 12.2.** *(Khó)* Thiết kế mạch ổn nhiệt trong hình với $r = 60^\circ\text{C}$ và $W = 4^\circ\text{C}$ ($y_L = 58^\circ\text{C}$, $y_H = 62^\circ\text{C}$). Cho $k_s = 10\text{ mV}/^\circ\text{C}$, nguồn op-amp $0\text{–}5\text{ V}$ và $R_1 = 10\text{ k}\Omega$. Tầng NPN lái rơ-le có $I_C = 40\text{ mA}$, $\beta = 100$ và $V_{BE} = 0.7\text{ V}$. Tìm $(k,\; R_2,\; V_{ref},\; R_B)$ với $R_B = (V_{out} - V_{BE}) / (I_C/\beta)$.
+
+![Mạch ổn nhiệt dùng Schmitt trigger và tầng lái rơ-le](figures/d12_m12_2.svg)
 
 A. $k = 0.004$, $R_2 = 2.49\text{ M}\Omega$, $V_{ref} = 0.582\text{ V}$, $R_B = 10.75\text{ k}\Omega$
 B. $k = 0.008$, $R_2 = 1.24\text{ M}\Omega$, $V_{ref} = 0.585\text{ V}$, $R_B = 1.075\text{ k}\Omega$
@@ -1488,7 +1582,9 @@ D. $k = 0.008$, $R_2 = 1.25\text{ M}\Omega$, $V_{ref} = 0.580\text{ V}$, $R_B = 
 
 ### Bài tập tự luyện
 
-**Câu 111.** Thiết kế mạch Schmitt trigger đảo đối xứng dùng op-amp bão hòa ở $\pm V_{sat} = \pm 12\text{ V}$ với điện trở $R_1 = 10\text{ k}\Omega$ nối đất. Để tạo độ rộng dải trễ $\Delta V = 4\text{ V}$ ($V_H = +2\text{ V}$, $V_L = -2\text{ V}$), hệ số phân áp $k$ và giá trị điện trở hồi tiếp dương $R_2$ cần chọn là:
+**Câu 111.** Mạch Schmitt trigger đảo trong hình có $\pm V_{sat} = \pm 12\text{ V}$ và $R_1 = 10\text{ k}\Omega$ nối đất. Để đạt $\Delta V = 4\text{ V}$ với $V_H = +2\text{ V}$ và $V_L = -2\text{ V}$, cần chọn hệ số phân áp $k$ và điện trở hồi tiếp dương $R_2$ bằng bao nhiêu?
+
+![Mạch Schmitt trigger đảo đối xứng và vòng trễ](figures/d12_c111.svg)
 
 A. $k = 0.167;\ R_2 = 1.67\text{ k}\Omega$
 B. $k = 0.333;\ R_2 = 20\text{ k}\Omega$
@@ -1504,6 +1600,8 @@ D. $V_{th} = 1.50\text{ V}$, $t_{life} = 833.33\text{ giờ}$
 
 **Câu 113.** Một hệ điều khiển nhiệt dùng rơ-le cơ khí có tuổi thọ $N_{op} = 1.0\times 10^5$ lần đóng/ngắt và cần vận hành liên tục trong $1$ năm ($t_{year} = 3.15\times 10^7\text{ s}$). Biết nhiệt độ tăng với tốc độ tuyến tính $a = 0.2^\circ\text{C/s}$ khi bật và giảm với tốc độ $b = 0.05^\circ\text{C/s}$ khi tắt. Bề rộng dải trễ tối thiểu $W$ để đảm bảo tuổi thọ rơ-le là:
 
+![Biến thiên nhiệt độ trong một chu kỳ đóng ngắt](figures/d12_c113.svg)
+
 A. $W = 12.6^\circ\text{C}$
 B. $W = 25.2^\circ\text{C}$
 C. $W = 50.4^\circ\text{C}$
@@ -1511,33 +1609,43 @@ D. $W = 157.5^\circ\text{C}$
 
 **Câu 114.** Một lò nhiệt bậc 1 có $T_a = 25^\circ\text{C}$, $T_\infty = 145^\circ\text{C}$, hằng số thời gian $\tau = 200\text{ s}$ được điều khiển nhị phân quanh $r = 100^\circ\text{C}$ với bề rộng dải trễ đặt $W = 10^\circ\text{C}$ ($y_L = 95^\circ\text{C}$, $y_H = 105^\circ\text{C}$). Do có thời gian trễ tác động $t_d = 10\text{ s}$, độ vọt lố nhiệt độ $\Delta T$ và biên độ dao động đỉnh–đỉnh thực tế lần lượt bằng:
 
+![Dao động nhiệt độ khi có trễ tác động](figures/d12_c114.svg)
+
 A. $\Delta T = 2.0^\circ\text{C}$; biên độ đỉnh–đỉnh $= 14.0^\circ\text{C}$
 B. $\Delta T = 2.5^\circ\text{C}$; biên độ đỉnh–đỉnh $= 15.0^\circ\text{C}$
 C. $\Delta T = 4.0^\circ\text{C}$; biên độ đỉnh–đỉnh $= 18.0^\circ\text{C}$
 D. $\Delta T = 2.0^\circ\text{C}$; biên độ đỉnh–đỉnh $= 12.0^\circ\text{C}$
 
-**Câu 115.** Một mạch Schmitt trigger đảo hoạt động với nguồn đơn cực có ngõ ra chuyển đổi giữa $0\text{ V}$ và $V_{out} = 5\text{ V}$, sử dụng điện trở $R_1 = 10\text{ k}\Omega$. Cần thiết kế hai ngưỡng chuyển mạch $V_L = 2.0\text{ V}$ và $V_H = 3.0\text{ V}$. Giá trị $R_2$ và điện áp tham chiếu $V_{ref}$ cần dùng là:
+**Câu 115.** Trong mạch Schmitt trigger đảo nguồn đơn ở hình dưới, ngõ ra chuyển giữa $0\text{ V}$ và $V_{out} = 5\text{ V}$. Với $R_1 = 10\text{ k}\Omega$, chọn $R_2$ và $V_{ref}$ bằng bao nhiêu để đạt $V_L = 2.0\text{ V}$ và $V_H = 3.0\text{ V}$?
+
+![Mạch Schmitt trigger đảo dùng nguồn đơn](figures/d12_c115.svg)
 
 A. $R_2 = 50\text{ k}\Omega;\ V_{ref} = 2.40\text{ V}$
 B. $R_2 = 40\text{ k}\Omega;\ V_{ref} = 2.50\text{ V}$
 C. $R_2 = 40\text{ k}\Omega;\ V_{ref} = 2.00\text{ V}$
 D. $R_2 = 90\text{ k}\Omega;\ V_{ref} = 2.22\text{ V}$
 
-**Câu 116.** Một bộ điều khiển tủ lạnh tác động ngược có vùng trễ giữa $y_L = 3^\circ\text{C}$ và $y_H = 5^\circ\text{C}$: bật máy nén ($u = 1$) khi $y > 5^\circ\text{C}$, tắt máy nén ($u = 0$) khi $y < 3^\circ\text{C}$, giữ nguyên trạng thái khi $3^\circ\text{C} \le y \le 5^\circ\text{C}$. Giả sử trạng thái ban đầu là $u = 0$ và cảm biến ghi được chuỗi nhiệt độ liên tiếp: $4.2,\; 5.3,\; 4.5,\; 3.2,\; 2.8,\; 4.0,\; 5.1^\circ\text{C}$. Chuỗi trạng thái ngõ ra $u$ tương ứng là:
+**Câu 116.** Tủ lạnh trong hình có hai ngưỡng $y_L = 3^\circ\text{C}$ và $y_H = 5^\circ\text{C}$. Máy nén bật ($u = 1$) khi $y > 5^\circ\text{C}$, tắt ($u = 0$) khi $y < 3^\circ\text{C}$ và giữ trạng thái khi $3^\circ\text{C} \le y \le 5^\circ\text{C}$. Ban đầu $u = 0$. Tìm chuỗi $u$ ứng với các mẫu $4.2,\; 5.3,\; 4.5,\; 3.2,\; 2.8,\; 4.0,\; 5.1^\circ\text{C}$.
+
+![Vòng trễ tủ lạnh và bảy mẫu nhiệt độ](figures/d12_c116.svg)
 
 A. `0, 1, 0, 0, 0, 0, 1`
 B. `1, 1, 1, 0, 0, 0, 1`
 C. `0, 1, 1, 1, 0, 0, 1`
 D. `1, 0, 0, 0, 1, 1, 0`
 
-**Câu 117.** Một bồn nước có tiết diện ngang $A = 0.5\text{ m}^2$ được cấp nước bởi máy bơm có lưu lượng riêng $Q_{in} = 0.01\text{ m}^3/\text{s}$ (khi bơm chạy, $u = 1$) và luôn có tải tiêu thụ xả liên tục với lưu lượng $Q_{out} = 0.002\text{ m}^3/\text{s}$ (cả lúc bơm chạy lẫn lúc bơm tắt). Bộ điều khiển bật/tắt có trễ giữ mực nước trong đoạn $[1.2\text{ m},\; 1.6\text{ m}]$. Tính thời gian bơm chạy $t_{on}$, thời gian bơm nghỉ $t_{off}$ và chu kỳ làm việc $T$ của bơm.
+**Câu 117.** Bồn trong hình có tiết diện $A = 0.5\text{ m}^2$ và xả liên tục $Q_{out} = 0.002\text{ m}^3/\text{s}$ kể cả khi bơm tắt. Khi chạy ($u = 1$), bơm cấp $Q_{in} = 0.01\text{ m}^3/\text{s}$. Bộ điều khiển có trễ giữ mực nước trong khoảng $[1.2\text{ m},\; 1.6\text{ m}]$. Tính thời gian chạy $t_{on}$, thời gian nghỉ $t_{off}$ và chu kỳ $T$.
+
+![Bồn nước với hai mức điều khiển bơm](figures/d12_c117.svg)
 
 A. $t_{on} = 25.0\text{ s}$, $t_{off} = 100.0\text{ s}$, $T = 125.0\text{ s}$
 B. $t_{on} = 16.7\text{ s}$, $t_{off} = 100.0\text{ s}$, $T = 116.7\text{ s}$
 C. $t_{on} = 100.0\text{ s}$, $t_{off} = 25.0\text{ s}$, $T = 125.0\text{ s}$
 D. $t_{on} = 20.0\text{ s}$, $t_{off} = 100.0\text{ s}$, $T = 120.0\text{ s}$
 
-**Câu 118.** Một mạch Schmitt trigger đảo có điện áp bão hòa $\pm V_{sat} = \pm 12\text{ V}$, dùng $R_1 = 10\text{ k}\Omega$, $R_2 = 50\text{ k}\Omega$ và cấp thêm điện áp tham chiếu $V_{ref} = 3\text{ V}$ vào đầu tự do của $R_1$. Hai ngưỡng chuyển mạch $V_H$ và $V_L$ của mạch là:
+**Câu 118.** Cho mạch Schmitt trigger đảo như hình với $\pm V_{sat} = \pm 12\text{ V}$, $R_1 = 10\text{ k}\Omega$, $R_2 = 50\text{ k}\Omega$ và $V_{ref} = 3\text{ V}$ đặt vào đầu tự do của $R_1$. Tìm hai ngưỡng chuyển mạch $V_H$ và $V_L$.
+
+![Mạch Schmitt trigger đảo có điện áp tham chiếu](figures/d12_c118.svg)
 
 A. $V_H = 5.00\text{ V};\ V_L = 1.00\text{ V}$
 B. $V_H = 4.50\text{ V};\ V_L = 0.50\text{ V}$
@@ -1551,7 +1659,9 @@ B. $K = 120^\circ\text{C}$, $\tau = 200\text{ s}$, $T_\infty = 145^\circ\text{C}
 C. $K = 120^\circ\text{C}$, $\tau = 200\text{ s}$, $T_\infty = 145^\circ\text{C}$, $t_{\text{warm}} = 133.33\text{ s}$
 D. $K = 120^\circ\text{C}$, $\tau = 200\text{ s}$, $T_\infty = 120^\circ\text{C}$, $t_{\text{warm}} = 369.17\text{ s}$
 
-**Câu 120.** Mạch robot dò line dùng nguồn $V_{cc} = 5\text{ V}$ có các thông số sau: cảm biến hồng ngoại (IR) trả về $V_{\text{white}} = 3.8\text{ V}$ trên nền trắng và $V_{\text{black}} = 0.6\text{ V}$ trên vạch đen; LED phát hồng ngoại có $V_F = 1.4\text{ V}$, $I_F = 20\text{ mA}$; tầng lái động cơ dùng transistor PNP (cực E nối $V_{cc}$) có $I_C = 200\text{ mA}$, $\beta = 50$, $V_{EB} = 0.7\text{ V}$ và điện áp ngõ ra mức thấp của op-amp là $V_{OP} = 0.3\text{ V}$. Bộ giá trị $(V_{th},\; R_{LED},\; R_B)$ đúng là:
+**Câu 120.** Robot dò vạch trong hình dùng $V_{cc} = 5\text{ V}$. LED hồng ngoại có $V_F = 1.4\text{ V}$ và $I_F = 20\text{ mA}$. Cảm biến cho $V_{\text{white}} = 3.8\text{ V}$ trên nền trắng và $V_{\text{black}} = 0.6\text{ V}$ trên vạch đen. Mức thấp của op-amp là $V_{OP} = 0.3\text{ V}$. Tầng PNP có cực E nối $V_{cc}$, $I_C = 200\text{ mA}$, $\beta = 50$ và $V_{EB} = 0.7\text{ V}$. Tìm $(V_{th},\; R_{LED},\; R_B)$.
+
+![Mạch phát hồng ngoại, so sánh và lái động cơ của robot dò vạch](figures/d12_c120.svg)
 
 A. $V_{th} = 2.20\text{ V}$, $R_{LED} = 180\,\Omega$, $R_B = 1000\,\Omega$
 B. $V_{th} = 2.20\text{ V}$, $R_{LED} = 250\,\Omega$, $R_B = 1000\,\Omega$
@@ -1679,6 +1789,7 @@ D. $V_{th} = 2.20\text{ V}$, $R_{LED} = 180\,\Omega$, $R_B = 1075\,\Omega$
 - **Câu 69 (Dạng 7) — Đáp án: C** *(Độ khó: Khó)* — Bước 1: Khai triển mẫu số $(s - 1)(s + 2)(s + 3) = s^3 + 4s^2 + s - 6$. Bước 2: Phương trình đặc trưng vòng kín là $s^3 + 4s^2 + (1 + K_d)s + (K_p - 6) = 0$. Bước 3: Bảng Routh có cột 1 là $[1,\; 4,\; \frac{4(1 + K_d) - (K_p - 6)}{4},\; K_p - 6]$. Bước 4: Điều kiện cột 1 cùng dương là $K_p - 6 > 0 \Leftrightarrow K_p > 6$ và $4(1 + K_d) - (K_p - 6) > 0 \Leftrightarrow 4K_d - K_p > -10$. Kiểm chứng nghiệm: tại $(K_d = 2, K_p = 10)$ các cực đều có phần thực âm; tại $(K_d = 1, K_p = 14)$ nằm đúng trên biên với cặp cực $\pm j\sqrt{2}$ và cực $-4$; tại $(K_d = 2, K_p = 20)$ xuất hiện cực RHP. — **[Nguồn: Lecture 9 – Mục 9.6–9.8 / Slide 43–44, 50]**
 - **Câu 70 (Dạng 7) — Đáp án: A** *(Độ khó: Khó)* — Bước 1: Hàng $s^5$ là $[1, 2, 9]$ và hàng $s^4$ là $[1, 2, 9]$ nên hàng $s^3$ bằng $[0, 0, 0]$. Bước 2: Lập đa thức phụ từ hàng $s^4$: $A(s) = s^4 + 2s^2 + 9$, đạo hàm $A'(s) = 4s^3 + 4s$, thay vào hàng $s^3$ là $[4, 4, 0]$. Bước 3: Tính tiếp thu được hàng $s^2$: $[1, 9, 0]$; hàng $s^1$: $[(1\cdot 4 - 4\cdot 9)/1, 0] = [-32, 0]$; hàng $s^0$: $[9, 0]$. Bước 4: Cột 1 là $[1, 1, 4, 1, -32, 9]$ có **2 lần đổi dấu** nên hệ có đúng **2 cực RHP** và **không ổn định**. Nghiệm của $A(s) = 0$ là $\pm 1 \pm j\sqrt{2}$ (và cực còn lại là $-1$), bác bỏ hiểu nhầm rằng hàng toàn $0$ luôn cho hệ ổn định biên. — **[Nguồn: Lecture 9 – Mục 9.5 / Slide 36–37]**
 - **Câu 71 (Dạng 8) — Đáp án: D** *(Độ khó: Dễ)* — 1. Từ $POT \le 10\%$ ($0.1$): $\zeta \ge \frac{-\ln(0.1)}{\sqrt{\pi^2 + (\ln 0.1)^2}} = \frac{2.3026}{\sqrt{9.8696 + 5.3019}} \approx 0.591 \implies \zeta \ge 0.59$ (góc $|\theta| \le \arccos(0.591) \approx 53.8^\circ$). 2. Từ $t_r \le 0.5\text{ s}$: $\omega_n \ge \frac{1.8}{0.5} = 3.6\text{ rad/s}$. 3. Từ $t_s(2\%) \le 1.0\text{ s}$: $\sigma = \zeta\omega_n \ge \frac{4}{1.0} = 4.0\text{ rad/s}$ (tức $\operatorname{Re}(s) \le -4.0$). — **[Nguồn: Lecture 10 – Mục 3 / Slide 17]**
+  ![Miền giao của ba ràng buộc trên mặt phẳng s](figures/d08_c071_sol.svg)
 - **Câu 72 (Dạng 8) — Đáp án: C** *(Độ khó: Dễ)* — 1. Đa thức đặc trưng mong muốn: $D^*(s) = (s + 4)^2 + 3^2 = s^2 + 8s + 25$. 2. Đa thức đặc trưng thực tế: $D_{cl}(s) = s(s+3) + 5(K_d s + K_p) = s^2 + (3 + 5K_d)s + 5K_p$. 3. So khớp hệ số: - $3 + 5K_d = 8 \implies K_d = 1.0$ - $5K_p = 25 \implies K_p = 5.0$ 4. Zero của bộ điều khiển PD $G_c(s) = K_p + K_d s = 0 \implies z = -\frac{K_p}{K_d} = -\frac{5.0}{1.0} = -5.0$. — **[Nguồn: Lecture 10 – Mục 4 / Slide 28]**
 - **Câu 73 (Dạng 8) — Đáp án: B** *(Độ khó: Dễ)* — 1. Kiểm tra ổn định: Hệ A có $D_{cl,A}(s) = s^2 + 8s + 30$ (mọi hệ số dương, ổn định); Hệ B có $D_{cl,B}(s) = s^2 + 6s + 24$ (ổn định). Do đó áp dụng được công thức sai số xác lập. 2. Hệ A (Loại 0, $G_{pA}(0) = \frac{6}{2\cdot 3} = 1$) dùng PD vẫn còn sai số xác lập khác $0$: $e_{ss,A} = \frac{1}{1 + K_p G_{pA}(0)} = \frac{1}{1 + 4\cdot 1} = 0.2$. 3. Hệ B (Loại 1, có sẵn cực tại gốc tọa độ) đạt $e_{ss,B} = 0$ ngay với bộ điều khiển P/PD. — **[Nguồn: Lecture 10 – Mục 4 / Slide 23, 25]**
 - **Câu 74 (Dạng 8) — Đáp án: D** *(Độ khó: Trung bình)* — 1. Đa thức đặc trưng mong muốn: $D^*(s) = (s + 3)^2 + 4^2 = s^2 + 6s + 25$. 2. Đa thức đặc trưng thực tế: $D_{cl}(s) = s(s+2) + 4(K_p s + K_i) = s^2 + (2 + 4K_p)s + 4K_i$. 3. So khớp hệ số: - $2 + 4K_p = 6 \implies K_p = 1.0$ - $4K_i = 25 \implies K_i = 6.25$ 4. Zero của bộ PI: $K_p s + K_i = 0 \implies z = -\frac{K_i}{K_p} = -6.25$. — **[Nguồn: Lecture 10 – Mục 4 / Slide 21]**
@@ -1690,13 +1801,19 @@ D. $V_{th} = 2.20\text{ V}$, $R_{LED} = 180\,\Omega$, $R_B = 1075\,\Omega$
 - **Câu 80 (Dạng 8) — Đáp án: B** *(Độ khó: Khó)* — Bước 1: Phương trình đặc trưng vòng kín là $s(s^2 + 6s + 8) + 4(K_d s^2 + K_p s + K_i) = s^3 + (6 + 4K_d)s^2 + (8 + 4K_p)s + 4K_i = 0$. Bước 2: Với $p_3 = -4$ ($2\times$): $D^*_1(s) = (s^2 + 4s + 8)(s + 4) = s^3 + 8s^2 + 24s + 32 \Rightarrow (K_p, K_i, K_d) = (4, 8, 0.5)$. Bước 3: Khi dời sang $p_3 = -10$ ($5\times$): $D^*_2(s) = (s^2 + 4s + 8)(s + 10) = s^3 + 14s^2 + 48s + 80 \Rightarrow 6 + 4K_d = 14 \Rightarrow K_d = 2$; $8 + 4K_p = 48 \Rightarrow K_p = 10$; $4K_i = 80 \Rightarrow K_i = 20$. Bước 4: Hàm truyền PID là $G_c(s) = \dfrac{K_d s^2 + K_p s + K_i}{s}$, nên lệnh MATLAB đúng là `Gc = tf([2 10 20], [1 0])`. — **[Nguồn: Lecture 10 – Mục 4, 6 / Slide 34, 41–45]**
 - **Câu 81 (Dạng 9) — Đáp án: B** *(Độ khó: Dễ)* — Rút các tần số gãy ra ngoài từng nhân tử: $G(s) = \frac{20\cdot 3\,(1 + s/3)}{s\cdot 6\,(1 + s/6)\cdot 10\,(1 + s/10)} = \frac{60}{60}\cdot\frac{1 + s/3}{s(1 + s/6)(1 + s/10)} = \frac{1(1 + s/3)}{s(1 + s/6)(1 + s/10)}$. Do đó $K = 1$, và mức biên độ tại $\omega = 1\text{ rad/s}$ trên đường tiệm cận ban đầu là $20\log_{10}(1) = 0\text{ dB}$. — **[Nguồn: Lecture 11 – Mục 11.3 / Slide 16]**
 - **Câu 82 (Dạng 9) — Đáp án: C** *(Độ khó: Dễ)* — Các tần số gãy gồm: zero kép tại $\omega_z = 1$, cực đơn tại $\omega_p = 5$, và cặp cực phức có $\omega_n = \sqrt{100} = 10\text{ rad/s}$. Tại $\omega = 20\text{ rad/s}$, mọi nhân tử đều đã đi qua tần số gãy. Cộng dồn độ dốc: - Khâu $1/s$: $-20\text{ dB/dec}$ - Zero kép $(1 + s)^2$: $+40\text{ dB/dec}$ - Cực đơn $1/(1 + s/5)$: $-20\text{ dB/dec}$ - Cặp cực phức $1/(1 + 0.08s + s^2/100)$: $-40\text{ dB/dec}$. Tổng độ dốc: $-20 + 40 - 20 - 40 = -40\text{ dB/dec}$. — **[Nguồn: Lecture 11 – Mục 11.3 / Slide 26]**
+  ![Biên độ Bode và độ dốc từng đoạn](figures/d09_c082_sol.svg)
 - **Câu 83 (Dạng 9) — Đáp án: D** *(Độ khó: Dễ)* — Thay $s = j\omega = j4$ vào $G(s)$: $G(j4) = \frac{10}{4 + j4}$. - Biên độ: $|G(j4)| = \frac{10}{\sqrt{4^2 + 4^2}} = \frac{10}{4\sqrt{2}} = \frac{5}{2\sqrt{2}} \approx 1.768$. - Pha: $\angle G(j4) = -\arctan(4/4) = -45^\circ$. Do ngõ vào có biên độ $X = 2$, đáp ứng xác lập là: $y_{ss}(t) = 2\cdot\frac{5}{2\sqrt{2}}\sin(4t - 45^\circ) = \frac{5}{\sqrt{2}}\sin(4t - 45^\circ) \approx 3.54\sin(4t - 45^\circ)$. — **[Nguồn: Lecture 11 – Mục 11.2 / Slide 12]**
 - **Câu 84 (Dạng 9) — Đáp án: A** *(Độ khó: Dễ)* — Bước 1: Độ lợi DC là $\lvert G(0)\rvert = 20/5 = 4$, đổi sang decibel thu được $20\log_{10}(4) \approx 12.04\text{ dB}$ (tránh lấy nhầm tử số $20$). Bước 2: Giải mức $-3\text{ dB}$: $\dfrac{20}{\sqrt{\omega_{BW}^2 + 25}} = \dfrac{4}{\sqrt{2}} \Rightarrow \omega_{BW} = 5\text{ rad/s}$. Bước 3: Góc pha tại tần số góc $\omega_{BW} = 5$ là $\angle G(j5) = -\arctan(5/5) = -45^\circ$. — **[Nguồn: Lecture 11 – Mục 11.4 / Slide 44]**
+  ![Biên độ và pha tại tần số cắt](figures/d09_c084_sol.svg)
 - **Câu 85 (Dạng 9) — Đáp án: A** *(Độ khó: Trung bình)* — 1. Khâu tích phân $1/s$ đóng góp pha hằng $-90^\circ$. 2. Khâu cực đơn $\frac{1}{1 + s/10}$ có $\omega_p = 10\text{ rad/s}$, nên đường dốc pha tiệm cận có độ dốc $-45^\circ/\text{dec}$ trên đoạn $[\omega_p/10,\; 10\omega_p] = [1,\; 100]\text{ rad/s}$. 3. Nội suy tuyến tính tại $\omega = \sqrt{10}$: $\varphi_p(\sqrt{10}) = 0^\circ + (-45^\circ)\cdot\log_{10}\!\left(\frac{\sqrt{10}}{1}\right) = -45^\circ \cdot 0.5 = -22.5^\circ$. 4. Pha tiệm cận tổng cộng: $-90^\circ + (-22.5^\circ) = -112.5^\circ$. (Giá trị pha chính xác là $-107.55^\circ$.) — **[Nguồn: Lecture 11 – Mục 11.3 / Slide 36]**
+  ![Đường pha tiệm cận và pha chính xác](figures/d09_c085_sol.svg)
 - **Câu 86 (Dạng 9) — Đáp án: A** *(Độ khó: Trung bình)* — 1. Đồng nhất mẫu với $s^2 + 2\zeta\omega_n s + \omega_n^2$: $\omega_n = 10\text{ rad/s}$, $2\zeta\omega_n = 8 \implies \zeta = 0.4$. 2. Kiểm tra điều kiện tồn tại cộng hưởng: $\zeta = 0.4 < 1/\sqrt{2} \approx 0.707$ (thỏa). 3. Tần số cộng hưởng: $\omega_r = \omega_n\sqrt{1 - 2\zeta^2} = 10\sqrt{1 - 0.32} = 10\sqrt{0.68} \approx 8.25\text{ rad/s}$. 4. Đỉnh cộng hưởng: $M_r = \frac{1}{2\zeta\sqrt{1 - \zeta^2}} = \frac{1}{0.8\sqrt{0.84}} \approx 1.364$, tương ứng $20\log_{10}(1.364) \approx 2.70\text{ dB}$. — **[Nguồn: Lecture 11 – Mục 11.4 / Slide 43]**
+  ![Đáp ứng biên độ và đỉnh cộng hưởng](figures/d09_c086_sol.svg)
 - **Câu 87 (Dạng 9) — Đáp án: D** *(Độ khó: Trung bình)* — Trong hàm `margin(sys)` của MATLAB: - `Gm` trả về giá trị **tuyến tính**, nên $\text{GM}_{\text{dB}} = 20\log_{10}(4.0) \approx 12.04\text{ dB}$ (không phải $4.0\text{ dB}$). - `Wcg` là tần số cắt pha $\omega_{pc} = 6.2\text{ rad/s}$ (nơi pha đạt $-180^\circ$). - `Wcp` là tần số cắt biên $\omega_{gc} = 2.8\text{ rad/s}$ (nơi biên độ đạt $0\text{ dB}$). - `Pm` tính theo độ: $\text{PM} = 180^\circ + \angle G(j\omega_{gc}) = 38.5^\circ \implies \angle G(j2.8) = 38.5^\circ - 180^\circ = -141.5^\circ$. — **[Nguồn: Lecture 11 – Mục 11.6 / Slide 55–56]**
 - **Câu 88 (Dạng 9) — Đáp án: D** *(Độ khó: Trung bình)* — Bước 1: Hệ đã ở dạng chuẩn Bode với $K = 100$ ($40\text{ dB}$) và một cực tại gốc nên đường tiệm cận ban đầu qua $(1,\; 40\text{ dB})$ với độ dốc $-20\text{ dB/dec}$. Bước 2: Trên đoạn $[1, 2]$, $M(2) = 40 - 20\log_{10}(2) \approx 33.98\text{ dB}$. Bước 3: Sau cực $\omega_{p1} = 2$, độ dốc đổi thành $-40\text{ dB/dec}$, nên $M(5) = 33.98 - 40\log_{10}(5/2) \approx 18.06 \approx 18.1\text{ dB}$. Bước 4: Sau zero $\omega_z = 5$, độ dốc đổi thành $-20\text{ dB/dec}$, nên $M(20) = 18.06 - 20\log_{10}(20/5) \approx 6.02 \approx 6.0\text{ dB}$. — **[Nguồn: Lecture 11 – Mục 11.3 / Slide 25–31]**
+  ![Biên độ Bode tại các tần số đặc trưng](figures/d09_c088_sol.svg)
 - **Câu 89 (Dạng 9) — Đáp án: C** *(Độ khó: Khó)* — Bước 1: Góc pha $\angle G(j\omega) = -90^\circ - 2\arctan(\omega/4) = -180^\circ \Rightarrow \arctan(\omega_{pc}/4) = 45^\circ \Rightarrow \omega_{pc} = 4\text{ rad/s}$. Bước 2: Biên độ tại $\omega_{pc}$ là $\lvert G(j4)\rvert = \dfrac{K}{4\cdot (\sqrt{2})^2} = \dfrac{K}{8}$. Ở biên ổn định ($\text{GM} = 0\text{ dB} \Leftrightarrow \lvert G(j4)\rvert = 1$) suy ra $K_{\max} = 8.00$. Bước 3: Để đạt $\text{GM} = 6\text{ dB}$ (tương ứng hệ số biên độ tuyến tính `Gm` $= 10^{6/20} \approx 1.9953$), chọn $K = K_{\max}/10^{6/20} = 8/1.9953 \approx 4.01$ (lưu ý hàm MATLAB `margin(sys)` trả về `Gm` tuyến tính nên cần tính `20*log10(Gm)`). — **[Nguồn: Lecture 11 – Mục 11.5 / Slide 48–50]**
+  ![Đồ thị Bode với hai giá trị độ lợi](figures/d09_c089_sol.svg)
 - **Câu 90 (Dạng 9) — Đáp án: A** *(Độ khó: Khó)* — Bước 1: Tại $\omega = 4\text{ rad/s}$, $G(j4) = \dfrac{-5(1 + j2)}{1 + j0.2}$. Biên độ chính xác là $\lvert G(j4)\rvert = 5\sqrt{\dfrac{1 + 4}{1 + 0.04}} = 5\sqrt{\dfrac{5}{1.04}} \approx 10.9632$, tức $20\log_{10}(10.9632) \approx 20.80\text{ dB}$. Bước 2: Góc pha phần phân thức là $\arctan(2) - \arctan(0.2) \approx 63.43^\circ - 11.31^\circ = +52.13^\circ$ (cũng chính là pha khi $K = +5$). Bước 3: Vì $K = -5 < 0$ đóng góp hằng số $\pm 180^\circ$, góc pha chính xác là $-180^\circ + 52.13^\circ = -127.87^\circ$ (trong khi đường pha tiệm cận ở đoạn $[2, 20]$ là $-135^\circ$ thay vì $+45^\circ$), còn biên độ chỉ phụ thuộc $\lvert K\rvert$ nên giữ nguyên so với $K = +5$. — **[Nguồn: Lecture 11 – Mục 11.2–11.3 / Slide 12, 32, 36]**
 - **Câu 91 (Dạng 10) — Đáp án: A** *(Độ khó: Dễ)* — Áp dụng công thức quy đổi vòng dòng $4\text{–}20\text{ mA}$: $I = 4 + 16\frac{x}{x_{FS}} = 4 + 16\times\frac{6.25}{10} = 14.0\text{ mA}$. Điện áp rơi trên điện trở $R = 250\,\Omega$: $V = I \cdot R = (14.0 \times 10^{-3}) \times 250 = 3.500\text{ V}$ — **[Nguồn: Lecture 12 – Mục 12.1 / Slide 13]**
 - **Câu 92 (Dạng 10) — Đáp án: C** *(Độ khó: Dễ)* — Số xung trên một vòng sau giải mã $\times 4$ là $N = 4 \cdot \text{PPR} = 2000$ xung/vòng. Độ phân giải góc: $\Delta\theta = \frac{360^\circ}{4 \cdot \text{PPR}} = \frac{360^\circ}{2000} = 0.18^\circ$. Vận tốc góc của trục: $\omega = \frac{2\pi\Delta N}{4 \cdot \text{PPR} \cdot T} = \frac{2\pi \times 250}{2000 \times 0.05} = 5\pi \approx 15.71\text{ rad/s}$ — **[Nguồn: Lecture 12 – Mục 12.2 / Slide 19]**

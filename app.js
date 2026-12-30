@@ -108,7 +108,22 @@
       : `<code>${escapeHtml(expr)}</code>`;
   }
 
-  function renderRichText(input) {
+  function figureSrc(src) {
+    const match = /^(?:\.?\/)?(figures\/(?:[a-z0-9_-]+\/)*[a-z0-9_-]+\.svg)$/.exec(src);
+    return match ? `./${match[1]}` : "";
+  }
+
+  function renderFigure(alt, src) {
+    const path = figureSrc(src);
+    const label = escapeHtml(alt.trim());
+    if (!path || !label) return label;
+    return `<figure class="q-figure">` +
+      `<button type="button" class="q-figure-btn" data-zoom-src="${path}" data-zoom-alt="${label}" aria-label="Phóng to hình: ${label}">` +
+      `<img src="${path}" alt="${label}" loading="lazy" decoding="async"></button>` +
+      `<figcaption>${label}</figcaption></figure>`;
+  }
+
+  function renderRichText(input, lineBreaks = false) {
     if (!input) return "";
     const tokens = [];
     const stash = (html) => {
@@ -123,12 +138,16 @@
     s = s.replace(/\$\$([\s\S]+?)\$\$/g, (_, expr) => stash(renderMath(expr, true)));
     // 3. Inline math $...$
     s = s.replace(/(?<!\\)\$([^$\n]+?)(?<!\\)\$/g, (_, expr) => stash(renderMath(expr, false)));
-    // 4. Escape remaining HTML
+    // 4. Only allow local diagrams outside code and math.
+    s = s.replace(/!\[([^\]\n]+)\]\(([^)\n]+)\)/g, (_, alt, src) => stash(renderFigure(alt, src)));
+    // 5. Escape remaining HTML
     s = escapeHtml(s);
-    // 5. Bold / italic
+    // 6. Bold / italic
     s = s.replace(/\*\*([^*]+?)\*\*/g, "<strong>$1</strong>");
     s = s.replace(/(?<!\*)\*([^*\n]+?)\*(?!\*)/g, "<em>$1</em>");
-    // 6. Restore tokens
+    // Convert prose line breaks before restoring KaTeX, whose SVG paths can span lines.
+    if (lineBreaks) s = s.replace(/\n/g, "<br>");
+    // 7. Restore tokens
     s = s.replace(/\u0000T(\d+)\u0000/g, (_, i) => tokens[Number(i)]);
     return s;
   }
@@ -143,10 +162,44 @@
         if (trimmed.startsWith("$$") && trimmed.endsWith("$$")) {
           return renderRichText(trimmed);
         }
-        return `<p>${renderRichText(trimmed).replace(/\n/g, "<br>")}</p>`;
+        const html = renderRichText(trimmed, true);
+        // Figures are block elements, including when embedded in a line of text.
+        return html.includes("<figure ") ? html : `<p>${html}</p>`;
       })
       .join("");
   }
+
+  // A native modal keeps keyboard focus inside the viewer and handles Escape.
+  const lightbox = document.createElement("dialog");
+  lightbox.className = "figure-lightbox";
+  lightbox.setAttribute("aria-label", "Hình phóng to");
+  lightbox.innerHTML = `<div class="figure-lightbox-panel">
+    <button type="button" class="figure-lightbox-close" aria-label="Đóng hình" autofocus>×</button>
+    <img alt="">
+  </div>`;
+  document.body.append(lightbox);
+  const zoomImage = lightbox.querySelector("img");
+  let zoomOpener = null;
+  mainEl.addEventListener("click", (event) => {
+    const button = event.target.closest(".q-figure-btn");
+    if (!button || lightbox.open) return;
+    const src = figureSrc(button.dataset.zoomSrc);
+    if (!src) return;
+    zoomOpener = button;
+    zoomImage.alt = button.dataset.zoomAlt;
+    zoomImage.src = src;
+    lightbox.showModal();
+  });
+  lightbox.querySelector("button").addEventListener("click", () => lightbox.close());
+  lightbox.addEventListener("click", (event) => {
+    if (event.target === lightbox) lightbox.close();
+  });
+  lightbox.addEventListener("close", () => {
+    if (lightbox.open) return;
+    zoomImage.removeAttribute("src");
+    if (zoomOpener?.isConnected) zoomOpener.focus({ preventScroll: true });
+    zoomOpener = null;
+  });
 
   function normVN(str) {
     return String(str || "")
@@ -769,7 +822,7 @@
                 <div class="explanation-head">
                   <span>${picked === q.answer ? "Chính xác!" : `Chưa đúng — Đáp án đúng là ${q.answer}`}</span>
                 </div>
-                <div>${renderRichText(q.explanation)}</div>
+                <div>${renderParagraphs(q.explanation)}</div>
                 <span class="source-tag">Nguồn: ${escapeHtml(q.source)}</span>
               </div>` : ""}
               <div class="q-nav-footer">
@@ -981,6 +1034,7 @@
   }
 
   function submitExam(auto = false) {
+    if (lightbox.open) lightbox.close();
     stopExamTimer();
     const qs = ui.exam.questions;
     let correct = 0;
@@ -1252,7 +1306,7 @@
             <div class="q-stem">${renderParagraphs(q.question)}</div>
             <div class="explanation-box ${ok ? "is-correct" : "is-wrong"}">
               <div><strong>Đáp án ${q.answer}:</strong> ${renderRichText(q.options[q.answer])}</div>
-              <div style="margin-top:6px">${renderRichText(q.explanation)}</div>
+              <div style="margin-top:6px">${renderParagraphs(q.explanation)}</div>
               <span class="source-tag">Nguồn: ${escapeHtml(q.source)}</span>
             </div>
           </div>`;
@@ -1512,6 +1566,7 @@
   }
 
   function navigate(view) {
+    if (lightbox.open) lightbox.close();
     const target = VIEW_TITLES[view] ? view : "overview";
     if (currentView !== target && window.location.hash !== `#${target}`) {
       window.location.hash = target;
@@ -1534,6 +1589,7 @@
 
   // ---------- Keyboard Shortcuts ----------
   document.addEventListener("keydown", (e) => {
+    if (lightbox.open) return;
     const tag = (e.target && e.target.tagName) || "";
     if (["INPUT", "TEXTAREA", "SELECT"].includes(tag)) return;
     if (!document.getElementById("modal-overlay").hidden) return;

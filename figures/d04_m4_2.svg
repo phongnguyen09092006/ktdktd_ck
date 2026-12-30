@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="446" viewBox="0 0 660 446" role="img">
+  <title>Mẫu 4.2 — Chu trình băng tải và cơ cấu đẩy</title>
+  <rect width="100%" height="100%" fill="#FFFFFF" />
+  <defs><marker id="arrow0" markerWidth="10" markerHeight="10" refX="10" refY="5" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 10 10"><path d="M0 0 L10 5 L0 10 Z" fill="#0F172A" /></marker></defs>
+  <rect stroke-width="1.8" x="200" y="50" width="82" height="44" rx="0" fill="#F8FAFC" stroke="#1E3A5F" />
+  <rect stroke-width="1.4" x="205" y="55" width="72" height="34" rx="0" fill="#F8FAFC" stroke="#1E3A5F" />
+  <text font-family="'Consolas', monospace" font-size="19" font-weight="700" text-anchor="middle" x="241" y="78.27" fill="#1E3A5F">S0</text>
+  <text font-family="'Consolas', monospace" font-size="17" font-weight="400" text-anchor="start" x="308" y="77.61" fill="#64748B">Idle</text>
+  <path stroke-width="3.4" stroke-linejoin="round" d="M226 118 L256 118" stroke="#0F172A" fill="none" />
+  <text font-family="'Consolas', monospace" font-size="17" font-weight="400" text-anchor="start" x="269" y="123.61" fill="#1E3A5F">T1: Part_sensor</text>
+  <path stroke-width="1.8" stroke-linejoin="round" d="M241 94 L241 142" stroke="#0F172A" fill="none" />
+  <rect stroke-width="1.8" x="200" y="142" width="82" height="44" rx="0" fill="#F8FAFC" stroke="#1E3A5F" />
+  <text font-family="'Consolas', monospace" font-size="19" font-weight="700" text-anchor="middle" x="241" y="170.27" fill="#1E3A5F">S1</text>
+  <path stroke-width="1.8" stroke-linejoin="round" d="M282 164 L308 164" stroke="#0F172A" fill="none" />
+  <rect stroke-width="1.8" x="308" y="145" width="194" height="38" rx="0" fill="#FFFFFF" stroke="#1E3A5F" />
+  <text font-family="'Consolas', monospace" font-size="17" font-weight="400" text-anchor="middle" x="405" y="169.61" fill="#0F172A">Convey</text>
+  <path stroke-width="3.4" stroke-linejoin="round" d="M226 210 L256 210" stroke="#0F172A" fill="none" />
+  <text font-family="'Consolas', monospace" font-size="17" font-weight="400" text-anchor="start" x="269" y="215.61" fill="#1E3A5F">T2: At_pusher</text>
+  <path stroke-width="1.8" stroke-linejoin="round" d="M241 186 L241 234" stroke="#0F172A" fill="none" />
+  <rect stroke-width="1.8" x="200" y="234" width="82" height="44" rx="0" fill="#F8FAFC" stroke="#1E3A5F" />
+  <text font-family="'Consolas', monospace" font-size="19" font-weight="700" text-anchor="middle" x="241" y="262.27" fill="#1E3A5F">S2</text>
+  <path stroke-width="1.8" stroke-linejoin="round" d="M282 256 L308 256" stroke="#0F172A" fill="none" />
+  <rect stroke-width="1.8" x="308" y="237" width="194" height="38" rx="0" fill="#FFFFFF" stroke="#1E3A5F" />
+  <text font-family="'Consolas', monospace" font-size="17" font-weight="400" text-anchor="middle" x="405" y="261.61" fill="#0F172A">Push</text>
+  <path stroke-width="3.4" stroke-linejoin="round" d="M226 302 L256 302" stroke="#0F172A" fill="none" />
+  <text font-family="'Consolas', monospace" font-size="17" font-weight="400" text-anchor="start" x="269" y="307.61" fill="#1E3A5F">T3: Limit_ext</text>
+  <path stroke-width="1.8" stroke-linejoin="round" d="M241 278 L241 326" stroke="#0F172A" fill="none" />
+  <rect stroke-width="1.8" x="200" y="326" width="82" height="44" rx="0" fill="#F8FAFC" stroke="#1E3A5F" />
+  <text font-family="'Consolas', monospace" font-size="19" font-weight="700" text-anchor="middle" x="241" y="354.27" fill="#1E3A5F">S3</text>
+  <path stroke-width="1.8" stroke-linejoin="round" d="M282 348 L308 348" stroke="#0F172A" fill="none" />
+  <rect stroke-width="1.8" x="308" y="329" width="194" height="38" rx="0" fill="#FFFFFF" stroke="#1E3A5F" />
+  <text font-family="'Consolas', monospace" font-size="17" font-weight="400" text-anchor="middle" x="405" y="353.61" fill="#0F172A">Retract</text>
+  <path stroke-width="3.4" stroke-linejoin="round" d="M226 394 L256 394" stroke="#0F172A" fill="none" />
+  <text font-family="'Consolas', monospace" font-size="17" font-weight="400" text-anchor="start" x="269" y="399.61" fill="#1E3A5F">T4: Limit_ret</text>
+  <path stroke-width="1.8" stroke-linejoin="round" d="M241 370 L241 420 L133 420 L133 26 L241 26" stroke="#0F172A" fill="none" />
+  <path stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow0)" d="M241 26 L241 50" stroke="#0F172A" fill="none" />
+</svg>

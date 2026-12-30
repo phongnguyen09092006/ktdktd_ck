@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="378" viewBox="0 0 760 378" role="img">
+  <title>Mẫu 3.2 — Đường cong phản ứng và tiếp tuyến tại điểm uốn</title>
+  <rect width="100%" height="100%" fill="#FFFFFF" />
+  <defs><marker id="arrow0" markerWidth="10" markerHeight="10" refX="10" refY="5" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 10 10"><path d="M0 0 L10 5 L0 10 Z" fill="#1E3A5F" /></marker></defs>
+  <path stroke-width="1" stroke-linejoin="round" d="M69 60 L69 273" stroke="#64748B" fill="none" stroke-opacity="0.24" />
+  <path stroke-width="1.4" stroke-linejoin="round" d="M69 273 L69 278" stroke="#64748B" fill="none" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="400" text-anchor="middle" x="69" y="295.95" fill="#1E3A5F">0</text>
+  <path stroke-width="1" stroke-linejoin="round" d="M129.844 60 L129.844 273" stroke="#64748B" fill="none" stroke-opacity="0.24" />
+  <path stroke-width="1.4" stroke-linejoin="round" d="M129.844 273 L129.844 278" stroke="#64748B" fill="none" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="400" text-anchor="middle" x="129.844" y="295.95" fill="#1E3A5F">1.5</text>
+  <path stroke-width="1" stroke-linejoin="round" d="M231.25 60 L231.25 273" stroke="#64748B" fill="none" stroke-opacity="0.24" />
+  <path stroke-width="1.4" stroke-linejoin="round" d="M231.25 273 L231.25 278" stroke="#64748B" fill="none" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="400" text-anchor="middle" x="231.25" y="295.95" fill="#1E3A5F">4</text>
+  <path stroke-width="1" stroke-linejoin="round" d="M312.375 60 L312.375 273" stroke="#64748B" fill="none" stroke-opacity="0.24" />
+  <path stroke-width="1.4" stroke-linejoin="round" d="M312.375 273 L312.375 278" stroke="#64748B" fill="none" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="400" text-anchor="middle" x="312.375" y="295.95" fill="#1E3A5F">6</text>
+  <path stroke-width="1" stroke-linejoin="round" d="M393.5 60 L393.5 273" stroke="#64748B" fill="none" stroke-opacity="0.24" />
+  <path stroke-width="1.4" stroke-linejoin="round" d="M393.5 273 L393.5 278" stroke="#64748B" fill="none" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="400" text-anchor="middle" x="393.5" y="295.95" fill="#1E3A5F">8</text>
+  <path stroke-width="1" stroke-linejoin="round" d="M454.344 60 L454.344 273" stroke="#64748B" fill="none" stroke-opacity="0.24" />
+  <path stroke-width="1.4" stroke-linejoin="round" d="M454.344 273 L454.344 278" stroke="#64748B" fill="none" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="400" text-anchor="middle" x="454.344" y="295.95" fill="#1E3A5F">9.5</text>
+  <path stroke-width="1" stroke-linejoin="round" d="M555.75 60 L555.75 273" stroke="#64748B" fill="none" stroke-opacity="0.24" />
+  <path stroke-width="1.4" stroke-linejoin="round" d="M555.75 273 L555.75 278" stroke="#64748B" fill="none" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="400" text-anchor="middle" x="555.75" y="295.95" fill="#1E3A5F">12</text>
+  <path stroke-width="1" stroke-linejoin="round" d="M636.875 60 L636.875 273" stroke="#64748B" fill="none" stroke-opacity="0.24" />
+  <path stroke-width="1.4" stroke-linejoin="round" d="M636.875 273 L636.875 278" stroke="#64748B" fill="none" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="400" text-anchor="middle" x="636.875" y="295.95" fill="#1E3A5F">14</text>
+  <path stroke-width="1" stroke-linejoin="round" d="M718 60 L718 273" stroke="#64748B" fill="none" stroke-opacity="0.24" />
+  <path stroke-width="1.4" stroke-linejoin="round" d="M718 273 L718 278" stroke="#64748B" fill="none" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="400" text-anchor="middle" x="718" y="295.95" fill="#1E3A5F">16</text>
+  <path stroke-width="1" stroke-linejoin="round" d="M69 273 L718 273" stroke="#64748B" fill="none" stroke-opacity="0.24" />
+  <path stroke-width="1.4" stroke-linejoin="round" d="M64 273 L69 273" stroke="#64748B" fill="none" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="400" text-anchor="end" x="58" y="277.95" fill="#1E3A5F">0</text>
+  <path stroke-width="1" stroke-linejoin="round" d="M69 228.625 L718 228.625" stroke="#64748B" fill="none" stroke-opacity="0.24" />
+  <path stroke-width="1.4" stroke-linejoin="round" d="M64 228.625 L69 228.625" stroke="#64748B" fill="none" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="400" text-anchor="end" x="58" y="233.575" fill="#1E3A5F">1</text>
+  <path stroke-width="1" stroke-linejoin="round" d="M69 184.25 L718 184.25" stroke="#64748B" fill="none" stroke-opacity="0.24" />
+  <path stroke-width="1.4" stroke-linejoin="round" d="M64 184.25 L69 184.25" stroke="#64748B" fill="none" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="400" text-anchor="end" x="58" y="189.2" fill="#1E3A5F">2</text>
+  <path stroke-width="1" stroke-linejoin="round" d="M69 139.875 L718 139.875" stroke="#64748B" fill="none" stroke-opacity="0.24" />
+  <path stroke-width="1.4" stroke-linejoin="round" d="M64 139.875 L69 139.875" stroke="#64748B" fill="none" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="400" text-anchor="end" x="58" y="144.825" fill="#1E3A5F">3</text>
+  <path stroke-width="1" stroke-linejoin="round" d="M69 95.5 L718 95.5" stroke="#64748B" fill="none" stroke-opacity="0.24" />
+  <path stroke-width="1.4" stroke-linejoin="round" d="M64 95.5 L69 95.5" stroke="#64748B" fill="none" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="400" text-anchor="end" x="58" y="100.45" fill="#1E3A5F">4</text>
+  <path stroke-width="1.8" stroke-linejoin="round" d="M69 60 L69 273 L718 273" stroke="#1E3A5F" fill="none" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="17" font-weight="700" text-anchor="start" x="69" y="40.61" fill="#1E3A5F">y(t)</text>
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="16" font-weight="400" text-anchor="end" x="718" y="322.28" fill="#1E3A5F">t (s)</text>
+  <path stroke-width="2.8" stroke-linejoin="round" d="M143 35 L177 35" stroke="#2563EB" fill="none" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="16" font-weight="400" text-anchor="start" x="186" y="40.28" fill="#1E3A5F">y(t) khi Δu = 1</text>
+  <path stroke-width="2.8" stroke-linejoin="round" d="M331 35 L365 35" stroke="#0F172A" fill="none" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="16" font-weight="400" text-anchor="start" x="374" y="40.28" fill="#1E3A5F">Tiếp tuyến</text>
+  <path stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="7 4" d="M546 35 L580 35" stroke="#64748B" fill="none" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="16" font-weight="400" text-anchor="start" x="589" y="40.28" fill="#1E3A5F">y<tspan dy="4" font-size="13">ss</tspan><tspan dy="-4"> = 4.0</tspan></text>
+  <path stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="7 4" d="M69 95.5 L718 95.5" stroke="#64748B" fill="none" />
+  <path stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="7 4" d="M454.344 273 L454.344 95.5" stroke="#64748B" fill="none" />
+  <path stroke-width="2.8" stroke-linejoin="round" d="M69 273 L71.0281 273 L73.0563 273 L75.0844 273 L77.1125 273 L79.1406 273 L81.1688 273 L83.1969 273 L85.225 273 L87.2531 273 L89.2812 273 L91.3094 273 L93.3375 273 L95.3656 273 L96.2131 273 L97.3937 272.991 L99.4219 272.937 L101.45 272.834 L103.478 272.684 L105.506 272.489 L107.534 272.251 L109.562 271.97 L111.591 271.648 L113.619 271.287 L115.647 270.888 L117.675 270.453 L119.703 269.983 L121.731 269.479 L123.759 268.942 L125.787 268.374 L127.816 267.776 L129.844 267.149 L131.872 266.495 L133.9 265.813 L135.928 265.107 L137.956 264.375 L139.984 263.62 L142.012 262.843 L144.041 262.044 L146.069 261.224 L148.097 260.385 L150.125 259.527 L152.153 258.652 L154.181 257.759 L156.209 256.85 L158.238 255.925 L160.266 254.986 L162.294 254.033 L164.322 253.067 L166.35 252.089 L168.378 251.098 L170.406 250.097 L172.434 249.085 L174.463 248.063 L176.491 247.033 L178.519 245.993 L180.547 244.946 L182.575 243.891 L184.603 242.83 L186.631 241.762 L188.659 240.688 L190.688 239.609 L192.716 238.525 L194.744 237.437 L196.772 236.344 L198.8 235.249 L200.828 234.15 L202.856 233.049 L204.884 231.945 L206.912 230.839 L208.941 229.732 L210.969 228.624 L212.997 227.516 L215.025 226.406 L215.59 226.097 L217.053 225.297 L219.081 224.188 L221.109 223.079 L223.137 221.971 L225.166 220.865 L227.194 219.76 L229.222 218.656 L231.25 217.554 L233.278 216.455 L235.306 215.358 L237.334 214.263 L239.363 213.172 L241.391 212.083 L243.419 210.998 L245.447 209.916 L247.475 208.838 L249.503 207.764 L251.531 206.694 L253.559 205.628 L255.587 204.566 L257.616 203.509 L259.644 202.456 L261.672 201.409 L263.7 200.366 L265.728 199.328 L267.756 198.296 L269.784 197.269 L271.812 196.247 L273.841 195.231 L275.869 194.22 L277.897 193.216 L279.925 192.217 L281.953 191.224 L283.981 190.237 L286.009 189.256 L288.038 188.281 L290.066 187.313 L292.094 186.351 L294.122 185.395 L296.15 184.445 L298.178 183.502 L300.206 182.566 L302.234 181.636 L304.262 180.713 L306.291 179.796 L308.319 178.887 L310.347 177.983 L312.375 177.087 L314.403 176.198 L316.431 175.315 L318.459 174.439 L320.488 173.57 L322.516 172.708 L324.544 171.852 L326.572 171.004 L328.6 170.163 L330.628 169.328 L332.656 168.5 L334.684 167.68 L336.712 166.866 L338.741 166.059 L340.769 165.259 L342.797 164.466 L344.825 163.68 L346.853 162.901 L348.881 162.129 L350.909 161.364 L352.938 160.605 L354.966 159.854 L356.994 159.109 L359.022 158.371 L361.05 157.64 L363.078 156.916 L365.106 156.198 L367.134 155.487 L369.163 154.783 L371.191 154.086 L373.219 153.395 L375.247 152.711 L377.275 152.034 L379.303 151.363 L381.331 150.699 L383.359 150.041 L385.387 149.39 L387.416 148.745 L389.444 148.106 L391.472 147.474 L393.5 146.849 L395.528 146.23 L397.556 145.617 L399.584 145.01 L401.612 144.409 L403.641 143.815 L405.669 143.227 L407.697 142.645 L409.725 142.069 L411.753 141.499 L413.781 140.935 L415.809 140.377 L417.837 139.825 L419.866 139.278 L421.894 138.738 L423.922 138.203 L425.95 137.674 L427.978 137.151 L430.006 136.634 L432.034 136.122 L434.062 135.615 L436.091 135.114 L438.119 134.619 L440.147 134.129 L442.175 133.645 L444.203 133.166 L446.231 132.692 L448.259 132.223 L450.288 131.76 L452.316 131.302 L454.344 130.849 L456.372 130.401 L458.4 129.958 L460.428 129.52 L462.456 129.088 L464.484 128.66 L466.513 128.237 L468.541 127.818 L470.569 127.405 L472.597 126.996 L474.625 126.593 L476.653 126.193 L478.681 125.799 L480.709 125.409 L482.737 125.023 L484.766 124.642 L486.794 124.266 L488.822 123.894 L490.85 123.526 L492.878 123.162 L494.906 122.803 L496.934 122.449 L498.962 122.098 L500.991 121.751 L503.019 121.409 L505.047 121.071 L507.075 120.737 L509.103 120.406 L511.131 120.08 L513.159 119.758 L515.188 119.439 L517.216 119.125 L519.244 118.814 L521.272 118.507 L523.3 118.203 L525.328 117.904 L527.356 117.608 L529.384 117.316 L531.413 117.027 L533.441 116.742 L535.469 116.46 L537.497 116.182 L539.525 115.907 L541.553 115.635 L543.581 115.367 L545.609 115.102 L547.638 114.841 L549.666 114.583 L551.694 114.328 L553.722 114.076 L555.75 113.827 L557.778 113.581 L559.806 113.339 L561.834 113.099 L563.862 112.863 L565.891 112.629 L567.919 112.399 L569.947 112.171 L571.975 111.946 L574.003 111.724 L576.031 111.505 L578.059 111.289 L580.087 111.075 L582.116 110.864 L584.144 110.656 L586.172 110.451 L588.2 110.248 L590.228 110.047 L592.256 109.85 L594.284 109.654 L596.312 109.462 L598.341 109.271 L600.369 109.084 L602.397 108.898 L604.425 108.715 L606.453 108.535 L608.481 108.356 L610.509 108.18 L612.538 108.007 L614.566 107.835 L616.594 107.666 L618.622 107.499 L620.65 107.334 L622.678 107.171 L624.706 107.011 L626.734 106.852 L628.763 106.696 L630.791 106.541 L632.819 106.389 L634.847 106.239 L636.875 106.09 L638.903 105.944 L640.931 105.8 L642.959 105.657 L644.987 105.516 L647.016 105.377 L649.044 105.24 L651.072 105.105 L653.1 104.972 L655.128 104.84 L657.156 104.71 L659.184 104.582 L661.212 104.456 L663.241 104.331 L665.269 104.208 L667.297 104.086 L669.325 103.966 L671.353 103.848 L673.381 103.732 L675.409 103.616 L677.438 103.503 L679.466 103.391 L681.494 103.28 L683.522 103.171 L685.55 103.064 L687.578 102.958 L689.606 102.853 L691.634 102.75 L693.663 102.648 L695.691 102.547 L697.719 102.448 L699.747 102.35 L701.775 102.254 L703.803 102.158 L705.831 102.065 L707.859 101.972 L709.888 101.881 L711.916 101.79 L713.944 101.702 L715.972 101.614 L718 101.527" stroke="#2563EB" fill="none" />
+  <path stroke-width="2.1" stroke-linejoin="round" d="M129.844 273 L493.284 74.2" stroke="#0F172A" fill="none" />
+  <circle stroke-width="2" cx="215.59" cy="226.097" r="4.8" stroke="#FFFFFF" fill="#2563EB" />
+  <circle stroke-width="2" cx="129.844" cy="273" r="4.8" stroke="#1E3A5F" fill="#FFFFFF" />
+  <circle stroke-width="2" cx="454.344" cy="95.5" r="4.8" stroke="#1E3A5F" fill="#FFFFFF" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="17" font-weight="400" text-anchor="start" x="506.344" y="84.11" fill="#1E3A5F">L + T = 9.5 s</text>
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle" x="275.869" y="158.24" fill="#1E3A5F">R = ?</text>
+  <path stroke-width="1.4" stroke-linejoin="round" d="M69 307 L69 328" stroke="#64748B" fill="none" />
+  <path stroke-width="1.4" stroke-linejoin="round" d="M129.844 307 L129.844 328" stroke="#64748B" fill="none" />
+  <path stroke-width="1.4" stroke-linejoin="round" d="M454.344 307 L454.344 328" stroke="#64748B" fill="none" />
+  <path stroke-width="1.5" stroke-linejoin="round" marker-end="url(#arrow0)" d="M99.4219 318 L69 318" stroke="#1E3A5F" fill="none" />
+  <path stroke-width="1.5" stroke-linejoin="round" marker-end="url(#arrow0)" d="M99.4219 318 L129.844 318" stroke="#1E3A5F" fill="none" />
+  <path stroke-width="1.5" stroke-linejoin="round" marker-end="url(#arrow0)" d="M292.094 318 L129.844 318" stroke="#1E3A5F" fill="none" />
+  <path stroke-width="1.5" stroke-linejoin="round" marker-end="url(#arrow0)" d="M292.094 318 L454.344 318" stroke="#1E3A5F" fill="none" />
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="17" font-weight="400" text-anchor="middle" x="99.4219" y="349.61" fill="#1E3A5F">L = 1.5 s</text>
+  <text font-family="'Segoe UI', Arial, sans-serif" font-size="17" font-weight="700" text-anchor="middle" x="292.094" y="349.61" fill="#1E3A5F">T = ?</text>
+</svg>
